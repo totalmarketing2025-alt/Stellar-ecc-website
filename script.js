@@ -118,7 +118,8 @@ const stellarShowcaseTranslations = {
     "preferences": "Preferences",
     "appDemoAria": "STELLAR ECC application interface demonstration",
     "downloadWindows": "Download for Windows",
-    "downloadIos": "Download for iOS"
+    "downloadIos": "Download for iOS",
+    "downloadNote": "Official Android and Windows releases · Android 8.0 (API 26) or newer."
   },
   "mk": {
     "showcaseTitle": "Производот.<br><span>Не само ветување.</span>",
@@ -172,7 +173,8 @@ const stellarShowcaseTranslations = {
     "preferences": "Претпочитувања",
     "appDemoAria": "Демо-приказ на интерфејсот на апликацијата STELLAR ECC",
     "downloadWindows": "Преземи за Windows",
-    "downloadIos": "Преземи за iOS"
+    "downloadIos": "Преземи за iOS",
+    "downloadNote": "Официјални изданија за Android и Windows · Android 8.0 (API 26) или понова."
   },
   "sq": {
     "showcaseTitle": "Produkti.<br><span>Jo vetëm premtimi.</span>",
@@ -226,7 +228,8 @@ const stellarShowcaseTranslations = {
     "preferences": "Preferencat",
     "appDemoAria": "Demonstrim i ndërfaqes së aplikacionit STELLAR ECC",
     "downloadWindows": "Shkarko për Windows",
-    "downloadIos": "Shkarko për iOS"
+    "downloadIos": "Shkarko për iOS",
+    "downloadNote": "Versionet zyrtare për Android dhe Windows · Android 8.0 (API 26) ose më i ri."
   },
   "ru": {
     "showcaseTitle": "Продукт.<br><span>Не просто обещание.</span>",
@@ -280,7 +283,8 @@ const stellarShowcaseTranslations = {
     "preferences": "Предпочтения",
     "appDemoAria": "Демонстрация интерфейса приложения STELLAR ECC",
     "downloadWindows": "Скачать для Windows",
-    "downloadIos": "Скачать для iOS"
+    "downloadIos": "Скачать для iOS",
+    "downloadNote": "Официальные версии для Android и Windows · Android 8.0 (API 26) или новее."
   },
   "fr": {
     "showcaseTitle": "Le produit.<br><span>Au-delà des promesses.</span>",
@@ -334,7 +338,8 @@ const stellarShowcaseTranslations = {
     "preferences": "Préférences",
     "appDemoAria": "Démonstration de l’interface de l’application STELLAR ECC",
     "downloadWindows": "Télécharger pour Windows",
-    "downloadIos": "Télécharger pour iOS"
+    "downloadIos": "Télécharger pour iOS",
+    "downloadNote": "Versions officielles Android et Windows · Android 8.0 (API 26) ou version ultérieure."
   },
   "it": {
     "showcaseTitle": "Il prodotto.<br><span>Oltre le promesse.</span>",
@@ -388,7 +393,8 @@ const stellarShowcaseTranslations = {
     "preferences": "Preferenze",
     "appDemoAria": "Dimostrazione dell’interfaccia dell’app STELLAR ECC",
     "downloadWindows": "Scarica per Windows",
-    "downloadIos": "Scarica per iOS"
+    "downloadIos": "Scarica per iOS",
+    "downloadNote": "Versioni ufficiali Android e Windows · Android 8.0 (API 26) o successiva."
   }
 };
 window.stellarShowcaseTranslations = stellarShowcaseTranslations;
