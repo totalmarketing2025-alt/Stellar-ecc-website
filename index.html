@@ -22,6 +22,7 @@ body{background:#05060a;color:#f2f3f7}.site-header{background:#05060aef;border-b
 @keyframes stellarFloat{0%,100%{transform:rotate(3deg) translateY(0)}50%{transform:rotate(2deg) translateY(-13px)}}
 @media(max-width:950px){.hero-inner,.stellar-showcase-grid{grid-template-columns:1fr}.hero-inner{padding:70px 0}.stellar-device{animation:none;transform:none}.stellar-showcase{padding:70px 0}.stellar-showcase-stage{min-height:650px}}@media(max-width:480px){.hero h1{font-size:42px}.stellar-device{width:275px;height:565px}.stellar-showcase-stage{padding:20px 5px;min-height:610px}.stellar-tab{padding:9px 11px}}
 @media(prefers-reduced-motion:reduce){.stellar-device{animation:none}.stellar-tab{transition:none}}
+ .community-strip[hidden]{display:none!important}
 </style></head>
 <body>
 <header class="site-header">
@@ -66,7 +67,7 @@ body{background:#05060a;color:#f2f3f7}.site-header{background:#05060aef;border-b
 
   <section class="stellar-showcase" id="experience"><div class="container"><p class="eyebrow" data-i18n="experienceEyebrow">01 / THE STELLAR EXPERIENCE</p><h2 data-i18n-html="showcaseTitle">The product.<br><span>Not just the promise.</span></h2><p class="stellar-showcase-intro" data-i18n="showcaseIntro"></p><div class="stellar-showcase-grid"><div class="stellar-showcase-copy"><p class="eyebrow" data-i18n="showcaseKicker"></p><div class="stellar-tabs" role="tablist" data-i18n-aria="showcaseAria" aria-label="STELLAR interface previews"><button type="button" class="stellar-tab" role="tab" aria-selected="true" data-screen="chats" data-i18n="tabChats"></button><button type="button" class="stellar-tab" role="tab" aria-selected="false" data-screen="inchat" data-i18n="tabInChat"></button><button type="button" class="stellar-tab" role="tab" aria-selected="false" data-screen="voice" data-i18n="tabVoice"></button><button type="button" class="stellar-tab" role="tab" aria-selected="false" data-screen="video" data-i18n="tabVideo"></button><button type="button" class="stellar-tab" role="tab" aria-selected="false" data-screen="security" data-i18n="tabSecurity"></button><button type="button" class="stellar-tab" role="tab" aria-selected="false" data-screen="settings" data-i18n="tabSettings"></button></div><h3 id="stellarScreenTitle"></h3><p id="stellarScreenDescription"></p><p class="stellar-showcase-note" data-i18n="showcaseNote"></p></div><div class="stellar-showcase-stage" id="stellarScreenStage" aria-live="polite"></div></div></div></section>
 
-  <section class="community-strip" aria-label="Community statistics">
+  <section class="community-strip" aria-label="Community statistics" hidden>
     <div class="container community-inner">
       <div><p class="eyebrow small" data-i18n="communityLabel">THE STELLAR COMMUNITY</p><h2 data-i18n="communityTitle">Built for meaningful connections.</h2></div>
       <div class="stat-block"><strong id="registeredUsers">—</strong><span data-i18n="registeredLabel">REGISTERED ACCOUNTS</span><small id="statsStatus" data-i18n="statsLoading">Connecting to public statistics…</small></div>
@@ -134,13 +135,17 @@ body{background:#05060a;color:#f2f3f7}.site-header{background:#05060aef;border-b
         <a class="button button-primary download-button" href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/latest/download/app-release.apk">
           <span data-i18n="downloadAndroid">Download for Android</span><span aria-hidden="true">↓</span>
         </a>
-        <a class="button button-primary download-button" href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/download/v0.1.1%2B3/StellarECCSetup-0.1.1-x64.exe">
-          <span data-i18n="downloadWindows">Download for Windows</span><span aria-hidden="true">↓</span>
+        <a class="button button-primary download-button" href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/actions/runs/47580422821/artifacts/15958790462" target="_blank" rel="noopener noreferrer">
+          <span data-i18n="downloadWindows">Download Windows build</span><span aria-hidden="true">↓</span>
         </a>
-        <a class="button button-primary download-button" href="#" data-platform="ios">
-          <span data-i18n="downloadIos">Download for iOS</span><span aria-hidden="true">↓</span>
-        </a>
-      </div><small data-i18n="downloadNote">Official Android and Windows releases · Android 8.0 (API 26) or newer.</small></div>
+        <span class="button button-quiet download-button" aria-disabled="true">
+          <span data-i18n="downloadIos">iOS — coming soon</span>
+        </span>
+      </div>
+      <small data-i18n="downloadNote">Android 0.1.1+25 · Android 8.0 (API 26) or newer.</small>
+      <p class="download-status" data-i18n="downloadRelease">Android 0.1.1+25 fixes one-to-one voice call setup by preserving ICE candidates while the recipient answers and WebRTC initializes.</p>
+      <a class="download-release-link" href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/tag/v0.1.1%2B25" target="_blank" rel="noopener noreferrer" data-i18n="downloadReleaseLink">Read Android release notes</a>
+      <p class="download-status" data-i18n="downloadWindowsNote">Windows 0.1.1+25 is a temporary GitHub Actions build artifact. Artifacts expire and may require a GitHub account.</p></div>
   </section>
 
   <section class="contact-section" id="contact">
@@ -171,7 +176,7 @@ body{background:#05060a;color:#f2f3f7}.site-header{background:#05060aef;border-b
 </main>
 
 <footer class="site-footer"><div class="container footer-main"><a class="brand" href="#top"><img class="brand-mark" src="stellar-logo.png?v=2" alt="" width="36" height="36" decoding="async"><span>STELLAR <b>COMMUNICATIONS</b><small>BY I-WORKS</small></span></a><p data-i18n="footerTagline">Private communication. Thoughtfully built.</p><a href="#security" data-i18n="footerSecurity">Security & privacy ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> I-WORKS. <span data-i18n="rights">All rights reserved.</span></span><span data-i18n="footerOrigin">Developed in North Macedonia</span></div></footer>
-<script src="script-android15.js?v=20261205-chatlinks24"></script>
+<script src="script-android15.js?v=20261206-stellar25-site1"></script>
 <script id="stellar-v2-interactions">(()=>{const stage=document.getElementById('stellarScreenStage');if(!stage)return;
 const dictionary=()=>window.stellarShowcaseTranslations[document.documentElement.lang]||window.stellarShowcaseTranslations.en;
 let active='chats';
