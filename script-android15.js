@@ -116,10 +116,7 @@ const stellarShowcaseTranslations = {
     "safetyNumber": "Safety number / QR",
     "notificationPrivacy": "Notification privacy",
     "preferences": "Preferences",
-    "appDemoAria": "STELLAR ECC application interface demonstration",
-    "downloadWindows": "Download for Windows",
-    "downloadIos": "Download for iOS",
-    "downloadNote": "Android 0.1.1+24 · Official Android and Windows releases · Android 8.0 (API 26) or newer."
+    "appDemoAria": "STELLAR ECC application interface demonstration"
   },
   "mk": {
     "showcaseTitle": "Производот.<br><span>Не само ветување.</span>",
@@ -171,10 +168,7 @@ const stellarShowcaseTranslations = {
     "safetyNumber": "Безбедносен број / QR",
     "notificationPrivacy": "Приватност на известувањата",
     "preferences": "Претпочитувања",
-    "appDemoAria": "Демо-приказ на интерфејсот на апликацијата STELLAR ECC",
-    "downloadWindows": "Преземи за Windows",
-    "downloadIos": "Преземи за iOS",
-    "downloadNote": "Android 0.1.1+24 · Официјални изданија за Android и Windows · Android 8.0 (API 26) или понова."
+    "appDemoAria": "Демо-приказ на интерфејсот на апликацијата STELLAR ECC"
   },
   "sq": {
     "showcaseTitle": "Produkti.<br><span>Jo vetëm premtimi.</span>",
@@ -226,10 +220,7 @@ const stellarShowcaseTranslations = {
     "safetyNumber": "Numri i sigurisë / QR",
     "notificationPrivacy": "Privatësia e njoftimeve",
     "preferences": "Preferencat",
-    "appDemoAria": "Demonstrim i ndërfaqes së aplikacionit STELLAR ECC",
-    "downloadWindows": "Shkarko për Windows",
-    "downloadIos": "Shkarko për iOS",
-    "downloadNote": "Android 0.1.1+24 · Versionet zyrtare për Android dhe Windows · Android 8.0 (API 26) ose më i ri."
+    "appDemoAria": "Demonstrim i ndërfaqes së aplikacionit STELLAR ECC"
   },
   "ru": {
     "showcaseTitle": "Продукт.<br><span>Не просто обещание.</span>",
@@ -281,10 +272,7 @@ const stellarShowcaseTranslations = {
     "safetyNumber": "Номер безопасности / QR",
     "notificationPrivacy": "Конфиденциальность уведомлений",
     "preferences": "Предпочтения",
-    "appDemoAria": "Демонстрация интерфейса приложения STELLAR ECC",
-    "downloadWindows": "Скачать для Windows",
-    "downloadIos": "Скачать для iOS",
-    "downloadNote": "Android 0.1.1+24 · Официальные версии для Android и Windows · Android 8.0 (API 26) или новее."
+    "appDemoAria": "Демонстрация интерфейса приложения STELLAR ECC"
   },
   "fr": {
     "showcaseTitle": "Le produit.<br><span>Au-delà des promesses.</span>",
@@ -336,10 +324,7 @@ const stellarShowcaseTranslations = {
     "safetyNumber": "Numéro de sécurité / QR",
     "notificationPrivacy": "Confidentialité des notifications",
     "preferences": "Préférences",
-    "appDemoAria": "Démonstration de l’interface de l’application STELLAR ECC",
-    "downloadWindows": "Télécharger pour Windows",
-    "downloadIos": "Télécharger pour iOS",
-    "downloadNote": "Versions officielles Android et Windows · Android 8.0 (API 26) ou version ultérieure."
+    "appDemoAria": "Démonstration de l’interface de l’application STELLAR ECC"
   },
   "it": {
     "showcaseTitle": "Il prodotto.<br><span>Oltre le promesse.</span>",
@@ -391,10 +376,7 @@ const stellarShowcaseTranslations = {
     "safetyNumber": "Numero di sicurezza / QR",
     "notificationPrivacy": "Privacy delle notifiche",
     "preferences": "Preferenze",
-    "appDemoAria": "Dimostrazione dell’interfaccia dell’app STELLAR ECC",
-    "downloadWindows": "Scarica per Windows",
-    "downloadIos": "Scarica per iOS",
-    "downloadNote": "Android 0.1.1+24 · Versioni ufficiali Android e Windows · Android 8.0 (API 26) o successiva."
+    "appDemoAria": "Dimostrazione dell’interfaccia dell’app STELLAR ECC"
   }
 };
 window.stellarShowcaseTranslations = stellarShowcaseTranslations;
