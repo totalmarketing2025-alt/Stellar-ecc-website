@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="Request deletion of a Stellar account and associated data.">
+  <title>Delete your Stellar account</title>
+  <style>
+    :root{color-scheme:dark;--bg:#07090f;--panel:#101522;--line:#273047;--text:#f5f7fb;--muted:#aab3c7;--blue:#73a9ff;--red:#ff8585}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#15213a 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}.wrap{width:min(760px,calc(100% - 32px));margin:0 auto;padding:28px 0 64px}header,footer{display:flex;justify-content:space-between;align-items:center;gap:16px}header{padding:8px 0 30px}.brand{font-weight:800;letter-spacing:.08em}.brand span{color:var(--blue)}a{color:var(--blue)}button,input{font:inherit}button{cursor:pointer}.lang{background:transparent;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:8px 12px}.panel{background:linear-gradient(145deg,#121a2a,#0d111a);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,5vw,38px);box-shadow:0 24px 60px #0005}h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.08;margin:0 0 14px;letter-spacing:-.04em}h2{font-size:1.15rem;margin:28px 0 6px}p,li{color:var(--muted)}.lead{font-size:1.08rem}.form{display:grid;gap:12px;margin:24px 0}.form label{font-weight:650}.form input{width:100%;padding:13px 14px;border-radius:10px;border:1px solid #39435b;background:#080b12;color:var(--text)}.form button{border:0;border-radius:10px;padding:13px 18px;background:var(--blue);color:#08101d;font-weight:750}.form button:disabled{opacity:.65;cursor:wait}.notice{min-height:1.5em;padding:10px 0;color:var(--text)}.retention{border-left:3px solid var(--blue);padding:2px 0 2px 15px}.links{display:flex;flex-wrap:wrap;gap:18px;margin:22px 0}.support{padding:16px;background:#0a0e17;border-radius:12px}footer{border-top:1px solid var(--line);margin-top:24px;padding-top:20px;color:var(--muted);font-size:.92rem}footer a{margin-left:14px}@media(max-width:520px){header{align-items:flex-start}.wrap{width:min(100% - 22px,760px)}.panel{border-radius:14px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><a class="brand" href="/" aria-label="Stellar home">STELLAR <span>COMMUNICATIONS</span></a><button class="lang" id="language" type="button">Македонски</button></header>
+    <main class="panel">
+      <h1 data-en="Delete your Stellar account" data-mk="Избриши ја Stellar сметката">Delete your Stellar account</h1>
+      <p class="lead" data-en="Stellar does not use email and password accounts. To request deletion from this page, create a one-time code in the Stellar app first." data-mk="Stellar не користи сметки со е-пошта и лозинка. За да побараш бришење од оваа страница, прво создади еднократен код во апликацијата Stellar.">Stellar does not use email and password accounts. To request deletion from this page, create a one-time code in the Stellar app first.</p>
+      <ol>
+        <li data-en="In Stellar, open Settings → Delete account → Get website code. Confirm your nickname and app PIN if enabled." data-mk="Во Stellar отвори Settings → Избриши сметка → Земи код за веб-барање. Потврди го прекарот и PIN-кодот ако е вклучен.">In Stellar, open Settings → Delete account → Get website code. Confirm your nickname and app PIN if enabled.</li>
+        <li data-en="Enter the request ID and the 8-digit code below. The code expires after 15 minutes and can be used once." data-mk="Внеси го ID-то на барањето и осумцифрениот код подолу. Кодот истекува по 15 минути и може да се искористи еднаш.">Enter the request ID and the 8-digit code below. The code expires after 15 minutes and can be used once.</li>
+        <li data-en="The server verifies the one-time proof, removes account data, and shows a completion message. If cleanup cannot finish, the page will report that the request is still pending." data-mk="Серверот го проверува еднократниот доказ, ги отстранува податоците за сметката и прикажува потврда. Ако чистењето не заврши, страницата ќе покаже дека барањето сè уште чека.">The server verifies the one-time proof, removes account data, and shows a completion message. If cleanup cannot finish, the page will report that the request is still pending.</li>
+      </ol>
+      <form class="form" id="deleteForm">
+        <label for="requestId" data-en="Request ID" data-mk="ID на барање">Request ID</label>
+        <input id="requestId" name="requestId" autocomplete="off" required maxlength="64" spellcheck="false">
+        <label for="code" data-en="8-digit one-time code" data-mk="Осумцифрен еднократен код">8-digit one-time code</label>
+        <input id="code" name="code" inputmode="numeric" autocomplete="one-time-code" required pattern="[0-9]{8}" minlength="8" maxlength="8">
+        <button id="submitButton" type="submit" data-en="Submit deletion request" data-mk="Испрати барање за бришење">Submit deletion request</button>
+      </form>
+      <div class="notice" id="status" role="status" aria-live="polite"></div>
+      <section>
+        <h2 data-en="What is removed" data-mk="Што се брише">What is removed</h2>
+        <p data-en="The active Directory profile, public profile photo, push registrations, queued encrypted relay messages and receipts, Stories and their audience/reaction records, moderation messages sent or received by the account, the account’s submitted reports, and local account data on the device used to confirm deletion. Other devices holding the same identity clear their local account data after reconnecting and verifying the deletion." data-mk="Активниот профил во Directory, јавната профилна фотографија, push-регистрациите, шифрираните relay-пораки што чекаат испорака и потврдите, приказните и записите за публика/реакции, модераторските пораки испратени или примени од сметката, пријавите поднесени од сметката и локалните податоци на уредот од кој е потврдено бришењето. Другите уреди со истиот идентитет ги бришат локалните податоци откако ќе се поврзат и ќе го проверат бришењето.">The active Directory profile, public profile photo, push registrations, queued encrypted relay messages and receipts, Stories and their audience/reaction records, moderation messages sent or received by the account, the account’s submitted reports, and local account data on the device used to confirm deletion. Other devices holding the same identity clear their local account data after reconnecting and verifying the deletion.</p>
+        <h2 data-en="Temporary retention and limits" data-mk="Привремено задржување и ограничувања">Temporary retention and limits</h2>
+        <p class="retention" data-en="A one-way hash of the former public identity is retained while Stellar operates to prevent the deleted identity from being silently registered again from an old recovery file. It is not the private key and cannot be used to derive it; it is retained only as a one-way identifier to block re-registration. A device that stays offline cannot be remotely wiped; if it reconnects later, it can verify deletion with this fingerprint and clear its local account data. A web request ID and salted code proof expire after 15 minutes and are removed after successful use. Reports where the deleted account is the reported target may be retained for safety and abuse review. Copies of messages already delivered to another person’s device cannot be erased from that device. Provider security logs and backups follow their configured retention periods." data-mk="Еднонасочен хеш на поранешниот јавен идентитет се задржува додека работи Stellar за избришаниот идентитет тивко да не се регистрира повторно од стара recovery-датотека. Тој не е приватниот клуч и не може да се искористи за негово добивање; се задржува само како еднонасочен идентификатор за да спречи повторна регистрација. Уред што останува офлајн не може далечински да се избрише; ако подоцна се поврзе, може да го провери бришењето со овој отпечаток и да ги исчисти локалните податоци. ID-то на веб-барањето и солениот доказ со код истекуваат по 15 минути и се отстрануваат по успешно користење. Пријавите во кои избришаната сметка е пријавена цел може да се задржат за безбедносна проверка и спречување злоупотреби. Копиите на пораки што веќе се доставени на уред на друго лице не можат да се избришат од тој уред. Безбедносните логови и резервните копии кај добавувачите се задржуваат според нивните конфигурации.">A one-way hash of the former public identity is retained while Stellar operates to prevent the deleted identity from being silently registered again from an old recovery file. It is not the private key and cannot be used to derive it; it is retained only as a one-way identifier to block re-registration. A device that stays offline cannot be remotely wiped; if it reconnects later, it can verify deletion with this fingerprint and clear its local account data. A web request ID and salted code proof expire after 15 minutes and are removed after successful use. Reports where the deleted account is the reported target may be retained for safety and abuse review. Copies of messages already delivered to another person’s device cannot be erased from that device. Provider security logs and backups follow their configured retention periods.</p>
+      </section>
+      <div class="support"><strong data-en="No access to your device?" data-mk="Го немаш уредот?">No access to your device?</strong><p data-en="Contact Stellar Support at support@stellarecc.com. We will review the request manually and may ask for additional proof of account ownership. Do not send your app PIN, recovery-file passphrase, or private keys by email." data-mk="Контактирај ја Stellar поддршката на support@stellarecc.com. Барањето ќе се разгледа рачно и може да побараме дополнителен доказ за сопственост. Не испраќај PIN, лозинка за recovery-датотека или приватни клучеви по е-пошта.">Contact Stellar Support at support@stellarecc.com. We will review the request manually and may ask for additional proof of account ownership. Do not send your app PIN, recovery-file passphrase, or private keys by email.</p><a href="mailto:support@stellarecc.com?subject=Stellar%20account%20deletion" data-en="Contact support" data-mk="Контактирај поддршка">Contact support</a></div>
+      <div class="links"><a href="privacy.html" data-en="Privacy Policy" data-mk="Политика за приватност">Privacy Policy</a><a href="/" data-en="Stellar home" data-mk="Почетна страница">Stellar home</a></div>
+    </main>
+    <footer><span>© I-WORKS · Stellar Communications</span><span><a href="privacy.html">Privacy</a><a href="mailto:contact@stellarecc.com">Contact</a></span></footer>
+  </div>
+  <script>
+    const dictionary = document.documentElement.lang;
+    const langButton = document.getElementById('language');
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-en][data-mk]').forEach((node) => { node.textContent = node.dataset[lang]; });
+      langButton.textContent = lang === 'en' ? 'Македонски' : 'English';
+      document.title = lang === 'en' ? 'Delete your Stellar account' : 'Избриши ја Stellar сметката';
+    }
+    setLanguage('en');
+    langButton.addEventListener('click', () => setLanguage(document.documentElement.lang === 'en' ? 'mk' : 'en'));
+    document.getElementById('deleteForm').addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const button = document.getElementById('submitButton');
+      const status = document.getElementById('status');
+      button.disabled = true;
+      status.textContent = document.documentElement.lang === 'en' ? 'Submitting securely…' : 'Безбедно испраќање…';
+      try {
+        const response = await fetch('https://stellar-ecc-directory.totalmarketing2025.workers.dev/v1/account-deletion/web-complete', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ requestId: document.getElementById('requestId').value.trim(), code: document.getElementById('code').value.trim() }),
+        });
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.error || 'The request could not be completed.');
+        status.textContent = document.documentElement.lang === 'en' ? 'Your Stellar account deletion is complete.' : 'Бришењето на Stellar сметката е завршено.';
+        document.getElementById('deleteForm').reset();
+      } catch (error) {
+        status.textContent = error.message || (document.documentElement.lang === 'en' ? 'Could not contact Stellar. Try again shortly.' : 'Не може да се воспостави врска со Stellar. Обиди се повторно подоцна.');
+      } finally { button.disabled = false; }
+    });
+  </script>
+</body>
+</html>
