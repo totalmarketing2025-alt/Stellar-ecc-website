@@ -15,6 +15,49 @@ a:focus-visible,select:focus-visible{outline:3px solid #a2e3f6;outline-offset:3p
 @media(max-width:700px){.network-hero{padding:58px 0}.network-hero-grid{grid-template-columns:1fr;gap:35px}.network-hero h1{font-size:clamp(39px,10vw,58px);letter-spacing:-2px}.network-intro{font-size:14px}.network-section{padding:58px 0}.network-grid,.network-security-grid,.network-audience-grid{grid-template-columns:1fr}.network-card{padding:22px}.network-security-card{min-height:0;padding:22px}.preview-window{max-width:560px}.preview-body{grid-template-columns:112px 1fr;min-height:260px}.preview-sidebar{padding:15px 8px}.preview-main{padding:18px 13px}.preview-caption{text-align:left}.network-cta{padding:52px 0 70px}.network-cta-inner{padding:26px 22px}.network-top{padding:17px 0}}
 @media(max-width:390px){.preview-body{grid-template-columns:92px 1fr}.preview-nav{gap:6px;padding:8px 5px;font-size:9px}.preview-main{padding:16px 10px}.preview-lock{font-size:7px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Private app preview, reconstructed from Stellar Private Network chat-list UI */
+.app-preview-wrap{display:flex;flex-direction:column;align-items:center;gap:14px;perspective:1100px}
+.stellar-phone{width:min(100%,344px);padding:9px;border:1px solid #343541;border-radius:43px;background:linear-gradient(145deg,#272831,#090a0e 48%,#3b3432);box-shadow:0 28px 70px rgba(0,0,0,.62),inset 0 1px 1px rgba(255,255,255,.22);position:relative}
+.stellar-phone:before{content:"";position:absolute;z-index:3;top:10px;left:50%;transform:translateX(-50%);width:88px;height:19px;border-radius:0 0 13px 13px;background:#08090d}
+.stellar-screen{height:650px;border-radius:35px;overflow:hidden;position:relative;background:#05060a url("private-network-chat-background.png") center/cover no-repeat;color:#f2f3f7;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.stellar-screen:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,10,.80),rgba(5,6,10,.70) 55%,rgba(5,6,10,.87));z-index:0}
+.stellar-screen>*{position:relative;z-index:1}
+.stellar-statusbar{height:34px;padding:7px 19px 0;display:flex;justify-content:space-between;font-size:10px;font-weight:700;letter-spacing:.1px}
+.status-glyphs{display:flex;align-items:center;gap:4px}.status-glyphs i{display:block;width:4px;height:7px;border-radius:1px;background:#f2f3f7}.status-glyphs i:nth-child(2){height:9px}.status-glyphs b{font-size:10px;margin-left:2px}
+.stellar-appbar{height:51px;padding:0 15px 0 18px;display:flex;align-items:center;justify-content:space-between;background:rgba(14,16,22,.76);border-bottom:1px solid rgba(255,255,255,.06);backdrop-filter:blur(9px)}
+.stellar-appbar>strong{font-size:20px;font-weight:700;letter-spacing:-.45px}.stellar-appbar>strong span{font-size:15px}
+.stellar-app-actions{display:flex;align-items:center;gap:14px;color:#f2f3f7}
+.ui-search{width:14px;height:14px;border:1.8px solid #e6e7ed;border-radius:50%;position:relative;display:block}.ui-search:after{content:"";position:absolute;width:6px;height:1.8px;background:#e6e7ed;right:-5px;bottom:-2px;transform:rotate(45deg);border-radius:2px}
+.ui-profile{width:23px;height:23px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(140deg,#d99a7a,#b96f53);font-size:10px;color:#fff;font-weight:700}
+.ui-settings{font-size:18px;line-height:1;color:#c6c7ce}
+.stellar-content{padding:13px 13px 48px}
+.stellar-stories-heading{font-size:14px;font-weight:600;margin:1px 0 10px 2px;color:#f2f3f7}
+.stellar-stories{display:flex;gap:9px;overflow:hidden;margin:0 -3px 14px;padding:0 2px}
+.story-item{width:55px;flex:0 0 55px;text-align:center}
+.story-ring{height:48px;width:48px;border-radius:50%;margin:0 auto 4px;padding:2px;background:linear-gradient(135deg,#d99a7a,#b96f53);display:grid;place-items:center}
+.story-ring.own{background:#555968}
+.story-avatar{height:44px;width:44px;border-radius:50%;border:2px solid #0e1016;display:grid;place-items:center;font-size:15px;font-weight:700;color:#fff}
+.story-avatar.add{background:#171923;color:#d99a7a;font-size:24px;font-weight:400}
+.story-avatar.a1{background:linear-gradient(145deg,#60534a,#282d3d)}.story-avatar.a2{background:linear-gradient(145deg,#4e6780,#262b38)}.story-avatar.a3{background:linear-gradient(145deg,#885d59,#3a2938)}.story-avatar.a4{background:linear-gradient(145deg,#5d647c,#252b3a)}
+.story-item small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:8.5px;color:#e0e0e7}
+.stellar-filters{display:flex;gap:6px;overflow:hidden;white-space:nowrap;margin:2px -4px 12px;padding:1px 2px 4px}
+.stellar-filters span{font-size:9px;padding:6px 10px;border-radius:20px;border:1px solid rgba(139,143,163,.32);background:rgba(14,16,22,.82);color:#b7bac6}
+.stellar-filters .selected{color:#171015;border-color:transparent;background:linear-gradient(120deg,#d99a7a,#b96f53);font-weight:700}
+.stellar-chat-list{border-top:1px solid rgba(255,255,255,.08)}
+.stellar-chat{height:67px;display:flex;align-items:center;gap:10px;border-bottom:1px solid rgba(255,255,255,.075);padding:0 3px}
+.chat-avatar{width:43px;height:43px;flex:0 0 43px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:700;color:#fff;border:1px solid rgba(255,255,255,.1)}
+.chat-avatar.ops{background:linear-gradient(145deg,#866448,#39303a)}.chat-avatar.alex{background:linear-gradient(145deg,#48647c,#232c3d)}.chat-avatar.project{background:linear-gradient(145deg,#8a6558,#403344)}.chat-avatar.sarah{background:linear-gradient(145deg,#935c67,#382d40)}.chat-avatar.design{background:linear-gradient(145deg,#596d76,#263440)}
+.chat-copy{min-width:0;flex:1;display:flex;flex-direction:column;gap:5px}
+.chat-copy b{font-size:11px;font-weight:600;color:#f2f3f7;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chat-copy small{font-size:9px;color:#b8bac5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.unread{min-width:18px;height:18px;padding:0 5px;border-radius:10px;display:grid;place-items:center;background:#d99a7a;color:#141015;font-size:9px;font-weight:700}
+.stellar-fab{position:absolute;right:17px;bottom:35px;width:49px;height:49px;border:0;border-radius:50%;background:linear-gradient(145deg,#d99a7a,#b96f53);color:#fff;font-size:30px;font-weight:300;line-height:1;box-shadow:0 6px 18px rgba(0,0,0,.42)}
+.stellar-gesture{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:104px;height:4px;border-radius:6px;background:#f5f5f7}
+.app-preview-caption{margin:0;color:#aeb8c5;text-align:center;font-size:11px;letter-spacing:.3px}
+@media(max-width:900px){.network-hero-grid{grid-template-columns:1fr;gap:38px}.app-preview-wrap{order:2}.stellar-phone{width:min(100%,330px)}}
+@media(max-width:420px){.stellar-phone{width:min(100%,316px);padding:7px;border-radius:38px}.stellar-screen{height:610px;border-radius:31px}.stellar-content{padding-left:10px;padding-right:10px}.stellar-chat{height:62px}.story-item{width:52px;flex-basis:52px}.story-ring{width:45px;height:45px}.story-avatar{width:41px;height:41px}}
+
 </style>
 </head>
 <body class="network-page">
@@ -26,13 +69,37 @@ a:focus-visible,select:focus-visible{outline:3px solid #a2e3f6;outline-offset:3p
 <main>
 <section class="network-hero"><div class="container network-hero-grid">
 <div><p class="network-kicker">STELLAR PRIVATE NETWORK · BY I-WORKS</p><span class="network-status" data-n="status"></span><h1 data-n="hero"></h1><p class="network-intro" data-n="intro"></p></div>
-<div><div class="preview-window" aria-hidden="true">
-<div class="preview-topbar"><i class="preview-dot"></i><span class="preview-title" data-n="previewSpace"></span></div>
-<div class="preview-body"><aside class="preview-sidebar"><span class="preview-label" data-n="previewWorkspace"></span><div class="preview-nav active"><i class="preview-icon"></i><span data-n="previewTeam"></span></div><span class="preview-label" style="margin-top:20px" data-n="previewChannels"></span><div class="preview-nav"><i class="preview-icon"></i><span data-n="previewChannel"></span></div><div class="preview-nav"><i class="preview-icon"></i><span data-n="previewGroup"></span></div></aside>
-<div class="preview-main"><h3 data-n="previewTeam"></h3><p data-n="previewSubtitle"></p>
-<div class="preview-message"><span class="preview-avatar">AM</span><div><strong>Alex M.</strong><span data-n="previewMessage1"></span></div></div>
-<div class="preview-message"><span class="preview-avatar">SK</span><div><strong>Sam K.</strong><span data-n="previewMessage2"></span></div></div>
-<span class="preview-lock">◇ <span data-n="previewProtected"></span></span></div></div></div><p class="preview-caption" data-n="previewCaption"></p></div>
+<div class="app-preview-wrap">
+<div class="stellar-phone" role="img" aria-label="Stellar Private Network chat list interface preview">
+  <div class="stellar-screen">
+    <div class="stellar-statusbar"><span>9:41</span><span class="status-glyphs"><i></i><i></i><b>▰</b></span></div>
+    <header class="stellar-appbar"><strong>Stellar <span>✨</span></strong><div class="stellar-app-actions"><span class="ui-search"></span><span class="ui-profile">M</span><span class="ui-settings">⚙</span></div></header>
+    <div class="stellar-content">
+      <div class="stellar-stories-heading" data-n="appStories"></div>
+      <div class="stellar-stories">
+        <div class="story-item"><div class="story-ring own"><span class="story-avatar add">+</span></div><small data-n="appYourStory"></small></div>
+        <div class="story-item"><div class="story-ring"><span class="story-avatar a1">A</span></div><small data-n="appOperations"></small></div>
+        <div class="story-item"><div class="story-ring"><span class="story-avatar a2">J</span></div><small data-n="appAlex"></small></div>
+        <div class="story-item"><div class="story-ring"><span class="story-avatar a3">S</span></div><small data-n="appSarah"></small></div>
+        <div class="story-item"><div class="story-ring"><span class="story-avatar a4">D</span></div><small data-n="appDesign"></small></div>
+      </div>
+      <div class="stellar-filters">
+        <span class="selected" data-n="appAll"></span><span data-n="appUnread"></span><span data-n="appMentions"></span><span data-n="appReplies"></span>
+      </div>
+      <div class="stellar-chat-list">
+        <div class="stellar-chat"><div class="chat-avatar ops">OP</div><div class="chat-copy"><b data-n="appOperations"></b><small data-n="appOpsMessage"></small></div><span class="unread">2</span></div>
+        <div class="stellar-chat"><div class="chat-avatar alex">AM</div><div class="chat-copy"><b data-n="appAlex"></b><small data-n="appAlexMessage"></small></div></div>
+        <div class="stellar-chat"><div class="chat-avatar project">PG</div><div class="chat-copy"><b data-n="appProject"></b><small data-n="appProjectMessage"></small></div></div>
+        <div class="stellar-chat"><div class="chat-avatar sarah">SC</div><div class="chat-copy"><b data-n="appSarah"></b><small data-n="appSarahMessage"></small></div><span class="unread">1</span></div>
+        <div class="stellar-chat"><div class="chat-avatar design">DT</div><div class="chat-copy"><b data-n="appDesign"></b><small data-n="appDesignMessage"></small></div></div>
+      </div>
+    </div>
+    <button class="stellar-fab" aria-label="New chat">+</button>
+    <div class="stellar-gesture"></div>
+  </div>
+</div>
+<p class="app-preview-caption" data-n="previewCaption"></p>
+</div>
 </div></section>
 <section class="network-section"><div class="container"><p class="network-kicker">01 / STELLAR PRIVATE NETWORK</p><h2 data-n="models"></h2><div class="network-grid"><article class="network-card"><h3 data-n="featureWorkspace"></h3><p data-n="featureWorkspaceText"></p></article><article class="network-card"><h3 data-n="featureComm"></h3><p data-n="featureCommText"></p></article></div></div></section>
 <section class="network-section network-security"><div class="container"><p class="network-kicker" data-n="securityKicker"></p><h2 data-n="design"></h2><p class="network-section-intro" data-n="securityIntro"></p><div class="network-security-grid">
@@ -52,5 +119,5 @@ a:focus-visible,select:focus-visible{outline:3px solid #a2e3f6;outline-offset:3p
 <section class="network-cta"><div class="container"><div class="network-cta-inner"><p class="network-kicker">STELLAR NETWORK · I-WORKS</p><h2 data-n="consultTitle"></h2><p data-n="consultText"></p><p data-n="requestText"></p><a href="mailto:contact@stellarecc.com?subject=STELLAR%20NETWORK%20Enterprise%20Inquiry" data-n="request"></a><p class="network-notice" data-n="notice"></p></div></div></section>
 </main>
 <footer class="site-footer"><div class="container footer-bottom"><span>© <span id="year"></span> I-WORKS</span><span>STELLAR PRIVATE NETWORK</span></div></footer>
-<script src="network-private-copy-v2.js?v=20261207-2"></script>
+<script src="network-private-copy-v3.js?v=20261207-v3"></script>
 </body></html>
