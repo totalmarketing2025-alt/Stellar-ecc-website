@@ -32,15 +32,6 @@ a:focus-visible,select:focus-visible{outline:3px solid #a2e3f6;outline-offset:3p
 .ui-profile{width:23px;height:23px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(140deg,#d99a7a,#b96f53);font-size:10px;color:#fff;font-weight:700}
 .ui-settings{font-size:18px;line-height:1;color:#c6c7ce}
 .stellar-content{padding:13px 13px 48px}
-.stellar-stories-heading{font-size:14px;font-weight:600;margin:1px 0 10px 2px;color:#f2f3f7}
-.stellar-stories{display:flex;gap:9px;overflow:hidden;margin:0 -3px 14px;padding:0 2px}
-.story-item{width:55px;flex:0 0 55px;text-align:center}
-.story-ring{height:48px;width:48px;border-radius:50%;margin:0 auto 4px;padding:2px;background:linear-gradient(135deg,#d99a7a,#b96f53);display:grid;place-items:center}
-.story-ring.own{background:#555968}
-.story-avatar{height:44px;width:44px;border-radius:50%;border:2px solid #0e1016;display:grid;place-items:center;font-size:15px;font-weight:700;color:#fff}
-.story-avatar.add{background:#171923;color:#d99a7a;font-size:24px;font-weight:400}
-.story-avatar.a1{background:linear-gradient(145deg,#60534a,#282d3d)}.story-avatar.a2{background:linear-gradient(145deg,#4e6780,#262b38)}.story-avatar.a3{background:linear-gradient(145deg,#885d59,#3a2938)}.story-avatar.a4{background:linear-gradient(145deg,#5d647c,#252b3a)}
-.story-item small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:8.5px;color:#e0e0e7}
 .stellar-filters{display:flex;gap:6px;overflow:hidden;white-space:nowrap;margin:2px -4px 12px;padding:1px 2px 4px}
 .stellar-filters span{font-size:9px;padding:6px 10px;border-radius:20px;border:1px solid rgba(139,143,163,.32);background:rgba(14,16,22,.82);color:#b7bac6}
 .stellar-filters .selected{color:#171015;border-color:transparent;background:linear-gradient(120deg,#d99a7a,#b96f53);font-weight:700}
@@ -56,9 +47,10 @@ a:focus-visible,select:focus-visible{outline:3px solid #a2e3f6;outline-offset:3p
 .stellar-gesture{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:104px;height:4px;border-radius:6px;background:#f5f5f7}
 .app-preview-caption{margin:0;color:#aeb8c5;text-align:center;font-size:11px;letter-spacing:.3px}
 @media(max-width:900px){.network-hero-grid{grid-template-columns:1fr;gap:38px}.app-preview-wrap{order:2}.stellar-phone{width:min(100%,330px)}}
-@media(max-width:420px){.stellar-phone{width:min(100%,316px);padding:7px;border-radius:38px}.stellar-screen{height:610px;border-radius:31px}.stellar-content{padding-left:10px;padding-right:10px}.stellar-chat{height:62px}.story-item{width:52px;flex-basis:52px}.story-ring{width:45px;height:45px}.story-avatar{width:41px;height:41px}}
+@media(max-width:420px){.stellar-phone{width:min(100%,316px);padding:7px;border-radius:38px}.stellar-screen{height:610px;border-radius:31px}.stellar-content{padding-left:10px;padding-right:10px}.stellar-chat{height:62px}}
 
 </style>
+<link rel="stylesheet" href="network-vulcan.css?v=1">
 </head>
 <body class="network-page">
 <header class="network-header"><div class="container network-top">
@@ -68,22 +60,14 @@ a:focus-visible,select:focus-visible{outline:3px solid #a2e3f6;outline-offset:3p
 </div></header>
 <main>
 <section class="network-hero"><div class="container network-hero-grid">
-<div><p class="network-kicker">STELLAR PRIVATE NETWORK · BY I-WORKS</p><span class="network-status" data-n="status"></span><h1 data-n="hero"></h1><p class="network-intro" data-n="intro"></p></div>
-<div class="app-preview-wrap">
-<div class="stellar-phone" role="img" aria-label="Stellar Private Network chat list interface preview">
+<div><p class="network-kicker">STELLAR PRIVATE NETWORK · BY I-WORKS</p><span class="network-status" data-n="status"></span><h1 data-n="hero"></h1><p class="network-intro" data-n="intro"></p><div class="links"><a href="#vulcan">Vulcan EM 3.3 ↘</a><a href="#road"><span data-n="open"></span> ↓</a></div></div>
+<div class="app-preview-wrap"><div class="switches" data-switch="view"><button type="button" aria-pressed="true" aria-controls="view0"><span data-n="chats"></span></button><button type="button" aria-pressed="false" aria-controls="view1"><span data-n="login"></span></button><button type="button" aria-pressed="false" aria-controls="view2"><span data-n="groups"></span></button><button type="button" aria-pressed="false" aria-controls="view3"><span data-n="calls"></span></button><button type="button" aria-pressed="false" aria-controls="view4">Vulcan</button></div>
+<div class="stellar-phone" aria-hidden="true">
   <div class="stellar-screen">
     <div class="stellar-statusbar"><span>9:41</span><span class="status-glyphs"><i></i><i></i><b>▰</b></span></div>
-    <header class="stellar-appbar"><strong>Stellar <span>✨</span></strong><div class="stellar-app-actions"><span class="ui-search"></span><span class="ui-profile">M</span><span class="ui-settings">⚙</span></div></header>
+<div id="view0" class="pane">    <header class="stellar-appbar"><strong>Stellar <span>✨</span></strong><div class="stellar-app-actions"><span class="ui-search"></span><span class="ui-profile">M</span><span class="ui-settings">⚙</span></div></header>
     <div class="stellar-content">
-      <div class="stellar-stories-heading" data-n="appStories"></div>
-      <div class="stellar-stories">
-        <div class="story-item"><div class="story-ring own"><span class="story-avatar add">+</span></div><small data-n="appYourStory"></small></div>
-        <div class="story-item"><div class="story-ring"><span class="story-avatar a1">A</span></div><small data-n="appOperations"></small></div>
-        <div class="story-item"><div class="story-ring"><span class="story-avatar a2">J</span></div><small data-n="appAlex"></small></div>
-        <div class="story-item"><div class="story-ring"><span class="story-avatar a3">S</span></div><small data-n="appSarah"></small></div>
-        <div class="story-item"><div class="story-ring"><span class="story-avatar a4">D</span></div><small data-n="appDesign"></small></div>
-      </div>
-      <div class="stellar-filters">
+      <div class="teamline">PRIVATE NETWORK &nbsp; / &nbsp; ATLAS</div><div class="stellar-filters">
         <span class="selected" data-n="appAll"></span><span data-n="appUnread"></span><span data-n="appMentions"></span><span data-n="appReplies"></span>
       </div>
       <div class="stellar-chat-list">
@@ -94,30 +78,17 @@ a:focus-visible,select:focus-visible{outline:3px solid #a2e3f6;outline-offset:3p
         <div class="stellar-chat"><div class="chat-avatar design">DT</div><div class="chat-copy"><b data-n="appDesign"></b><small data-n="appDesignMessage"></small></div></div>
       </div>
     </div>
-    <button class="stellar-fab" aria-label="New chat">+</button>
-    <div class="stellar-gesture"></div>
+<span class="stellar-fab">+</span></div><div id="view1" class="pane" hidden><div class="sample"><img src="stellar-logo.png?v=2" alt="" width="68" height="68"><b>Stellar Private Network</b><small>ATLAS</small><div class="field">@alex</div><div class="field"><span data-n="pass"></span> &nbsp; ••••••••</div><strong data-n="login"></strong></div></div><div id="view2" class="pane" hidden><div class="sample"><div class="monogram">PG</div><b data-n="appProject"></b><small>ATLAS</small><div class="field">AM &nbsp; <span data-n="appAlex"></span><small><span data-n="lead"></span></small></div><div class="field">SC &nbsp; <span data-n="appSarah"></span></div><div class="field">DT &nbsp; <span data-n="appDesign"></span></div></div></div><div id="view3" class="pane" hidden><div class="sample"><small><span data-n="video"></span></small><div class="monogram pulse">AM</div><b data-n="appAlex"></b><small>02:48</small><div class="wave"><i style="height:5px"></i><i style="height:13px"></i><i style="height:7px"></i><i style="height:25px"></i><i style="height:35px"></i><i style="height:15px"></i><i style="height:8px"></i><i style="height:14px"></i><i style="height:30px"></i><i style="height:23px"></i><i style="height:13px"></i><i style="height:6px"></i><i style="height:22px"></i><i style="height:14px"></i><i style="height:7px"></i></div><div class="end">☎</div></div></div><div id="view4" class="pane" hidden><div class="sample"><img src="stellar-logo.png?v=2" alt="" width="68" height="68"><b>Vulcan EM 3.3</b><div class="field">CH 01 &nbsp; <span data-n="ch1"></span></div><div class="field">CH 02 &nbsp; <span data-n="ch2"></span></div><div class="field">CH 03 &nbsp; <span data-n="ch3"></span></div><strong data-n="check"></strong></div></div>    <div class="stellar-gesture"></div>
   </div>
 </div>
 <p class="app-preview-caption" data-n="previewCaption"></p>
 </div>
 </div></section>
-<section class="network-section"><div class="container"><p class="network-kicker">01 / STELLAR PRIVATE NETWORK</p><h2 data-n="models"></h2><div class="network-grid"><article class="network-card"><h3 data-n="featureWorkspace"></h3><p data-n="featureWorkspaceText"></p></article><article class="network-card"><h3 data-n="featureComm"></h3><p data-n="featureCommText"></p></article></div></div></section>
-<section class="network-section network-security"><div class="container"><p class="network-kicker" data-n="securityKicker"></p><h2 data-n="design"></h2><p class="network-section-intro" data-n="securityIntro"></p><div class="network-security-grid">
-<article class="network-security-card"><h3 data-n="cloud"></h3><p data-n="cloudText"></p></article>
-<article class="network-security-card"><h3 data-n="dedicated"></h3><p data-n="dedicatedText"></p></article>
-<article class="network-security-card"><h3 data-n="members"></h3><p data-n="membersText"></p></article>
-<article class="network-security-card"><h3 data-n="admin"></h3><p data-n="adminText"></p></article>
-<article class="network-security-card"><h3 data-n="monitor"></h3><p data-n="monitorText"></p></article>
-<article class="network-security-card"><h3 data-n="designCard"></h3><p data-n="designText"></p></article>
-</div><p class="network-security-note" data-n="securityFootnote"></p></div></section>
-<section class="network-section"><div class="container"><p class="network-kicker" data-n="teamsKicker"></p><h2 data-n="audienceTitle"></h2><p class="network-section-intro" data-n="audienceIntro"></p><div class="network-audience-grid">
+<section id="vulcan" class="network-section network-security"><div class="container split"><div><p class="network-kicker">01 / VULCAN</p><h2>Vulcan EM 3.3</h2><p data-n="sec"></p><div class="engines"><div>Integrity Manager <span class="phase code" data-n="code"></span></div><div>Metadata Shield <span class="phase planned" data-n="planned"></span></div></div></div><div><details open><summary><small>CH 01</small><span data-n="ch1"></span></summary><div><span class="phase testing" data-n="testing"></span><p>Signal · Double Ratchet · Sender Keys</p><p data-n="cloudText"></p></div></details><details ><summary><small>CH 02</small><span data-n="ch2"></span></summary><div><span class="phase testing" data-n="testing"></span><p>WebRTC · DTLS-SRTP · TURN</p><p data-n="calltext"></p></div></details><details ><summary><small>CH 03</small><span data-n="ch3"></span></summary><div><span class="phase testing" data-n="testing"></span><p>VEM · Threat Engine · Secure Vault</p><p data-n="designText"></p></div></details></div></div></section><section class="network-section"><div class="container split"><div><p class="network-kicker">02 / STELLAR MODERATOR</p><h2 data-n="controls"></h2><span class="phase code" data-n="code"></span><p data-n="org"></p><p data-n="access"></p><p data-n="log"></p></div><div><div class="console"><div class="bar"><i></i> Stellar Moderator &nbsp; / &nbsp; Private Network <small>Windows</small></div><div class="dash"><div><b>ATLAS</b><div class="switches" data-switch="desk"><button type="button" aria-pressed="true" aria-controls="desk0"><span data-n="network"></span></button><button type="button" aria-pressed="false" aria-controls="desk1"><span data-n="groups"></span></button><button type="button" aria-pressed="false" aria-controls="desk2"><span data-n="activity"></span></button></div></div><div><div id="desk0" class="pane"><div class="record"><span data-n="adminLabel"></span><b>@alex</b></div><div class="record"><span data-n="groups"></span><b>03</b></div><div class="record"><span data-n="report"></span><b>02</b></div></div><div id="desk1" class="pane" hidden><div class="record"><span data-n="appProject"></span><b>@sarah</b></div><div class="record"><span data-n="appOperations"></span><b>@alex</b></div><div class="record"><span data-n="appDesign"></span><b>@dana</b></div></div><div id="desk2" class="pane" hidden><div class="record"><span data-n="groups"></span><b>14:05 · @alex</b></div><div class="record"><span data-n="adminLabel"></span><b>12:04 · @sarah</b></div><div class="record"><span data-n="network"></span><b>09:00 · @alex</b></div></div></div></div></div><p class="app-preview-caption" data-n="previewCaption"></p></div></div></section><section class="network-section network-security"><div class="container split"><div><p class="network-kicker">03 / PRIVATE NETWORK</p><h2 data-n="privacy"></h2><p data-n="policy"></p></div><div class="notice"><h3 data-n="dedicated"></h3><p data-n="basic"></p><p data-n="securityFootnote"></p></div></div></section><section class="network-section" id="road"><div class="container split"><div><p class="network-kicker">04 / 12.12.2026</p><h2 data-n="road"></h2><p data-n="notes"></p></div><ol><li><small>01</small><span data-n="arch"></span><span class="phase built" data-n="built"></span></li><li><small>02</small><span data-n="account"></span><span class="phase ready" data-n="ready"></span></li><li><small>03</small><span>Vulcan EM 3.3</span><span class="phase testing" data-n="testing"></span></li><li><small>04</small><span data-n="manage"></span><span class="phase code" data-n="code"></span></li><li><small>05</small><span data-n="relay"></span><span class="phase planned" data-n="planned"></span></li><li><small>06</small><span>Android & Windows</span><span class="phase testing" data-n="testing"></span></li><li><small>07</small><span>Mesh · Omni-Link · Satellite</span><span class="phase planned" data-n="planned"></span></li><li><small>08</small><span data-n="release"></span><span class="phase planned" data-n="planned"></span></li></ol></div></section><section class="network-section"><div class="container"><p class="network-kicker" data-n="teamsKicker"></p><h2 data-n="audienceTitle"></h2><p class="network-section-intro" data-n="audienceIntro"></p><div class="network-audience-grid">
 <article class="network-audience-card"><h3 data-n="aud1"></h3><p data-n="aud1Text"></p></article><article class="network-audience-card"><h3 data-n="aud2"></h3><p data-n="aud2Text"></p></article><article class="network-audience-card"><h3 data-n="aud3"></h3><p data-n="aud3Text"></p></article><article class="network-audience-card"><h3 data-n="aud4"></h3><p data-n="aud4Text"></p></article>
-</div></div></section>
-<section class="network-section network-security"><div class="container"><p class="network-kicker" data-n="approachKicker"></p><h2 data-n="whyTitle"></h2><p class="network-section-intro" data-n="whyIntro"></p><div class="network-grid">
-<article class="network-card"><h3 data-n="why1"></h3><p data-n="why1Text"></p></article><article class="network-card"><h3 data-n="why2"></h3><p data-n="why2Text"></p></article><article class="network-card"><h3 data-n="why3"></h3><p data-n="why3Text"></p></article>
 </div></div></section>
 <section class="network-cta"><div class="container"><div class="network-cta-inner"><p class="network-kicker">STELLAR NETWORK · I-WORKS</p><h2 data-n="consultTitle"></h2><p data-n="consultText"></p><p data-n="requestText"></p><a href="mailto:contact@stellarecc.com?subject=STELLAR%20NETWORK%20Enterprise%20Inquiry" data-n="request"></a><p class="network-notice" data-n="notice"></p></div></div></section>
 </main>
 <footer class="site-footer"><div class="container footer-bottom"><span>© <span id="year"></span> I-WORKS</span><span>STELLAR PRIVATE NETWORK</span></div></footer>
-<script src="network-private-copy-stellar.js?v=20261212-stellar"></script>
+<script src="network-vulcan.js?v=1"></script>
 </body></html>
