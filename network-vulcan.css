@@ -104,7 +104,4 @@ small{flex:none;font-size:12px}
 .offer a{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding:13px 16px;border-radius:12px;border:1px solid var(--bronze);color:var(--rose);font-weight:700;font-size:15px}
 .offer:nth-child(2) a,.offer a:hover,.offer a:focus-visible{background:var(--metal);color:#180d09}
 .availability{font-size:14px;max-width:720px;margin:auto}
-.network-page .data-note{text-align:left;max-width:760px;margin:28px auto 0;background:#05060A77;border-radius:10px}
-.data-note summary{font-size:14px;padding:14px 18px;color:var(--rose)}
-.network-page .data-note p{font-size:14px;margin:0}
 @media(max-width:920px){.offers{grid-template-columns:1fr;max-width:530px}.network-page .network-hero h1{max-width:18ch}#plans .cap{min-height:0;margin-bottom:12px}.amount{padding:12px 0}.use{margin:14px 0 20px}.amount b{font-size:38px}.offer{padding:23px}}

@@ -67,9 +67,7 @@ const networkTranslations = {
     "aud4Text": "Shape the communication experience around departments and partner groups.",
     "consultTitle": "Planning a rollout?",
     "consultText": "Tell us how many people will join and which devices they use. We’ll help you choose a plan.",
-    "request": "Contact I-WORKS",
-    "privacy": "Privacy and data handling",
-    "policy": "The moderation service receives readable copies of covered messages and attachments. Temporary media is excluded."
+    "request": "Contact I-WORKS"
   },
   "mk": {
     "back": "Назад кон Stellar",
@@ -139,9 +137,7 @@ const networkTranslations = {
     "aud4Text": "Приспособете го комуникациското искуство за оддели и партнерски групи.",
     "consultTitle": "Планирате приватна мрежа?",
     "consultText": "Кажете ни колку луѓе ќе се приклучат и кои уреди ги користат. Ќе ви помогнеме да го изберете пакетот.",
-    "request": "Контактирајте со I-WORKS",
-    "privacy": "Приватност и обработка на податоци",
-    "policy": "Сервисот за модерација добива читливи копии од пораките и прилозите опфатени со модерација. Привремените медиуми се изземени."
+    "request": "Контактирајте со I-WORKS"
   },
   "sq": {
     "back": "Kthehu te Stellar",
@@ -211,9 +207,7 @@ const networkTranslations = {
     "aud4Text": "Përshtatni përvojën e komunikimit për departamente dhe grupe partnere.",
     "consultTitle": "Po planifikoni një rrjet privat?",
     "consultText": "Na tregoni sa persona do të bashkohen dhe cilat pajisje përdorin. Do t’ju ndihmojmë të zgjidhni paketën.",
-    "request": "Kontaktoni I-WORKS",
-    "privacy": "Privatësia dhe përpunimi i të dhënave",
-    "policy": "Shërbimi i moderimit merr kopje të lexueshme të mesazheve dhe skedarëve që i nënshtrohen moderimit. Mediat e përkohshme përjashtohen."
+    "request": "Kontaktoni I-WORKS"
   },
   "ru": {
     "back": "Назад к Stellar",
@@ -283,9 +277,7 @@ const networkTranslations = {
     "aud4Text": "Настройте общение для отделов и партнёрских групп.",
     "consultTitle": "Планируете создать частную сеть?",
     "consultText": "Расскажите, сколько человек присоединится и какие устройства они используют. Мы поможем выбрать тариф.",
-    "request": "Связаться с I-WORKS",
-    "privacy": "Конфиденциальность и обработка данных",
-    "policy": "Служба модерации получает доступные для чтения копии сообщений и вложений, подлежащих модерации. Временные медиафайлы исключены."
+    "request": "Связаться с I-WORKS"
   },
   "fr": {
     "back": "Retour à Stellar",
@@ -355,9 +347,7 @@ const networkTranslations = {
     "aud4Text": "Adaptez la communication aux services et aux groupes partenaires.",
     "consultTitle": "Vous préparez votre déploiement ?",
     "consultText": "Précisez le nombre de participants et les appareils utilisés. Nous vous aiderons à choisir une formule.",
-    "request": "Contacter I-WORKS",
-    "privacy": "Confidentialité et traitement des données",
-    "policy": "Le service de modération reçoit des copies lisibles des messages et pièces jointes soumis à modération. Les médias temporaires sont exclus."
+    "request": "Contacter I-WORKS"
   },
   "it": {
     "back": "Torna a Stellar",
@@ -427,9 +417,7 @@ const networkTranslations = {
     "aud4Text": "Adatta la comunicazione a reparti e gruppi partner.",
     "consultTitle": "Stai pianificando una rete privata?",
     "consultText": "Indicaci il numero di partecipanti e i dispositivi utilizzati. Ti aiuteremo a scegliere il piano.",
-    "request": "Contatta I-WORKS",
-    "privacy": "Privacy e trattamento dei dati",
-    "policy": "Il servizio di moderazione riceve copie leggibili dei messaggi e degli allegati soggetti a moderazione. Sono esclusi i contenuti multimediali temporanei."
+    "request": "Contatta I-WORKS"
   }
 };
 const select = document.getElementById("languageSelect");
