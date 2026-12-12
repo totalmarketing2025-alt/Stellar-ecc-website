@@ -1,0 +1,50 @@
+name: Notify IndexNow
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['**.html','sitemap.xml','**.js','.github/workflows/indexnow.yml']
+permissions:
+  contents: read
+concurrency:
+  group: discovery
+  cancel-in-progress: true
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - name: Confirm the public deployment and submit canonical pages
+        run: |
+          python3 - <<'PY'
+          import urllib.request as http, json, time, subprocess, pathlib, xml.etree.ElementTree as ET
+          host = 'www.stellarecc.com'
+          key = '6dbedb1821f816acfb375dd4bb4c60d3'
+          origin = 'https://' + host
+          xml = pathlib.Path('sitemap.xml').read_bytes()
+          urls = [n.text for n in ET.fromstring(xml).findall('{*}url/{*}loc')]
+          assert urls and all(url.startswith(origin + '/') for url in urls)
+          changed = subprocess.check_output(['git','diff','--name-only','HEAD^','HEAD'],text=True).splitlines()
+          if all(path.endswith('.html') for path in changed):
+              subset = {origin + '/' + (path[:-10] if path.endswith('index.html') else path[:-5]) for path in changed}
+              urls = sorted(set(urls) & subset)
+          if not urls: quit()
+          for attempt in range(15):
+              try:
+                  if http.urlopen(origin + '/' + key + '.txt',timeout=8).read().decode().strip() == key and http.urlopen(origin + '/sitemap.xml',timeout=8).read().strip() == xml.strip():
+                      break
+              except OSError:
+                  pass
+              time.sleep(8)
+          else:
+              raise SystemExit('Public key or sitemap unavailable')
+          payload = json.dumps(dict(host=host,key=key,urlList=urls)).encode()
+          req = http.Request('https://api.indexnow.org/indexnow', data=payload, headers={'Content-Type':'application/json; charset=utf-8'})
+          with http.urlopen(req,timeout=20) as response:
+              print('IndexNow',response.status,len(urls),'URLs submitted')
+              assert response.status in (200,202)
+          PY

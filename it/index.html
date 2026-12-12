@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05060a">
+  <title>Stellar ECC | Messaggi e chiamate per Android e Windows</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/stellar-logo.png?v=2">
+  <link rel="stylesheet" href="/styles.css">
+<style id="stellar-v2-styles">
+:root{--bg:#05060a;--bg-soft:#0e1016;--panel:#161925;--panel-2:#1b2030;--ink:#f2f3f7;--muted:#8b8fa3;--muted-2:#7b869d;--line:#ffffff1b;--accent:#779aff;--accent-strong:#a9baff;--max:1200px}
+body{background:#05060a;color:#f2f3f7}.site-header{background:#05060aef;border-bottom:1px solid #ffffff18}.brand b{color:#8ca8ff}.nav-cta,.button-primary{background:#4a7cff!important;color:#fff!important;border-color:#4a7cff!important}.nav-cta:hover,.button-primary:hover{background:#648fff!important}
+.hero{min-height:710px;background:radial-gradient(ellipse at 77% 42%,#1a2853 0%,#080c18 43%,#05060a 78%);overflow:hidden}.hero-grid,.hero-orb,.hero-index{display:none!important}.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;min-height:700px;padding:70px 0}.hero h1{font-family:Manrope,sans-serif;font-weight:800;font-size:clamp(44px,5.6vw,77px);letter-spacing:-.055em;line-height:1.12;max-width:680px}.hero h1 span{color:#9bb5ff}.hero-copy{max-width:560px}.hero-meta{margin-top:40px}.stellar-device{width:294px;height:580px;background:#05060a;border:7px solid #30394b;border-radius:43px;box-shadow:inset 0 0 0 1px #7080a2,0 35px 90px #000c,0 0 80px #4a7cff20;position:relative;overflow:hidden;margin:auto;transform:rotate(3deg);animation:stellarFloat 7s ease-in-out infinite}.stellar-device:before{content:"";display:block;width:82px;height:17px;background:#30394b;border-radius:0 0 14px 14px;margin:auto}.stellar-device-inner{padding:17px 15px;color:#f2f3f7;font-family:'DM Sans',sans-serif}.stellar-appbar{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:15px;margin-bottom:16px}.stellar-appbar-title{white-space:nowrap}.stellar-brand-sparkle{color:#8B5CF6;text-shadow:0 0 12px #8B5CF6,0 0 5px #8B5CF6}.stellar-search{background:#121621;border:1px solid #252d40;border-radius:11px;color:#7e8da8;font-size:11px;padding:12px;margin-bottom:13px}.stellar-chatrow{display:flex;gap:10px;align-items:center;border-bottom:1px solid #222838;padding:13px 0}.stellar-avatar{flex:0 0 40px;width:40px;height:40px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(140deg,#4a7cff,#8b5cf6);font-weight:800;font-size:15px}.stellar-chatrow strong{font-size:12px}.stellar-chatrow p{font-size:10px;color:#8793aa;margin:2px 0 0}.stellar-chatrow small{margin-left:auto;align-self:flex-start;color:#7e899e;font-size:9px}.stellar-device-nav{position:absolute;bottom:12px;left:13px;right:13px;background:#131a29;border:1px solid #2a354c;border-radius:15px;padding:10px;display:flex;justify-content:space-around;color:#9ab2ed}
+.stellar-showcase{background:#080b12;padding:100px 0;border-top:1px solid #ffffff12;border-bottom:1px solid #ffffff12}.stellar-showcase h2{font:800 clamp(32px,4.3vw,55px)/1.18 Manrope;letter-spacing:-.045em;margin:15px 0}.stellar-showcase h2 span{color:#9bb5ff}.stellar-showcase-intro{max-width:680px;color:#9da9c0}.stellar-showcase-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center;margin-top:50px}.stellar-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:25px 0}.stellar-tab{border:1px solid #303a50;background:#151b28;border-radius:8px;color:#aab5c9;padding:10px 14px;font-size:12px;cursor:pointer;transition:background .2s,transform .2s}.stellar-tab:hover{transform:translateY(-2px)}.stellar-tab[aria-selected=true]{background:#233c70;border-color:#6187e6;color:#fff}.stellar-showcase-copy h3{font:800 27px Manrope;line-height:1.3}.stellar-showcase-copy p{color:#9ca9c0;max-width:490px}.stellar-showcase-stage{min-height:670px;border:1px solid #29334b;border-radius:24px;background:radial-gradient(circle at 50% 42%,#1b2a4a,#0b111e 45%,#080b12 85%);display:grid;place-items:center;padding:30px}.stellar-showcase-stage .stellar-device{transform:none;animation:none}.stellar-demo-msg{max-width:85%;padding:11px;border-radius:14px;background:#1b2130;margin:11px 0;font-size:11px}.stellar-demo-msg.out{background:linear-gradient(115deg,#284e9c,#4a347e);margin-left:auto}.stellar-demo-controls{position:absolute;bottom:26px;left:13px;right:13px;background:#161925;border-radius:25px;display:flex;justify-content:space-evenly;padding:13px 8px}.stellar-demo-controls span{width:43px;height:43px;border-radius:50%;background:#30394b;display:grid;place-items:center}.stellar-demo-controls span:last-child{background:#f87171}.stellar-demo-call{text-align:center;padding-top:100px}.stellar-demo-call .stellar-avatar{width:94px;height:94px;font-size:37px;margin:auto}.stellar-demo-call h3{margin:15px 0 0}.stellar-demo-call p{color:#a3aec5}.stellar-demo-setting{border-bottom:1px solid #252c3c;padding:14px 0;color:#c1cce0;font-size:12px}.stellar-demo-score{border:1px solid #354d7b;background:#172139;border-radius:15px;padding:22px;text-align:center;margin:12px 0}.stellar-demo-score strong{font:800 38px Manrope;color:#abc1ff}.stellar-showcase-stage .stellar-device.stellar-chat-background{background-image:linear-gradient(rgba(5,6,10,.14),rgba(5,6,10,.14)),url('https://raw.githubusercontent.com/totalmarketing2025-alt/Stellar-ECC-FINAL/main/assets/images/chat_background.png');background-size:cover;background-position:center;background-repeat:no-repeat}.stellar-showcase-stage .stellar-device.stellar-chat-background .stellar-device-inner{position:relative;z-index:1}.stellar-showcase-stage .stellar-device.stellar-chat-background .stellar-demo-msg{box-shadow:0 2px 9px #0005}.stellar-demo-video{height:320px;background:radial-gradient(ellipse at center,#283e60,#0a0e18 70%);display:grid;place-items:center;color:#92a6c9;font-size:12px}.stellar-demo-pip{position:absolute;right:18px;top:80px;width:70px;height:95px;background:#303a50;border-radius:12px;display:grid;place-items:center;color:#fff;font-size:11px}
+.stellar-showcase-note{color:#75839e;font-size:11px;letter-spacing:1px;margin-top:30px}
+@keyframes stellarFloat{0%,100%{transform:rotate(3deg) translateY(0)}50%{transform:rotate(2deg) translateY(-13px)}}
+@media(max-width:950px){.hero-inner,.stellar-showcase-grid{grid-template-columns:1fr}.hero-inner{padding:70px 0}.stellar-device{animation:none;transform:none}.stellar-showcase{padding:70px 0}.stellar-showcase-stage{min-height:650px}}@media(max-width:480px){.hero h1{font-size:42px}.stellar-device{width:275px;height:565px}.stellar-showcase-stage{padding:20px 5px;min-height:610px}.stellar-tab{padding:9px 11px}}
+@media(prefers-reduced-motion:reduce){.stellar-device{animation:none}.stellar-tab{transition:none}}
+ .community-strip[hidden]{display:none!important}
+</style><link rel="stylesheet" href="/discovery.css?v=1"><link rel="canonical" href="https://www.stellarecc.com/it/"><link rel="alternate" hreflang="en" href="https://www.stellarecc.com/"><link rel="alternate" hreflang="mk" href="https://www.stellarecc.com/mk/"><link rel="alternate" hreflang="sq" href="https://www.stellarecc.com/sq/"><link rel="alternate" hreflang="ru" href="https://www.stellarecc.com/ru/"><link rel="alternate" hreflang="fr" href="https://www.stellarecc.com/fr/"><link rel="alternate" hreflang="it" href="https://www.stellarecc.com/it/"><link rel="alternate" hreflang="x-default" href="https://www.stellarecc.com/"><meta name="description" content="Stellar ECC è l’app per Android e Windows di I-WORKS, sviluppata in Macedonia del Nord. Scambia messaggi e file ed effettua chiamate vocali e video."><meta property="og:title" content="Stellar ECC | Messaggi e chiamate per Android e Windows"><meta property="og:description" content="Stellar ECC è l’app per Android e Windows di I-WORKS, sviluppata in Macedonia del Nord. Scambia messaggi e file ed effettua chiamate vocali e video."><meta property="og:type" content="website"><meta property="og:url" content="https://www.stellarecc.com/it/"><meta property="og:image" content="https://www.stellarecc.com/stellar-logo.png"><meta property="og:site_name" content="Stellar Communications"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.i-works.com.co/#organization","name":"I-WORKS","url":"https://www.i-works.com.co/","logo":"https://www.i-works.com.co/assets/iworks-logo.svg","address":{"@type":"PostalAddress","addressCountry":"MK"}},{"@type":"WebSite","@id":"https://www.stellarecc.com/#website","name":"Stellar Communications","url":"https://www.stellarecc.com/","publisher":{"@id":"https://www.i-works.com.co/#organization"}},{"@type":"WebPage","@id":"https://www.stellarecc.com/it/#page","name":"Stellar ECC | Messaggi e chiamate per Android e Windows","url":"https://www.stellarecc.com/it/","description":"Stellar ECC è l’app per Android e Windows di I-WORKS, sviluppata in Macedonia del Nord. Scambia messaggi e file ed effettua chiamate vocali e video.","inLanguage":"it","isPartOf":{"@id":"https://www.stellarecc.com/#website"}},{"@type":"SoftwareApplication","@id":"https://www.stellarecc.com/#app","name":"Stellar ECC","applicationCategory":"CommunicationApplication","operatingSystem":"Android, Windows","url":"https://www.stellarecc.com/it/","publisher":{"@id":"https://www.i-works.com.co/#organization"}}]}</script></head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top" aria-label="Stellar Communications home"><img class="brand-mark" src="/stellar-logo.png?v=2" alt="" width="36" height="36" decoding="async"><span>STELLAR <b>COMMUNICATIONS</b><small>BY I-WORKS</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" onclick="const n=document.getElementById('navLinks');const o=n.classList.toggle('open');this.setAttribute('aria-expanded',String(o));">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#experience" data-i18n="navExperience">Esperienza</a><a href="#overview" data-i18n="navOverview">Panoramica</a>
+      <a href="#security" data-i18n="navSecurity">Il nostro approccio</a>
+      <a href="#features" data-i18n="navFeatures">Funzioni</a>
+      <a href="/it/network">STELLAR NETWORK</a>
+      <a href="#best-practices" data-i18n="navGuidance">Consigli</a>
+      <a href="#download" data-i18n="navDownload">Download</a>
+      <a href="/privacy" data-i18n="navPrivacy">Privacy</a>
+      <a href="/delete-account" data-i18n="navDeleteAccount">Elimina account</a>
+      <a href="#contact" data-i18n="navContact">Contatti</a>
+    </nav>
+    <div class="nav-actions">
+      <label class="sr-only" for="languageSelect">Language</label>
+      <select id="languageSelect" class="language-select" aria-label="Choose language" onchange='event.stopImmediatePropagation();location.assign({"en":"/","mk":"/mk/","sq":"/sq/","ru":"/ru/","fr":"/fr/","it":"/it/"}[this.value]+location.hash)'>
+        <option value="en">EN</option><option value="mk">МК</option><option value="sq">SQ</option>
+        <option value="ru">RU</option><option value="fr">FR</option><option value="it" selected>IT</option>
+      </select>
+      <a class="nav-cta" href="#download" data-i18n="getApp">Scarica l’app<span>↗</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-grid"></div><div class="hero-orb orb-a"></div><div class="hero-orb orb-b"></div>
+    <div class="container hero-inner"><div class="stellar-hero-text">
+      <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="eyebrow">LA COMUNICAZIONE PRIVATA, RIPENSATA</span></div>
+      <h1 data-i18n-html="heroTitle">Le tue conversazioni.<br><span>Il tuo spazio.</span></h1>
+      <p class="hero-copy" data-i18n="heroCopy">Stellar riunisce le tue conversazioni in uno spazio semplice, pensato per ogni giorno. Resta vicino alle persone che contano, ovunque ti porti la giornata.</p>
+      <div class="hero-buttons">
+        <a class="button button-primary" href="#download"><span data-i18n="exploreApp">Scopri Stellar</span><span aria-hidden="true">↗</span></a>
+        <a class="button button-quiet" href="#security" data-i18n="discoverSecurity">Scopri il nostro approccio</a>
+      </div>
+      <div class="hero-meta"><span class="meta-star">✦</span><span data-i18n="heroMeta">Un modo più personale per restare in contatto.</span></div>
+      <div class="hero-index"><span>01</span><i></i><span>STELLAR</span></div>
+    </div><div class="stellar-hero-phone"><div class="stellar-device" data-i18n-aria="appDemoAria" aria-label="Dimostrazione dell’interfaccia dell’app STELLAR"><div class="stellar-device-inner"><div class="stellar-appbar"><span class="stellar-appbar-title">Stellar <span class="stellar-brand-sparkle">✨️</span></span><span>♙   ⚙</span></div><div class="stellar-search">⌕   <span data-i18n="search">Cerca chat e contatti</span></div><div class="stellar-chatrow"><span class="stellar-avatar">A</span><div><strong>Alex Morgan</strong><p data-i18n="seeMeeting">Ci vediamo alla riunione.</p></div></div><div class="stellar-chatrow"><span class="stellar-avatar">T</span><div><strong>Team Stellar</strong><p data-i18n="projectUpdate">Aggiornamento del progetto ricevuto.</p></div></div><div class="stellar-chatrow"><span class="stellar-avatar">S</span><div><strong>Sarah</strong><p data-i18n="voiceMessage">Messaggio vocale · 0:12</p></div></div><div class="stellar-chatrow"><span class="stellar-avatar">D</span><div><strong>Design Group</strong><p data-i18n="imageAttachment">Nuovo allegato immagine</p></div></div></div><div class="stellar-device-nav"><span>☷</span><span>✉</span><span>♙</span><span>⚙</span></div></div></div></div>
+  </section>
+
+  <section class="stellar-showcase" id="experience"><div class="container"><p class="eyebrow" data-i18n="experienceEyebrow">01 / L’ESPERIENZA STELLAR</p><h2 data-i18n-html="showcaseTitle">Scopri da vicino<br><span>Stellar.</span></h2><p class="stellar-showcase-intro" data-i18n="showcaseIntro">Esplora alcuni momenti che compongono l’esperienza Stellar. Le schermate sono illustrative.</p><div class="stellar-showcase-grid"><div class="stellar-showcase-copy"><p class="eyebrow" data-i18n="showcaseKicker">L’ESPERIENZA STELLAR</p><div class="stellar-tabs" role="tablist" data-i18n-aria="showcaseAria" aria-label="Anteprime dell’interfaccia STELLAR"><button type="button" class="stellar-tab" role="tab" aria-selected="true" data-screen="chats" data-i18n="tabChats">Chat</button><button type="button" class="stellar-tab" role="tab" aria-selected="false" data-screen="inchat" data-i18n="tabInChat">In chat</button><button type="button" class="stellar-tab" role="tab" aria-selected="false" data-screen="voice" data-i18n="tabVoice">Voce</button><button type="button" class="stellar-tab" role="tab" aria-selected="false" data-screen="video" data-i18n="tabVideo">Video</button><button type="button" class="stellar-tab" role="tab" aria-selected="false" data-screen="security" data-i18n="tabSecurity">Sicurezza</button><button type="button" class="stellar-tab" role="tab" aria-selected="false" data-screen="settings" data-i18n="tabSettings">Impostazioni</button></div><h3 id="stellarScreenTitle"></h3><p id="stellarScreenDescription"></p><p class="stellar-showcase-note" data-i18n="showcaseNote">ANTEPRIMA ILLUSTRATIVA · A SCOPO DI PRESENTAZIONE</p></div><div class="stellar-showcase-stage" id="stellarScreenStage" aria-live="polite"></div></div></div></section>
+
+  <section class="community-strip" aria-label="Community statistics" hidden>
+    <div class="container community-inner">
+      <div><p class="eyebrow small" data-i18n="communityLabel">LA COMMUNITY STELLAR</p><h2 data-i18n="communityTitle">Creata per connessioni significative.</h2></div>
+      <div class="stat-block"><strong id="registeredUsers">—</strong><span data-i18n="registeredLabel">ACCOUNT REGISTRATI</span><small id="statsStatus" data-i18n="statsLoading">Connessione alle statistiche pubbliche…</small></div>
+    </div>
+  </section>
+
+  <section class="section overview-section container" id="overview">
+    <div class="section-heading">
+      <p class="eyebrow" data-i18n="overviewEyebrow">01 / LA PIATTAFORMA</p>
+      <h2 data-i18n-html="overviewTitle">Uno spazio pensato per<br><span>la comunicazione quotidiana.</span></h2>
+    </div>
+    <div class="overview-copy"><p data-i18n="overviewCopy">Creato da I-WORKS in Macedonia del Nord, Stellar riunisce messaggi e chiamate in uno spazio pensato per la comunicazione di ogni giorno.</p><p class="muted" data-i18n="overviewNote">Scopri più da vicino l’esperienza e le idee alla base di Stellar.</p></div>
+  </section>
+
+  <section class="security-section" id="security">
+    <div class="container">
+      <div class="section-heading centered">
+        <p class="eyebrow" data-i18n="securityEyebrow">02 / L’APPROCCIO STELLAR</p>
+        <h2 data-i18n="approachTitle">Connessioni, con un tocco personale.</h2>
+        <p class="section-intro" data-i18n="securityIntro">Stellar è pensato per le conversazioni quotidiane e i momenti che avvicinano le persone.</p>
+      </div>
+      <div class="security-layout">
+        <div class="security-art" aria-hidden="true"><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="art-core">✦</div><div class="art-label">STELLAR<br><b>SECURITY OVERVIEW</b></div></div>
+        <div class="security-list">
+          <article class="security-item"><span class="item-number">01</span><div><h3 data-i18n="encryptionTitle">Conversazioni di ogni giorno</h3><p data-i18n="encryptionCopy">Uno spazio per parlare ogni giorno con le persone che contano.</p><div class="tag-row"><span data-i18n="securityTag1">Connessioni quotidiane</span><span data-i18n="securityTag2">Design curato</span><span data-i18n="securityTag3">Le tue scelte</span></div></div></article>
+          <article class="security-item"><span class="item-number">02</span><div><h3 data-i18n="deviceTitle">Un’esperienza personale</h3><p data-i18n="deviceCopy">Scopri Stellar con i tuoi tempi e rendi l’esperienza tua.</p></div></article>
+          <article class="security-item"><span class="item-number">03</span><div><h3 data-i18n="wantedTitle">Wanted Mode</h3><p data-i18n="wantedCopy">Scopri Wanted Mode all’interno dell’esperienza Stellar.</p></div></article>
+          <article class="security-item"><span class="item-number">04</span><div><h3 data-i18n="guardTitle">Stellar GUARD</h3><p data-i18n="guardCopy">Scopri Stellar GUARD all’interno dell’esperienza Stellar.</p><span class="status-pill" data-i18n="previewStatus">NEL MONDO STELLAR</span></div></article>
+        </div>
+      </div>
+      <div class="important-note"><span class="note-icon">i</span><p data-i18n="wantedNote">La buona comunicazione nasce dalla fiducia. Scopri Stellar con i tuoi tempi e rendi personale la tua esperienza.</p></div>
+    </div>
+  </section>
+
+  <section class="section features-section container" id="features">
+    <div class="section-heading">
+      <p class="eyebrow" data-i18n="featuresEyebrow">03 / COMUNICAZIONE</p>
+      <h2 data-i18n-html="featuresTitle">Tutto ciò che serve<br><span>per sentirsi connessi.</span></h2>
+      <p class="section-intro" data-i18n="featuresIntro">Modi semplici e curati per riunire le tue conversazioni.</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card"><span class="feature-symbol">◈</span><p class="card-index">01</p><h3 data-i18n="messagingTitle">Messaggistica privata</h3><p data-i18n="messagingCopy">Conversazioni individuali e di gruppo.</p></article>
+      <article class="feature-card"><span class="feature-symbol">⌁</span><p class="card-index">02</p><h3 data-i18n="voiceTitle">Un’esperienza di chiamata familiare.</h3><p data-i18n="voiceCopy">Resta in contatto tramite comunicazione vocale.</p></article>
+      <article class="feature-card"><span class="feature-symbol">▣</span><p class="card-index">03</p><h3 data-i18n="videoTitle">A tu per tu, alle tue condizioni.</h3><p data-i18n="videoCopy">Avvicina le conversazioni con la comunicazione video.</p></article>
+      <article class="feature-card"><span class="feature-symbol">✧</span><p class="card-index">04</p><h3 data-i18n="protectionTitle">Stellar, a modo tuo</h3><p data-i18n="protectionCopy">Scopri le possibilità offerte da Stellar.</p></article>
+    </div>
+  </section>
+
+  <section class="guidance-section" id="best-practices">
+    <div class="container guidance-inner">
+      <div><p class="eyebrow" data-i18n="guidanceEyebrow">04 / CONSIGLI PER LA SICUREZZA</p><h2 data-i18n-html="guidanceTitle">Un po’ di attenzione<br><span>fa la differenza.</span></h2><p class="section-intro" data-i18n="guidanceIntro">Aiuta a proteggere account e dispositivo con queste pratiche consigliate.</p></div>
+      <ul class="guidance-list">
+        <li data-i18n="tipOne">Tieni per te i dati del tuo account.</li>
+        <li data-i18n="tipTwo">Scegli le impostazioni più adatte a te.</li>
+        <li data-i18n="tipThree">Prenditi cura dei dispositivi e mantienili aggiornati.</li>
+        <li data-i18n="tipFour">Condividi momenti con le persone di cui ti fidi.</li>
+        <li data-i18n="tipFive">Pensa a ciò che condividi.</li>
+      </ul>
+    </div>
+    <div class="container disclaimer"><strong data-i18n="limitsTitle">Un approccio attento</strong><p data-i18n="limitsCopy">Le relazioni migliori iniziano con scelte che ti fanno sentire a tuo agio.</p></div>
+  </section>
+
+  <section class="download-section" id="download">
+    <div class="container download-inner"><p class="eyebrow" data-i18n="downloadEyebrow">05 / INIZIA</p><h2 data-i18n-html="downloadTitle">Porta Stellar<br><span>nella tua giornata.</span></h2><p data-i18n="downloadCopy">Scopri Stellar, sviluppato da I-WORKS.</p><div class="download-buttons">
+        <a class="button button-primary download-button" href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/download/v0.1.9%2B49/app-release.apk">
+          <span data-i18n="downloadAndroid">Scarica per Android</span><span aria-hidden="true">↓</span>
+        </a>
+        <a class="button button-primary download-button" href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/download/v0.1.9%2B49/StellarECCSetup-0.1.9-x64.exe" target="_blank" rel="noopener noreferrer">
+          <span data-i18n="downloadWindows">Scarica per Windows</span><span aria-hidden="true">↓</span>
+        </a>
+        <span class="button button-quiet download-button" aria-disabled="true">
+          <span data-i18n="downloadIos">iOS — prossimamente</span>
+        </span>
+      </div>
+      <small>Android 0.1.9+49 · <span data-i18n="downloadAndroidRequirement">Disponibile per Android.</span></small>
+      <p class="download-status" data-i18n="downloadReleaseGroup">Stellar 0.1.9+49 migliora la riconnessione e apre la chat corretta dopo una chiamata in arrivo.</p>
+      <a class="download-release-link" href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/tag/v0.1.9%2B49" target="_blank" rel="noopener noreferrer" data-i18n="downloadReleaseLink">Note di rilascio</a>
+      <p class="download-status" data-i18n="downloadWindowsNote">Windows 0.1.9+49 · Versione ufficiale per Windows.</p></div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="container contact-inner">
+      <p class="eyebrow" data-i18n="contactEyebrow">06 / CONTATTI</p>
+      <h2 data-i18n="contactTitle">Contattaci.</h2>
+      <p class="section-intro" data-i18n="contactCopy">Domande, idee o vuoi saperne di più? Scrivici.</p>
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:contact@stellarecc.com">
+          <span class="contact-card-icon">✉</span>
+          <h3 data-i18n="contactGeneral">Richieste generali</h3>
+          <span>contact@stellarecc.com</span>
+        </a>
+        <a class="contact-card" href="mailto:support@stellarecc.com">
+          <span class="contact-card-icon">⌘</span>
+          <h3 data-i18n="contactSupport">Assistenza tecnica</h3>
+          <span>support@stellarecc.com</span>
+        </a>
+        <a class="contact-card" href="mailto:info@stellarecc.com">
+          <span class="contact-card-icon">ⓘ</span>
+          <h3 data-i18n="contactInfo">Informazioni generali</h3>
+          <span>info@stellarecc.com</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<aside class="atlas-map"><strong>Stellar Communications</strong><nav class="atlas-links"><a href="/it/">Stellar Communications</a><a href="/it/network">Stellar Private Network</a><a href="/it/about">Chi siamo</a><a href="/it/security">Sicurezza e privacy</a><a href="/it/vulcan">Vulcan EM 3.3</a><a href="/it/enterprise">Per le organizzazioni</a><a href="/it/pricing">Piani mensili</a><a href="/it/faq">Domande frequenti</a><a href="/it/news">Novità</a><a href="/it/download">Scarica Stellar</a><a href="/it/contact">Contatti</a><a href="https://www.i-works.com.co/">I-WORKS</a></nav><nav class="atlas-links" aria-label="Languages"><a hreflang="en" lang="en" href="/">EN</a><a hreflang="mk" lang="mk" href="/mk/">MK</a><a hreflang="sq" lang="sq" href="/sq/">SQ</a><a hreflang="ru" lang="ru" href="/ru/">RU</a><a hreflang="fr" lang="fr" href="/fr/">FR</a><a hreflang="it" lang="it" href="/it/" aria-current="page">IT</a></nav></aside><footer class="site-footer"><div class="container footer-main"><a class="brand" href="#top"><img class="brand-mark" src="/stellar-logo.png?v=2" alt="" width="36" height="36" decoding="async"><span>STELLAR <b>COMMUNICATIONS</b><small>BY I-WORKS</small></span></a><p data-i18n="footerTagline">Connessioni, con un tocco personale.</p><a href="#security" data-i18n="footerSecurity">Il nostro approccio ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> I-WORKS. <span data-i18n="rights">Tutti i diritti riservati.</span></span><span data-i18n="footerOrigin">Sviluppato in Macedonia del Nord</span><nav aria-label="Legal"><a href="/privacy">Privacy Policy</a><a href="/delete-account">Delete account</a></nav></div></footer>
+<script src="/script-android-callfix-01848.js?v=localized1"></script>
+<script id="stellar-v2-interactions">(()=>{const stage=document.getElementById('stellarScreenStage');if(!stage)return;
+const dictionary=()=>window.stellarShowcaseTranslations[document.documentElement.lang]||window.stellarShowcaseTranslations.en;
+let active='chats';
+const device=(inner,background=false)=>'<div class="stellar-device'+(background?' stellar-chat-background':'')+'"><div class="stellar-device-inner">'+inner+'</div></div>';
+const title=(s)=>'<div class="stellar-appbar">'+s+'</div>';
+const setting=(s)=>'<div class="stellar-demo-setting">◇ &nbsp; '+s+' &nbsp; ›</div>';
+const call=(video,t)=>device(title('‹ &nbsp; '+(video?t.callVideo:t.callVoice))+(video?'<div class="stellar-demo-video">'+t.remotePreview+'</div><div class="stellar-demo-pip">'+t.you+'</div>':'<div class="stellar-demo-call"><div class="stellar-avatar">A</div><h3>Alex Morgan</h3><p>'+t.connected+'</p></div>')+'<div class="stellar-demo-controls"><span>♩</span><span>◖))</span>'+(video?'<span>▣</span><span>⟳</span>':'')+'<span>☎</span></div>',true);
+function screen(key,t){
+if(key==='chats')return [t.chatTitle,t.chatDesc,'<div class="stellar-device" aria-label="'+t.appDemoAria+'"><div class="stellar-device-inner"><div class="stellar-appbar"><span class="stellar-appbar-title">Stellar <span class="stellar-brand-sparkle">✨️</span></span><span>♙ &nbsp; ⚙</span></div><div class="stellar-search">⌕ &nbsp; '+t.search+'</div><div class="stellar-chatrow"><span class="stellar-avatar">A</span><div><strong>Alex Morgan</strong><p>'+t.seeMeeting+'</p></div></div><div class="stellar-chatrow"><span class="stellar-avatar">T</span><div><strong>Team Stellar</strong><p>'+t.projectUpdate+'</p></div></div><div class="stellar-chatrow"><span class="stellar-avatar">S</span><div><strong>Sarah</strong><p>'+t.voiceMessage+'</p></div></div><div class="stellar-chatrow"><span class="stellar-avatar">D</span><div><strong>Design Group</strong><p>'+t.imageAttachment+'</p></div></div></div><div class="stellar-device-nav"><span>☷</span><span>✉</span><span>♙</span><span>⚙</span></div></div>'];
+if(key==='inchat')return [t.inchatTitle,t.inchatDesc,device(title('‹ &nbsp; Alex Morgan &nbsp; ☎ ▣')+'<div style="font-size:11px;color:#8b8fa3;text-align:center;margin:20px 0">◷ &nbsp; '+t.disappearing+'</div><div class="stellar-demo-msg">'+t.msgHi+'</div><div class="stellar-demo-msg out">'+t.msgYes+'</div><div class="stellar-demo-msg">'+t.msgPerfect+'</div><div class="stellar-demo-msg out">▣ &nbsp; Project-brief.pdf</div><div class="stellar-search" style="position:absolute;bottom:18px;left:14px;right:14px">＋ &nbsp; '+t.messagePlaceholder+' &nbsp;&nbsp; ◉ &nbsp; ➤</div>',true)];
+if(key==='voice')return [t.voiceTitle,t.voiceDesc,call(false,t)];
+if(key==='video')return [t.videoTitle,t.videoDesc,call(true,t)];
+if(key==='security')return [t.securityTitle,t.securityDesc,device(title('‹ &nbsp; '+t.securityCenter)+'<div class="stellar-demo-score">'+t.score+'<br><strong>85</strong> / 100</div>'+[t.activeDevices,t.sessionManagement,t.verifyContacts,t.encryptionFingerprint,t.privacySettings].map(setting).join(''))];
+return [t.settingsTitle,t.settingsDesc,device(title('‹ &nbsp; '+t.settingsTitle)+[t.securityCenter,'Stellar Security',t.myProfile,t.safetyNumber,t.notificationPrivacy,t.disappearing,t.preferences].map(setting).join(''))];
+}
+function render(key){active=key;const t=dictionary();const s=screen(key,t);stage.innerHTML=s[2];document.getElementById('stellarScreenTitle').textContent=s[0];document.getElementById('stellarScreenDescription').textContent=s[1];document.querySelectorAll('.stellar-tab').forEach(b=>{b.setAttribute('aria-selected',String(b.dataset.screen===key));});}
+document.querySelectorAll('.stellar-tab').forEach(b=>b.addEventListener('click',()=>render(b.dataset.screen)));
+document.addEventListener('stellar-language-change',()=>render(active));
+render(active);
+})();</script></body>
+</html>

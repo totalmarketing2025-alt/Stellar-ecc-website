@@ -422,12 +422,12 @@ const networkTranslations = {
 };
 const select = document.getElementById("languageSelect");
 let language = "en";
-try { language = localStorage.getItem("stellar-language") || "en"; } catch (_) {}
+try { language = document.documentElement.lang || "en"; } catch (_) {}
 function setLanguage(next) {
   language = Object.prototype.hasOwnProperty.call(networkTranslations, next) ? next : "en";
   document.documentElement.lang = language;
   document.querySelectorAll("[data-n]").forEach(el => { const key = el.dataset.n; if (Object.prototype.hasOwnProperty.call(networkTranslations[language], key)) el.textContent = networkTranslations[language][key]; });
-  document.title = "STELLAR PRIVATE NETWORK — I-WORKS";
+  
   select.value = language;
   select.setAttribute("aria-label", networkTranslations[language].language);
   try { localStorage.setItem("stellar-language", language); } catch (_) {}
@@ -446,3 +446,4 @@ document.querySelectorAll('[data-switch]').forEach(group => {
     }
   }));
 });
+

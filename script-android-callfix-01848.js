@@ -481,15 +481,15 @@ function applyLanguage(language) {
     }
   });
 
-  document.title = labels.title;
+  
 
   const metaDescription = document.querySelector('meta[name="description"]');
   const ogTitle = document.querySelector('meta[property="og:title"]');
   const ogDescription = document.querySelector('meta[property="og:description"]');
 
-  if (metaDescription) metaDescription.content = labels.description;
-  if (ogTitle) ogTitle.content = labels.ogTitle;
-  if (ogDescription) ogDescription.content = labels.ogDescription;
+
+
+
 
   const brand = document.querySelector(".brand");
   const mainNav = document.querySelector("nav[aria-label]");
@@ -520,7 +520,7 @@ function applyLanguage(language) {
 let savedLanguage = "en";
 
 try {
-  savedLanguage = localStorage.getItem("stellar-language") || "en";
+  savedLanguage = document.documentElement.lang || "en";
 } catch (_) {}
 
 if (!translations[savedLanguage]) savedLanguage = "en";
@@ -580,3 +580,4 @@ if (yearElement) yearElement.textContent = new Date().getFullYear();
 
 loadRegisteredUsers();
 setInterval(loadRegisteredUsers, REFRESH_INTERVAL);
+
