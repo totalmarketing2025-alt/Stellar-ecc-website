@@ -1,0 +1,29 @@
+.stellar-device.stellar-capture {
+  width: min(100%, 300px);
+  height: auto;
+  aspect-ratio: 9 / 19.5;
+  display: block;
+  padding: 0;
+  object-fit: contain;
+}
+.stellar-showcase-copy { min-width: 0; }
+.stellar-wanted-view { align-self: start; }
+.stellar-wanted-view[hidden] { display: none; }
+@media (max-width: 950px) {
+  .stellar-showcase-grid { display: flex; flex-direction: column; align-items: stretch; gap: 18px; }
+  .stellar-showcase-copy { display: contents; }
+  .stellar-showcase-copy > .eyebrow { display: none; }
+  .stellar-tabs {
+    order: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-block: 4px 9px;
+    margin: 0;
+  }
+  .stellar-tab { flex: 0 0 auto; white-space: nowrap; }
+  .stellar-wanted-view { order: 1; }
+  .stellar-showcase-stage { order: 2; min-height: 0; padding: 20px; }
+  #stellarScreenTitle { order: 3; margin: 0; }
+  #stellarScreenDescription { order: 4; margin: 0; }
+  .stellar-showcase-note { order: 5; margin: 0; }
+}
