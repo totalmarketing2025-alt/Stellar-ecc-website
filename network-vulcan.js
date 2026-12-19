@@ -448,9 +448,7 @@ const vulcanTechnicalTranslations = {
     "vCh02": "CH 02 — Calls: voice and video. DTLS SHA-256 certificate continuity, signed signalling and authenticated TURN relay.",
     "vCh03": "CH 03 — Local: database, identity and cache. Android Keystore protects domain wrapping keys; StrongBox is used when available.",
     "vThreat": "Threat Engine and integrity",
-    "vThreatText": "The local engine distinguishes NORMAL, CAUTION, RESTRICTED and ISOLATED states. It monitors integrity failures, authentication and protocol denials in a 120-second window. Invalid operations can be denied or affected records quarantined without automatic data deletion.",
-    "vLimits": "Scope and limitations",
-    "vLimitsText": "Vulcan is in development and is not independently certified or a new cipher. The native vault is Android-specific and its processes share the app UID; operational keys and plaintext can still be processed by the app. No post-quantum or full device isolation claim is made. The service receives readable copies of messages and attachments subject to moderation; temporary media is excluded."
+    "vThreatText": "The local engine distinguishes NORMAL, CAUTION, RESTRICTED and ISOLATED states. It monitors integrity failures, authentication and protocol denials in a 120-second window. Invalid operations can be denied or affected records quarantined without automatic data deletion."
   },
   "mk": {
     "vTitle": "Како работи Vulcan",
@@ -479,9 +477,7 @@ const vulcanTechnicalTranslations = {
     "vCh02": "CH 02 — Повици: voice и video. Континуитет на SHA-256 отпечатокот на DTLS сертификатот, потпишана сигнализација и автентициран TURN relay.",
     "vCh03": "CH 03 — Локална заштита: database, identity и cache. Android Keystore ги заштитува доменските клучеви за обвиткување; StrongBox се користи кога е достапен.",
     "vThreat": "Threat Engine и интегритет",
-    "vThreatText": "Локалниот систем ги разликува состојбите NORMAL, CAUTION, RESTRICTED и ISOLATED. Следи нарушувања на интегритетот, автентикацијата и протоколот во прозорец од 120 секунди. Може да одбие операции или да стави засегнати записи во карантин, без автоматско бришење податоци.",
-    "vLimits": "Опфат и ограничувања",
-    "vLimitsText": "Vulcan е во развој; не е независно сертифициран ниту нов cipher. Нативниот Vault е за Android, а процесите го делат UID на апликацијата; оперативните клучеви и читливата содржина може да се обработуваат во апликацијата. Не се тврди постквантна заштита или целосна изолација на уредот. Сервисот добива читливи копии од пораките и прилозите опфатени со модерација; привремените медиуми се изземени."
+    "vThreatText": "Локалниот систем ги разликува состојбите NORMAL, CAUTION, RESTRICTED и ISOLATED. Следи нарушувања на интегритетот, автентикацијата и протоколот во прозорец од 120 секунди. Може да одбие операции или да стави засегнати записи во карантин, без автоматско бришење податоци."
   },
   "sq": {
     "vTitle": "Si funksionon Vulcan",
@@ -510,9 +506,7 @@ const vulcanTechnicalTranslations = {
     "vCh02": "CH 02 — Thirrje: voice dhe video. Vazhdimësi e gjurmës SHA-256 të certifikatës DTLS, sinjalizim i nënshkruar dhe TURN relay i autentikuar.",
     "vCh03": "CH 03 — Lokal: database, identity dhe cache. Android Keystore mbron çelësat e domeneve; StrongBox përdoret kur është i disponueshëm.",
     "vThreat": "Threat Engine dhe integriteti",
-    "vThreatText": "Sistemi lokal dallon NORMAL, CAUTION, RESTRICTED dhe ISOLATED. Monitoron gabimet e integritetit, autentikimit dhe protokollit gjatë 120 sekondave. Mund të refuzojë operacione ose të izolojë regjistrime pa fshirje automatike.",
-    "vLimits": "Fusha dhe kufizimet",
-    "vLimitsText": "Vulcan është në zhvillim, jo i certifikuar në mënyrë të pavarur dhe jo një algoritëm i ri shifrimi. Vault-i nativ është për Android; proceset ndajnë UID-in e aplikacionit, i cili mund të përpunojë çelësa operativë dhe përmbajtje të lexueshme. Nuk pretendohet mbrojtje post-kuantike ose izolim i plotë. Shërbimi merr kopje të lexueshme të mesazheve dhe bashkëngjitjeve që mbulohen nga moderimi; mediat e përkohshme përjashtohen."
+    "vThreatText": "Sistemi lokal dallon NORMAL, CAUTION, RESTRICTED dhe ISOLATED. Monitoron gabimet e integritetit, autentikimit dhe protokollit gjatë 120 sekondave. Mund të refuzojë operacione ose të izolojë regjistrime pa fshirje automatike."
   },
   "ru": {
     "vTitle": "Как работает Vulcan",
@@ -541,9 +535,7 @@ const vulcanTechnicalTranslations = {
     "vCh02": "CH 02 — Звонки: voice, video. Непрерывность отпечатка SHA-256 сертификата DTLS, подписанная сигнализация и аутентифицированный TURN relay.",
     "vCh03": "CH 03 — Локально: database, identity, cache. Android Keystore защищает ключи доменов; StrongBox используется при наличии.",
     "vThreat": "Threat Engine и целостность",
-    "vThreatText": "Локальный механизм различает NORMAL, CAUTION, RESTRICTED и ISOLATED. Отслеживает ошибки целостности, аутентификации и протокола за 120 секунд. Может отклонять операции или помещать записи в карантин без автоматического удаления данных.",
-    "vLimits": "Область действия и ограничения",
-    "vLimitsText": "Vulcan находится в разработке, не имеет независимой сертификации и не является новым шифром. Нативное хранилище предназначено для Android; процессы используют общий UID приложения, которое может обрабатывать рабочие ключи и открытые данные. Постквантовая защита и полная изоляция не заявляются. Сервис получает читаемые копии сообщений и вложений, подпадающих под модерацию; временные медиа исключены."
+    "vThreatText": "Локальный механизм различает NORMAL, CAUTION, RESTRICTED и ISOLATED. Отслеживает ошибки целостности, аутентификации и протокола за 120 секунд. Может отклонять операции или помещать записи в карантин без автоматического удаления данных."
   },
   "fr": {
     "vTitle": "Comment fonctionne Vulcan",
@@ -572,9 +564,7 @@ const vulcanTechnicalTranslations = {
     "vCh02": "CH 02 — Appels : voice, video. Continuité de l’empreinte SHA-256 du certificat DTLS, signalisation signée et relais TURN authentifié.",
     "vCh03": "CH 03 — Local : database, identity, cache. Android Keystore protège les clés des domaines ; StrongBox est utilisé si disponible.",
     "vThreat": "Threat Engine et intégrité",
-    "vThreatText": "Le moteur local distingue NORMAL, CAUTION, RESTRICTED et ISOLATED. Il surveille les erreurs d’intégrité, d’authentification et de protocole sur 120 secondes. Il peut refuser des opérations ou isoler des enregistrements sans suppression automatique.",
-    "vLimits": "Périmètre et limites",
-    "vLimitsText": "Vulcan est en développement, sans certification indépendante, et ne constitue pas un nouveau chiffrement. Le coffre natif est spécifique à Android ; ses processus partagent l’UID de l’application, qui peut traiter des clés opérationnelles et du texte clair. Aucune protection post-quantique ni isolation totale n’est revendiquée. Le service reçoit des copies lisibles des messages et pièces jointes soumis à modération ; les médias temporaires sont exclus."
+    "vThreatText": "Le moteur local distingue NORMAL, CAUTION, RESTRICTED et ISOLATED. Il surveille les erreurs d’intégrité, d’authentification et de protocole sur 120 secondes. Il peut refuser des opérations ou isoler des enregistrements sans suppression automatique."
   },
   "it": {
     "vTitle": "Come funziona Vulcan",
@@ -603,9 +593,7 @@ const vulcanTechnicalTranslations = {
     "vCh02": "CH 02 — Chiamate: voice e video. Continuità dell’impronta SHA-256 del certificato DTLS, segnalazione firmata e TURN relay autenticato.",
     "vCh03": "CH 03 — Locale: database, identity e cache. Android Keystore protegge le chiavi di dominio; StrongBox è usato quando disponibile.",
     "vThreat": "Threat Engine e integrità",
-    "vThreatText": "Il motore locale distingue NORMAL, CAUTION, RESTRICTED e ISOLATED. Monitora errori di integrità, autenticazione e protocollo in 120 secondi. Può rifiutare operazioni o mettere record in quarantena senza cancellazione automatica.",
-    "vLimits": "Ambito e limitazioni",
-    "vLimitsText": "Vulcan è in sviluppo, non è certificato in modo indipendente e non è un nuovo cifrario. Il vault nativo è specifico per Android; i processi condividono l’UID dell’app, che può elaborare chiavi operative e testo in chiaro. Non si rivendicano protezione post-quantistica o isolamento totale. Il servizio riceve copie leggibili di messaggi e allegati soggetti a moderazione; i media temporanei sono esclusi."
+    "vThreatText": "Il motore locale distingue NORMAL, CAUTION, RESTRICTED e ISOLATED. Monitora errori di integrità, autenticazione e protocollo in 120 secondi. Può rifiutare operazioni o mettere record in quarantena senza cancellazione automatica."
   }
 };
 for (const [locale, values] of Object.entries(vulcanTechnicalTranslations)) Object.assign(networkTranslations[locale], values);
