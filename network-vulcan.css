@@ -105,3 +105,35 @@ small{flex:none;font-size:12px}
 .offer:nth-child(2) a,.offer a:hover,.offer a:focus-visible{background:var(--metal);color:#180d09}
 .availability{font-size:14px;max-width:720px;margin:auto}
 @media(max-width:920px){.offers{grid-template-columns:1fr;max-width:530px}.network-page .network-hero h1{max-width:18ch}#plans .cap{min-height:0;margin-bottom:12px}.amount{padding:12px 0}.use{margin:14px 0 20px}.amount b{font-size:38px}.offer{padding:23px}}
+
+/* Vulcan EM 3.3 technical overview — scoped to its existing section */
+.vem-tech{margin-top:52px;padding-top:34px;border-top:1px solid #f0b49230}
+.vem-tech>p:not(.network-kicker){max-width:900px;color:#c3c3cb;line-height:1.75}
+.vem-stats,.vem-columns{display:grid;gap:14px;margin-top:24px}
+.vem-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.vem-stats>div,.vem-panel,.vem-limits{border:1px solid #f0b49235;border-radius:16px;background:linear-gradient(140deg,#181b26,#101117);padding:clamp(16px,2vw,26px);min-width:0}
+.vem-stats strong{display:block;color:var(--rose);font-size:clamp(26px,4vw,42px);font-weight:750;line-height:1.12;font-variant-numeric:tabular-nums}
+.vem-stats span{display:block;color:#c3c3cb;margin-top:8px;font-size:13px;line-height:1.4}
+.vem-columns{grid-template-columns:repeat(2,minmax(0,1fr))}
+.vem-panel h3,.vem-limits h3{font-size:20px;color:var(--rose);margin:0 0 13px;line-height:1.35}
+.vem-panel p,.vem-limits p{font-size:14px;color:#c3c3cb;line-height:1.7;margin:12px 0 0}
+.vem-matrix-preview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:18px 0}
+.vem-matrix-preview>div{background:#0b0c10;padding:10px;border:1px solid #f0b49220;border-radius:10px;text-align:center}
+.vem-matrix-preview small,.vem-matrix-preview b{color:var(--rose);font-size:11px;display:block}
+.vem-dots{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin:12px 0}
+.vem-dots i{display:block;aspect-ratio:1;border-radius:50%;background:var(--rose);opacity:var(--a)}
+.vem-equations{display:grid;gap:5px;background:#090a0e;border-radius:8px;padding:12px;margin-top:16px}
+.vem-equations code{font-size:12px;white-space:normal;color:#f0b492;overflow-wrap:anywhere}
+.vem-flow{display:grid;gap:16px;margin:18px 0}
+.vem-flow>div{position:relative;text-align:center;background:#101117;border:1px solid #f0b49250;border-radius:9px;padding:10px;color:#f4d7c6;font-weight:650;font-size:14px}
+.vem-flow>div+div:before{position:absolute;content:'↓';color:var(--rose);top:-18px;left:50%;transform:translateX(-50%)}
+.vem-spec,.vem-limits{margin-top:18px}
+.vem-spec dl{margin:0}
+.vem-param{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px;padding:12px 0;border-top:1px solid #ffffff16;font-size:14px;line-height:1.5}
+.vem-param dt{font-weight:650;color:#e5e5e9}.vem-param dd{margin:0;color:#c3c3cb}
+.vem-states{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.vem-states span{font-size:11px;font-weight:700;border-radius:5px;padding:5px 8px;background:#1c352e;color:#b4ead4}
+.vem-states span:nth-child(2){background:#403320;color:#f9d4a0}.vem-states span:nth-child(3){background:#4a2827;color:#ffb9b1}.vem-states span:nth-child(4){background:#37304d;color:#d9ccff}
+.vem-limits{background:#151219;border-color:#f0b4924d}
+@media(max-width:750px){.vem-columns{grid-template-columns:1fr}.vem-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.vem-param{grid-template-columns:1fr;gap:4px}.vem-tech{margin-top:34px;padding-top:24px}}
+@media(max-width:380px){.vem-matrix-preview>div{padding:6px}.vem-dots{gap:2px}.vem-stats>div{padding:14px}}
