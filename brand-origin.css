@@ -1,0 +1,8 @@
+/* Compact international brand identity in the existing hero. */
+.stellar-origin{display:flex;align-items:center;gap:16px;max-width:max-content;margin:25px 0 28px;padding:12px 17px;border:1px solid #a9baff2c;border-radius:12px;background:linear-gradient(120deg,#202b464d,#12182666);box-shadow:0 8px 32px #0002}
+.stellar-origin-flags{display:flex;align-items:center;gap:9px;flex-shrink:0}
+.stellar-origin-flags img{display:block;width:auto;height:24px;border-radius:3px;box-shadow:0 0 0 1px #ffffff25;object-fit:contain}
+.stellar-origin-divider{display:block;width:1px;height:26px;background:#a9baff35}
+.stellar-origin p{font-family:Manrope,'DM Sans',sans-serif;font-size:13px;line-height:1.5;font-weight:600;color:#d9e1f2;margin:0;letter-spacing:.005em}
+.stellar-origin strong{font-weight:800;color:#a9baff}
+@media(max-width:480px){.stellar-origin{margin:20px 0 24px;padding:10px 12px;gap:12px;max-width:100%}.stellar-origin-flags{gap:7px}.stellar-origin-flags img{height:21px}.stellar-origin p{font-size:12px}}
