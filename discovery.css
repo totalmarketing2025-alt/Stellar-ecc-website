@@ -17,3 +17,11 @@
 .atlas-body section a{font-weight:650;color:var(--gold);margin-right:18px;font-size:16px}
 .atlas-body section a:after{content:' ↗';margin-left:8px}
 .atlas-body footer{padding:14px 0 48px;border-top:1px solid #ffffff26}
+.download-section .download-buttons{justify-content:center;margin-inline:auto}
+.download-section .download-buttons .download-button{line-height:1.45;padding-block:10px}
+.download-section .download-inner small{color:#b9c4d7;font-size:12px}
+.win-test{max-width:640px;margin:14px auto 0;background:#ffffff05;padding:14px 18px;border:1px solid #edba823d;border-radius:10px;line-height:1.55;font-size:14px;color:#dce4f0}
+.win-test strong,.atlas-body .win-heading{color:#f2c79a;font-weight:650}
+.win-test p{font-size:14px;margin:4px 0;color:#dce4f0}
+.win-test a{color:#b7d8f7;text-decoration:underline;text-underline-offset:3px;font-size:13px;display:inline-block;padding:5px 8px}
+.win-test a:hover{color:#fff}
