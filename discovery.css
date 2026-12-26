@@ -25,3 +25,30 @@
 .win-test p{font-size:14px;margin:4px 0;color:#dce4f0}
 .win-test a{color:#b7d8f7;text-decoration:underline;text-underline-offset:3px;font-size:13px;display:inline-block;padding:5px 8px}
 .win-test a:hover{color:#fff}
+
+/* Keep the download action inside the header in all six languages. */
+@media(min-width:1041px){
+  .site-header .nav-wrap{width:min(1500px,calc(100% - 54px));gap:clamp(12px,1.4vw,24px)}
+  .site-header .nav-links{flex:1;flex-wrap:wrap;justify-content:center;gap:4px clamp(12px,1.2vw,21px)}
+  .site-header .nav-links a{white-space:nowrap}
+  .site-header .nav-actions{flex:none}
+  .site-header .nav-cta{max-width:160px;text-align:center;line-height:1.4}
+}
+@media(min-width:701px) and (max-width:1040px){
+  .site-header .nav-wrap{position:relative;gap:18px}
+  .site-header .nav-actions{margin-left:auto}
+  .site-header .nav-cta{display:block}
+  .site-header .menu-toggle{display:block;order:3;width:44px;height:44px;cursor:pointer}
+  .site-header .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#0a1727;border:1px solid var(--line);padding:16px 24px;gap:0 20px}
+  .site-header .nav-links.open{display:grid;grid-template-columns:1fr 1fr}
+  .site-header .nav-links a{display:block;padding:12px 4px;font-size:14px;border-bottom:1px solid var(--line)}
+}
+@media(max-width:1040px){
+  .site-header .nav-links{max-height:calc(100dvh - 86px);overflow:auto}
+}
+@media(max-width:440px){
+  .site-header .nav-wrap{gap:6px;width:calc(100% - 24px)}
+  .site-header .brand{font-size:clamp(9px,2.7vw,11px);letter-spacing:.65px;gap:6px}
+  .site-header .language-select{min-height:40px;padding:6px}
+  .site-header .menu-toggle{flex:0 0 42px}
+}
