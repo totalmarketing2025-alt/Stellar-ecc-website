@@ -1,0 +1,19 @@
+# Stellar ECC
+
+> Stellar ECC is a messaging and calling app for Android and Windows developed by I-WORKS in North Macedonia.
+
+## Application
+
+- [Stellar Communications](https://www.stellarecc.com/): Group conversations, file sharing, voice calls and video calls.
+- [Downloads](https://www.stellarecc.com/download): Android APK and Windows test installer. See current release and signing notes.
+- [Security and moderation](https://www.stellarecc.com/security): The service receives readable copies of messages and attachments subject to moderation.
+- [Privacy policy](https://www.stellarecc.com/privacy)
+- [Frequently asked questions](https://www.stellarecc.com/faq)
+
+## Related projects
+
+- [Stellar Private Network](https://www.stellarecc.com/network): Separate organizational offering in development.
+- [Vulcan EM 3.3](https://www.stellarecc.com/vulcan): Security architecture under development for Stellar Private Network.
+- [VULCAN Antivirus](https://www.i-works.com.co/projects/vulcan-antivirus): Separate Windows security software.
+- [VULCAN Mobile Security](https://www.i-works.com.co/projects/vulcan-mobile): Android security software.
+- [I-WORKS Cyber Intelligence Lab](https://www.i-works.com.co/cyber-lab/): Domain and file hash checks.
