@@ -8,10 +8,87 @@
   let active = null;
   let generation = 0;
   const inlinePlayers = new Map();
-  function syncInline() {
-    inlinePlayers.forEach(player => player.sync());
+  // Start once at page load. Scrolling only changes which views need painting.
+  // Each illustration reads the same time, including when the dialog is expanded.
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const views = new Set();
+  let paused = false, away = false, suspended = document.hidden;
+  let anchor = performance.now(), held = 0, phaseOffset = 0;
+  let raf = 0, timer = 0;
+  const now = () => held + (paused || suspended ? 0 : Math.max(0,performance.now()-anchor));
+  const progress = () => (now()+phaseOffset)%duration;
+  const canDraw = view => view.visible && (!active || view.dialog);
+  function schedule(){
+    if (raf || timer || paused || suspended || !Array.from(views).some(canDraw)) return;
+    // Reduced motion uses static illustrations. Advance labels and time without panning.
+    if (reduced.matches) timer=setTimeout(draw,1005-progress()%1000);
+    else raf=requestAnimationFrame(draw);
   }
-
+  function draw(){
+    timer=raf=0;
+    const at=now();
+    for (const v of views){
+      if (canDraw(v) && (reduced.matches || at-v.last>=v.interval)){
+        v.last=at;
+        v.paint();
+      }
+    }
+    schedule();
+  }
+  function sync(){
+    cancelAnimationFrame(raf);
+    clearTimeout(timer);
+    raf=timer=0;
+    for (const v of views){
+      v.refresh();
+      v.last=-Infinity;
+    }
+    if (!suspended) draw();
+  }
+  function changeState(stop, hidden){
+    held=now();
+    anchor=performance.now();
+    paused=stop;
+    suspended=hidden;
+    sync();
+  }
+  function visibility() {changeState(paused,away||document.hidden);}
+  document.addEventListener('visibilitychange',visibility);
+  window.addEventListener('pagehide',()=>{away=true;visibility()});
+  window.addEventListener('pageshow',()=>{
+    away=false;
+    for(const view of views){
+      const box=view.element.getBoundingClientRect();
+      view.visible=view.dialog || (box.bottom>0 && box.top<innerHeight) || !('IntersectionObserver' in window);
+    }
+    visibility();
+  });
+  if(reduced.addEventListener) reduced.addEventListener('change',sync);
+  else if(reduced.addListener) reduced.addListener(sync);
+  const timeline=window.stellarPlayback={
+    now, progress, reduced, sync,
+    get paused(){return paused},
+    toggle(){changeState(!paused,suspended)},
+    select(index,play=false){
+      phaseOffset=(index*phase-now()%duration+duration)%duration;
+      changeState(play?false:paused,suspended);
+    },
+    subscribe(element,paint,refresh,interval,dialog=false){
+      const view={element,paint,refresh,interval,dialog,visible:true,last:-Infinity};
+      views.add(view);
+      let observer;
+      if(!dialog && 'IntersectionObserver' in window){
+        observer=new IntersectionObserver(entries=>{
+          if(!views.has(view))return;
+          view.visible=entries[entries.length-1].isIntersecting;
+          if(view.visible)sync();
+        });
+        observer.observe(element);
+      }
+      sync();
+      return ()=>{observer?.disconnect();views.delete(view);sync()};
+    }
+  };
   function symbol(path) {
     return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">' + path + '</svg>';
   }
@@ -139,7 +216,6 @@
     const origin = document.activeElement;
     const root = document.documentElement;
     const prevOverflow = root.style.overflow;
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
     const d = document.createElement(inline ? 'div' : 'dialog');
     d.className = inline ? 'stellar-flow sf-inline' : 'stellar-flow';
     if (inline) d.setAttribute('role','region');
@@ -151,7 +227,7 @@
           <button type="button" class="sf-close">${inline ? icons.expand : icons.close}</button>
         </div>
         ${art}
-        <div class="sf-descriptions" aria-live="${inline ? 'off' : 'polite'}" aria-atomic="true">
+        <div class="sf-descriptions" aria-live="off" aria-atomic="true">
           ${products.map((_,i)=>'<div class="sf-text" aria-hidden="true"><strong></strong><h3></h3><p></p></div>').join('')}
         </div>
         <div class="sf-rail">
@@ -236,12 +312,15 @@
         return {points,g,offset:offset+index*.137};
       });
     });
-    let t = 0, start = 0, running = false, frame = 0, shown = -1, second = -1, closed = false;
+    let shown = -1, second = -1, closed = false, unsubscribe;
     function render(){
+      if (closed) return;
+      if (!d.isConnected) {cleanup();return;}
+      const t=timeline.progress();
       const ix = Math.min(2,Math.floor(t / phase));
       const x = (t - ix * phase) / phase;
       const motion = !reduced.matches;
-      const p = motion && (running || x>0) ? x : .8;
+      const p = motion ? x : .8;
       const changed = shown !== ix;
       if (changed) {
         shown = ix;
@@ -259,8 +338,8 @@
         second = seconds;
         elapsed.textContent = clock(seconds)+' / '+clock(duration/1000);
       }
-      bars.forEach((bar,i)=>bar.style.transform='scaleX('+bound(t/phase-i)+')');
-      if (!motion && !changed && x !== 0 && x !== 1) return;
+      bars.forEach((bar,i)=>bar.style.transform='scaleX('+(motion ? bound(t/phase-i) : Number(i<=ix))+')');
+      if (!motion && !changed) return;
       canvas.style.transform='scale('+(motion?1+.04*ease(x*4)-.04*ease((x-.84)*6.25):1)+')';
       orbits.setAttribute('transform','rotate('+(motion?t*.021:20)+' 126 114)');
       const z = .89 + .11*ease(6*p);
@@ -288,127 +367,48 @@
         alert.setAttribute('transform','translate(0 '+(20*(1-reveal))+')');
       }
     }
-    let visible = !inline;
-    let away = false;
-    let observer = null;
-    let intent = 'auto';
-    let lastDraw = -Infinity;
-    const wantsPlay = () => intent === 'play' || (intent === 'auto' && !reduced.matches);
-    function controls() {
-      const state = wantsPlay() ? 'pause' : t === duration ? 'replay' : 'play';
-      toggle.innerHTML = icons[state];
+    function controls(){
+      const state=timeline.paused?'play':'pause';
+      toggle.innerHTML=icons[state];
       label(toggle,copy[state]);
-      $('.sf-replay').hidden = t === duration;
-    }
-    function tick(now) {
-      if (!running || closed) return;
-      if (!d.isConnected) { cleanup(); return; }
-      const delta = Math.max(0,now-start);
-      if (!inline && delta >= duration) {
-        intent = 'pause';
-        t = duration;
-        sync();
-        return;
-      }
-      if (now-lastDraw >= 1000/40 || (inline && delta >= duration)) {
-        if (inline && delta >= duration) start += Math.floor(delta/duration)*duration;
-        t = delta % duration;
-        lastDraw = now;
-        render();
-      }
-      frame = requestAnimationFrame(tick);
-    }
-    function sync() {
-      if (closed) return;
-      cancelAnimationFrame(frame);
-      running = wantsPlay() && visible && !document.hidden && !away && (!inline || !active);
-      start = performance.now()-t;
-      lastDraw = -Infinity;
-      render();
-      controls();
-      if (running) frame = requestAnimationFrame(tick);
     }
     function cleanup() {
-      if (closed) return;
-      closed = true;
-      cancelAnimationFrame(frame);
-      observer?.disconnect();
-      window.removeEventListener('scroll',checkBounds);
-      window.removeEventListener('resize',checkBounds);
-      document.removeEventListener('visibilitychange',sync);
+      if(closed)return;
+      closed=true;
       document.removeEventListener('translate',onTranslate);
-      window.removeEventListener('pagehide',pageHide);
-      window.removeEventListener('pageshow',pageShow);
-      if (reduced.removeEventListener) reduced.removeEventListener('change',motionChange);
-      else reduced.removeListener(motionChange);
-      if (d.open) d.close();
+      if(d.open)d.close();
       d.remove();
-      if (inline) {
-        inlinePlayers.delete(host);
-      } else {
-        root.style.overflow = prevOverflow;
-        active = null;
-        syncInline();
-        if (origin && origin.isConnected) origin.focus({preventScroll:true});
+      if(inline)inlinePlayers.delete(host);
+      else {
+        root.style.overflow=prevOverflow;
+        active=null;
+        if(origin && origin.isConnected)origin.focus({preventScroll:true});
       }
+      unsubscribe?.();
     }
-    function checkBounds() {
-      const r = d.getBoundingClientRect();
-      const next = r.width > 0 && r.height > 0 && r.top < innerHeight &&
-        r.bottom > 0 && r.left < innerWidth && r.right > 0;
-      if (visible !== next) { visible=next; sync(); }
-    }
-    function pageHide() { away=true; sync(); }
-    function pageShow() { away=false; sync(); }
-    function motionChange() {
-      if (reduced.matches && intent === 'play') intent = 'auto';
-      shown = -1;
-      sync();
-    }
-    phases.forEach((button,i) => {
+    phases.forEach((button,i)=>{
       button.style.setProperty('--sf-tint',tints[i]);
-      button.onclick = () => { t=i*phase; sync(); };
+      button.onclick=()=>timeline.select(i);
     });
-    toggle.onclick = () => {
-      if (t === duration) t=0;
-      intent = wantsPlay() ? 'pause' : 'play';
-      sync();
-    };
-    $('.sf-replay').onclick = () => { t=0; intent='play'; sync(); };
-    document.addEventListener('visibilitychange',sync);
+    toggle.onclick=timeline.toggle;
+    $('.sf-replay').onclick=()=>timeline.select(0,true);
     document.addEventListener('translate',onTranslate);
-    window.addEventListener('pagehide',pageHide);
-    window.addEventListener('pageshow',pageShow);
-    if (reduced.addEventListener) reduced.addEventListener('change',motionChange);
-    else reduced.addListener(motionChange);
     translate(copy);
-    if (inline) {
+    if(inline){
       $('.sf-close').setAttribute('aria-haspopup','dialog');
-      $('.sf-close').onclick = () => showFlow(copy);
-      if ('IntersectionObserver' in window) {
-        observer = new IntersectionObserver(([entry]) => {
-          visible = entry.isIntersecting && entry.intersectionRatio > 0;
-          sync();
-        }, {threshold:[0,0.01]});
-        observer.observe(d);
-      } else {
-        checkBounds();
-        window.addEventListener('scroll',checkBounds,{passive:true});
-        window.addEventListener('resize',checkBounds);
-      }
+      $('.sf-close').onclick=()=>showFlow(copy);
     } else {
       $('.sf-close').onclick = cleanup;
       d.oncancel = e => {e.preventDefault(); cleanup();};
       d.onclose = cleanup;
       d.onclick = e => {if (e.target===d) cleanup();};
       active = cleanup;
-      syncInline();
       root.style.overflow = 'hidden';
       d.showModal();
       toggle.focus({preventScroll:true});
     }
-    sync();
-    return {sync,update:translate,destroy:cleanup};
+    unsubscribe=timeline.subscribe(d,render,()=>{shown=-1;controls()},25,!inline);
+    return {sync:timeline.sync,update:translate,destroy:cleanup};
   }
   function showFlow(copy) {
     if (active) active();

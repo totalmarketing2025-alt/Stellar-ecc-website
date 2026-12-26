@@ -77,12 +77,10 @@ function rasterEarth(img,canvas){
  }
 }
 function globe(){
- const pref=matchMedia('(prefers-reduced-motion: reduce)');
- const reduce={matches:pref.matches};
+ const timeline=window.stellarPlayback;
+ const pref=timeline.reduced;
  const pause=document.querySelector('#pauseGlobe');
- let epoch=performance.now(),elapsedAtPause=0;
- const timeNow=()=>reduce.matches?elapsedAtPause:performance.now()-epoch;
-
+ const timeNow=timeline.now;
  const $=id=>document.getElementById(id),box=$('orb'),canvas=$('routes'),c=canvas.getContext('2d'),label=$('marker');
  let surface=$('surface'),texture,w,h,r,x0,y0,dpi,n,drag=null,rotation=0,clock=0,released=0,previous=NaN;
  const {sin,cos,PI}=Math,rad=PI/180,tilt=31*rad;
@@ -139,13 +137,13 @@ function globe(){
  }
  function ring(x,y,R,color,width=1){c.beginPath();c.arc(x,y,R,0,PI*2);c.lineWidth=width;c.strokeStyle=color;c.stroke()}
  function render(){
-  clock=(timeNow()-origin)/1000;
+  clock=pref.matches ? 0 : (timeNow()-origin)/1000;
   // Bring the hub back into view after the visitor rotates the globe.
-  if(rotation&&drag===null&&!reduce.matches&&clock>released+3){
+  if(rotation&&drag===null&&!timeline.paused && !pref.matches&&clock>released+3){
     const u=Math.min(1,(clock-released-3)/2.4);
     rotation=releaseAngle*(1-u*u*(3-2*u))
   }
-  const elapsed=(timeNow()-cameraStart)/1000;
+  const elapsed=pref.matches ? 0 : (timeNow()-cameraStart)/1000;
   const yaw=rad*(21.43+rotation+(26*sin(elapsed*PI/23)));
   const pulseTime=clock;
   if(texture&&(!Number.isFinite(previous)||Math.abs(yaw-previous)>.00095)){texture(n,yaw,tilt);previous=yaw}
@@ -158,7 +156,7 @@ function globe(){
   c.save();c.translate(lightX,lightY);c.rotate(-.68);c.scale(1,.04);flare(0,0,r*.48,'#2dbfff77');c.restore();
   c.setLineDash([1,6]);ring(0,0,r*1.09,'#579fea6b');c.setLineDash([]);
   for(let i=0;i<120;i++){
-   const u=i*PI/60+(reduce.matches?0:clock*.062),rr=i%10===0?1.114:1.083;
+   const u=i*PI/60+clock*.062,rr=i%10===0?1.114:1.083;
    line([[r*1.074*cos(u),r*1.074*sin(u),0],[r*rr*cos(u),r*rr*sin(u),0]],1,i%10?'#5faaff43':'#b9eeff95')
   }
   c.save();c.rotate(-.35);c.beginPath();c.ellipse(0,0,r*1.29,r*.74,0,-.97,.97);c.strokeStyle='#49c6ff4d';c.stroke();
@@ -214,8 +212,8 @@ function globe(){
   // Each stage has an identifying pulse on the outer ring, away from the
   // terrestrial map. These paths illustrate the distribution of public lists.
   const stops=[-2.24,-.12,2.14], colors=['#6aebff','#72aaff','#b393ff'];
-  const loop=(clock/6)%3,step=Math.floor(loop),f=loop-step;
-  box.dataset.phase=step;
+  const loop=timeline.progress()/6000,step=Math.floor(loop),f=pref.matches ? 0 : loop-step;
+  if(box.dataset.phase!==String(step))box.dataset.phase=String(step);
   const begin=stops[step],end=step===2?stops[0]+PI*2:stops[step+1];
   const angle=begin+(end-begin)*(.5-.5*cos(f*PI));
   const rr=r*1.155;
@@ -258,22 +256,14 @@ function globe(){
  const reset=$('rotateBtn');
 
  function update(){
-   pause.setAttribute('aria-label',reduce.matches?window.words.play:window.words.pause);
+   pause.setAttribute('aria-label',timeline.paused?window.words.play:window.words.pause);
    pause.title=pause.getAttribute('aria-label');
-   pause.querySelector('use').setAttribute('href',reduce.matches?'#play':'#pause');
+   pause.querySelector('use').setAttribute('href',timeline.paused?'#play':'#pause');
    reset.title=window.words.reset;
    reset.setAttribute('aria-label',reset.title);
    box.setAttribute('aria-label',window.words.illustration);
-   document.documentElement.classList.toggle('motion-off',reduce.matches);
  }
- function setPaused(value){
-   if(value===reduce.matches)return;
-   if(value)elapsedAtPause=timeNow();
-   else epoch=performance.now()-elapsedAtPause;
-   reduce.matches=value; update(); render()
- }
- pause.onclick=()=>setPaused(!reduce.matches);
- pref.addEventListener('change',event=>setPaused(event.matches));
+ pause.onclick=timeline.toggle;
  reset.onclick=()=>{cameraStart=timeNow();rotation=releaseAngle=0;render()};
  canvas.onpointerdown=e=>{drag=e.clientX;canvas.setPointerCapture(e.pointerId)};
  canvas.onpointermove=e=>{if(drag===null)return;rotation+=(drag-e.clientX)*.32;drag=e.clientX;render()};
@@ -281,17 +271,11 @@ function globe(){
    drag=null;released=(timeNow()-origin)/1000;
    releaseAngle=rotation=((rotation%360)+540)%360-180
  };
- let visible=true,last=-1000;
- const frame=now=>{
-   if(visible&&!document.hidden&&!document.querySelector('dialog[open]')&&!reduce.matches&&now-last>32){
-      render();last=now
-   }
-   requestAnimationFrame(frame)
- };
- new ResizeObserver(resize).observe(box);
- new IntersectionObserver(entries=>{visible=entries[0].isIntersecting; if(visible)resize()}).observe(box);
+ if('ResizeObserver' in window)new ResizeObserver(resize).observe(box);
+ else window.addEventListener('resize',resize);
  document.addEventListener('translate',()=>{update();resize()});
- resize();update();requestAnimationFrame(frame)
+ window.addEventListener('pageshow',resize);
+ resize();
+ timeline.subscribe(box,render,update,32);
 }
 globe();
-
