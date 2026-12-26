@@ -1,0 +1,160 @@
+dialog.stellar-flow {
+  --sf-hue:#62dcff;
+  --sf-pad:clamp(18px,4.3vw,40px);
+  position:fixed;
+  inset:0;
+  width:min(790px,94vw);
+  max-width:none;
+  max-height:94vh;
+  max-height:94dvh;
+  overflow:auto;
+  overscroll-behavior:contain;
+  margin:auto;
+  padding:0;
+  color:#f1f6ff;
+  color-scheme:dark;
+  background:#080e1d;
+  border:1px solid #52658a85;
+  box-shadow:0 32px 110px #000c,0 0 80px #5477fc1a;
+  border-radius:26px;
+  font:500 16px/1.5 Manrope,system-ui,sans-serif;
+  scrollbar-width:thin;
+  scrollbar-color:#31476e #080e1d;
+}
+dialog.stellar-flow::backdrop { background:#020612df;backdrop-filter:blur(12px); }
+.stellar-flow * {box-sizing:border-box;}
+.stellar-flow .sf-shell {background:linear-gradient(135deg,#0d192e 0%,#060b16 48%,#0d1226 100%);}
+.stellar-flow button {display:flex;align-items:center;justify-content:center;cursor:pointer;border:0;font:inherit;color:inherit;background:none;padding:0;min-width:0;touch-action:manipulation;}
+.stellar-flow button:focus-visible {outline:2px solid #9de6ff;outline-offset:3px;}
+.stellar-flow button[hidden] {display:none;}
+.stellar-flow button svg {width:20px;height:20px;}
+.stellar-flow .sf-head {display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px var(--sf-pad) 14px;border-bottom:1px solid #cadbff15;}
+.stellar-flow .sf-title {font:720 clamp(16px,2.4vw,21px)/1.28 Manrope,system-ui,sans-serif;letter-spacing:-.03em;margin:0;color:#e4edff;text-wrap:balance;}
+.stellar-flow .sf-close,.stellar-flow .sf-replay {background:#14213a;border:1px solid #354660;border-radius:50%;width:42px;height:42px;flex-shrink:0;color:#dbe9ff;}
+.stellar-flow .sf-close:hover,.stellar-flow .sf-replay:hover {background:#233455;color:#fff;}
+.stellar-flow .sf-visual {position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 52% 44%,#152951aa,transparent 72%),linear-gradient(180deg,#060b16,#091126 75%,transparent);}
+.stellar-flow .sf-visual::before {content:"";position:absolute;inset:0;background-image:linear-gradient(#8dbbff0a 1px,transparent 1px),linear-gradient(90deg,#8dbbff0a 1px,transparent 1px);background-size:38px 38px;mask-image:radial-gradient(ellipse at center,#000,transparent 85%);pointer-events:none;}
+.stellar-flow .sf-canvas {width:min(100%,680px,72vh);width:min(100%,680px,72dvh);aspect-ratio:520/230;position:relative;margin:0 auto;color:var(--sf-hue);transform-origin:50% 50%;will-change:transform;}
+.stellar-flow .sf-canvas svg {display:block;width:100%;height:100%;overflow:visible;}
+.stellar-flow .sf-emblem {position:absolute;left:24.23%;top:49.565%;width:17.5%;aspect-ratio:1;transform:translate(-50%,-50%);display:grid;place-items:center;}
+.stellar-flow .sf-emblem img {display:block;grid-area:1/1;width:96%;height:96%;object-fit:contain;opacity:0;border-radius:24%;filter:drop-shadow(0 3px 9px #03071a90);}
+.stellar-flow .sf-emblem img:first-child {width:119%;height:100%;max-width:none;border-radius:0;}
+.stellar-flow .sf-light {filter:drop-shadow(0 0 4px currentColor);}
+.stellar-flow .sf-descriptions {display:grid;padding:8px var(--sf-pad) 6px;text-align:center;}
+.stellar-flow .sf-text {grid-area:1/1;min-width:0;visibility:hidden;align-self:start;}
+.stellar-flow .sf-text[aria-hidden=false] {visibility:visible;}
+.stellar-flow .sf-text strong {display:block;color:var(--sf-hue);font-size:12px;font-weight:800;line-height:1.35;letter-spacing:.13em;text-transform:uppercase;}
+.stellar-flow .sf-text h3 {font:760 clamp(22px,3.8vw,34px)/1.18 Manrope,system-ui,sans-serif;letter-spacing:-.035em;text-wrap:balance;margin:7px 0 10px;color:white;}
+.stellar-flow .sf-text p {font:500 clamp(14px,2.2vw,16px)/1.55 Manrope,system-ui,sans-serif;letter-spacing:0;color:#b8c6e0;text-wrap:pretty;margin:0 auto;max-width:580px;}
+.stellar-flow .sf-rail {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:12px var(--sf-pad) 8px;}
+.stellar-flow .sf-rail button {flex-direction:column;gap:12px;align-items:stretch;justify-content:start;border-radius:6px;padding:10px 0;}
+.stellar-flow .sf-strip {display:block;position:relative;overflow:hidden;background:#263652;border-radius:20px;height:4px;}
+.stellar-flow .sf-strip i {position:absolute;inset:0;display:block;background:var(--sf-tint);transform-origin:left;transform:scaleX(0);}
+.stellar-flow .sf-rail button[aria-pressed=true] .sf-strip {background:color-mix(in srgb,var(--sf-tint) 32%,#15213b);box-shadow:0 0 12px color-mix(in srgb,var(--sf-tint) 24%,transparent);}
+.stellar-flow .sf-brand {display:flex;gap:8px;align-items:center;justify-content:center;color:#97a8c8;font-size:13px;line-height:1.3;}
+.stellar-flow .sf-brand img {width:25px;height:25px;object-fit:contain;border-radius:6px;opacity:.65;}
+.stellar-flow .sf-rail button:first-child img {width:31px;border-radius:0;}
+.stellar-flow .sf-rail :is([aria-pressed=true],button:hover) .sf-brand {color:var(--sf-tint);}
+.stellar-flow .sf-rail :is([aria-pressed=true],button:hover) img {opacity:1;filter:drop-shadow(0 0 6px color-mix(in srgb,var(--sf-tint) 32%,transparent));}
+.stellar-flow .sf-tools {display:flex;align-items:center;gap:11px;border-top:1px solid #c6d6ff17;padding:16px var(--sf-pad) 19px;}
+.stellar-flow .sf-toggle {background:var(--sf-hue);color:#060b16;width:46px;height:46px;border-radius:50%;flex:none;}
+.stellar-flow .sf-toggle:hover {background:#dcf6ff;}
+.stellar-flow .sf-time {font-weight:700;font-size:13px;line-height:1.3;color:#d3def3;letter-spacing:.04em;font-variant-numeric:tabular-nums;white-space:nowrap;margin-left:4px;}
+.stellar-flow .sf-example {margin-left:auto;text-align:right;color:#98aaca;font-size:12px;line-height:1.4;overflow-wrap:anywhere;}
+@media(max-width:560px) {
+  dialog.stellar-flow {border-radius:20px;}
+  .stellar-flow .sf-head {gap:10px;padding-block:12px;}
+  .stellar-flow .sf-canvas {margin-block:9px;width:100%;}
+  .stellar-flow .sf-text strong {font-size:11px;}
+  .stellar-flow .sf-rail {gap:6px;padding-block:7px;}
+  .stellar-flow .sf-brand {flex-direction:column;font-size:11px;gap:6px;text-wrap:balance;}
+  .stellar-flow .sf-brand img {height:23px;width:23px;}
+  .stellar-flow .sf-tools {gap:8px;padding-block:12px;}
+  .stellar-flow .sf-time {letter-spacing:0;font-size:12px;margin-left:1px;}
+  .stellar-flow .sf-example {font-size:11px;}
+}
+@media(max-height:540px) and (orientation:landscape) {
+  dialog.stellar-flow {--sf-pad:18px;border-radius:16px;}
+  .stellar-flow .sf-shell {display:grid;grid-template-columns:43% 57%;align-items:center;}
+  .stellar-flow .sf-head,.stellar-flow .sf-rail,.stellar-flow .sf-tools {grid-column:1/-1;padding-block:6px;}
+  .stellar-flow .sf-descriptions {text-align:left;padding:10px 15px 10px 5px;}
+  .stellar-flow .sf-text h3 {font-size:20px;margin:4px 0;}
+  .stellar-flow .sf-text p {font-size:13px;line-height:1.35;}
+  .stellar-flow .sf-brand {flex-direction:row;font-size:11px;gap:6px;}
+  .stellar-flow .sf-rail button {padding-block:5px;gap:6px;}
+  .stellar-flow .sf-toggle,.stellar-flow .sf-close,.stellar-flow .sf-replay {height:38px;width:38px;}
+}
+
+/* Embedded sequence stays in the page flow, with independent playback controls. */
+.stellar-flow.sf-inline {
+  --sf-hue:#62dcff;
+  --sf-pad:clamp(18px,3.4vw,38px);
+  width:100%;
+  min-width:0;
+  margin-block:clamp(26px,4vw,52px);
+  color:#f1f6ff;
+  color-scheme:dark;
+  font:500 16px/1.5 Manrope,system-ui,sans-serif;
+  overflow:hidden;
+  border:1px solid #52658a72;
+  border-radius:24px;
+  background:#080e1d;
+  box-shadow:0 20px 64px #0002;
+  isolation:isolate;
+}
+.stellar-flow.sf-inline .sf-shell {
+  display:grid;
+  grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);
+  grid-template-areas:"heading heading" "visual copy" "rail rail" "tools tools";
+  background:radial-gradient(ellipse at 24% 45%,#122444a3,transparent 60%),linear-gradient(112deg,#091325,#090f1c 60%,#101728);
+}
+.stellar-flow.sf-inline .sf-head {grid-area:heading;padding-block:13px;}
+.stellar-flow.sf-inline .sf-visual {
+  grid-area:visual;
+  display:grid;
+  align-items:center;
+  background:radial-gradient(ellipse at 50% 50%,#142e57aa,transparent 68%);
+  min-width:0;
+  align-self:stretch;
+  overflow:hidden;
+  padding:clamp(8px,1.5vw,22px) 0;
+  mask-image:linear-gradient(to right,transparent,#000 6% 93%,transparent);
+}
+.stellar-flow.sf-inline .sf-canvas {width:min(100%,670px);margin:0 auto;max-width:none;}
+.stellar-flow.sf-inline .sf-descriptions {grid-area:copy;align-self:center;padding:28px var(--sf-pad) 28px 20px;text-align:left;min-width:0;}
+.stellar-flow.sf-inline .sf-text {align-self:center;overflow-wrap:anywhere;}
+.stellar-flow.sf-inline .sf-text h3 {font-size:clamp(26px,2.65vw,36px);margin:11px 0 14px;}
+.stellar-flow.sf-inline .sf-text p {font-size:clamp(15px,1.25vw,17px);margin:0;line-height:1.58;}
+.stellar-flow.sf-inline .sf-rail {grid-area:rail;padding-block:5px 12px;gap:14px;}
+.stellar-flow.sf-inline .sf-rail button {padding-block:8px;gap:13px;}
+.stellar-flow.sf-inline .sf-tools {grid-area:tools;padding-block:13px;}
+.stellar-flow.sf-inline .sf-toggle,.stellar-flow.sf-inline .sf-close,.stellar-flow.sf-inline .sf-replay {height:44px;width:44px;}
+@media (max-width:800px) {
+  .stellar-flow.sf-inline {border-radius:20px;}
+  .stellar-flow.sf-inline .sf-shell {
+    grid-template-columns:minmax(0,1fr);
+    grid-template-areas:"heading" "visual" "copy" "rail" "tools";
+  }
+  .stellar-flow.sf-inline .sf-visual {padding:8px 0;}
+  .stellar-flow.sf-inline .sf-canvas {width:min(100%,520px);}
+  .stellar-flow.sf-inline .sf-head {padding-block:10px;}
+  .stellar-flow.sf-inline .sf-descriptions {text-align:center;padding:6px var(--sf-pad) 8px;}
+  .stellar-flow.sf-inline .sf-text {align-self:start;}
+  .stellar-flow.sf-inline .sf-text h3 {font-size:clamp(21px,4.4vw,27px);margin:6px 0 8px;}
+  .stellar-flow.sf-inline .sf-text p {margin:0 auto;font-size:clamp(14px,2.5vw,16px);}
+  .stellar-flow.sf-inline .sf-rail {gap:8px;padding-block:8px;}
+}
+@media (max-width:560px) {
+  .stellar-flow.sf-inline .sf-brand {flex-direction:column;gap:6px;font-size:11px;}
+  .stellar-flow.sf-inline .sf-rail button {gap:10px;}
+  .stellar-flow.sf-inline .sf-tools {gap:8px;padding-block:10px;}
+  .stellar-flow.sf-inline .sf-example {font-size:11px;line-height:1.35;}
+}
+@media (max-width:370px) {
+  .stellar-flow.sf-inline {--sf-pad:14px;}
+  .stellar-flow.sf-inline .sf-tools {gap:6px;}
+  .stellar-flow.sf-inline .sf-time {font-size:11px;}
+}
+@media (prefers-reduced-motion:reduce) {
+  .stellar-flow .sf-canvas {will-change:auto;}
+}

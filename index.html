@@ -1,182 +1,113 @@
 <!doctype html>
 <html lang="en">
-<head><meta name="msvalidate.01" content="A4F10851CAB9592DF68FF79E0A99D568"><meta name="google-site-verification" content="S1KjDyTZUwTtuSigQIBA6I8fR3_SsmNb8_jBdtrpCag">
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#05060a">
-  <title>Stellar ECC | Group chats and calls on Android and Windows</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="icon" type="image/png" href="/stellar-logo.png?v=2">
-  <link rel="stylesheet" href="/styles.css">
-<style id="stellar-v2-styles">
-:root{--bg:#05060a;--bg-soft:#0e1016;--panel:#161925;--panel-2:#1b2030;--ink:#f2f3f7;--muted:#8b8fa3;--muted-2:#7b869d;--line:#ffffff1b;--accent:#779aff;--accent-strong:#a9baff;--max:1200px}
-body{background:#05060a;color:#f2f3f7}.site-header{background:#05060aef;border-bottom:1px solid #ffffff18}.brand b{color:#8ca8ff}.nav-cta,.button-primary{background:#4a7cff!important;color:#fff!important;border-color:#4a7cff!important}.nav-cta:hover,.button-primary:hover{background:#648fff!important}
-.hero{min-height:710px;background:radial-gradient(ellipse at 77% 42%,#1a2853 0%,#080c18 43%,#05060a 78%);overflow:hidden}.hero-grid,.hero-orb,.hero-index{display:none!important}.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;min-height:700px;padding:70px 0}.hero h1{font-family:Manrope,sans-serif;font-weight:800;font-size:clamp(44px,5.6vw,77px);letter-spacing:-.055em;line-height:1.12;max-width:680px}.hero h1 span{color:#9bb5ff}.hero-copy{max-width:560px}.hero-meta{margin-top:40px}.stellar-device{width:294px;height:580px;background:#05060a;border:7px solid #30394b;border-radius:43px;box-shadow:inset 0 0 0 1px #7080a2,0 35px 90px #000c,0 0 80px #4a7cff20;position:relative;overflow:hidden;margin:auto;transform:rotate(3deg);animation:stellarFloat 7s ease-in-out infinite}.stellar-device:before{content:"";display:block;width:82px;height:17px;background:#30394b;border-radius:0 0 14px 14px;margin:auto}.stellar-device-inner{padding:17px 15px;color:#f2f3f7;font-family:'DM Sans',sans-serif}.stellar-appbar{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:15px;margin-bottom:16px}.stellar-appbar-title{white-space:nowrap}.stellar-brand-sparkle{color:#8B5CF6;text-shadow:0 0 12px #8B5CF6,0 0 5px #8B5CF6}.stellar-search{background:#121621;border:1px solid #252d40;border-radius:11px;color:#7e8da8;font-size:11px;padding:12px;margin-bottom:13px}.stellar-chatrow{display:flex;gap:10px;align-items:center;border-bottom:1px solid #222838;padding:13px 0}.stellar-avatar{flex:0 0 40px;width:40px;height:40px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(140deg,#4a7cff,#8b5cf6);font-weight:800;font-size:15px}.stellar-chatrow strong{font-size:12px}.stellar-chatrow p{font-size:10px;color:#8793aa;margin:2px 0 0}.stellar-chatrow small{margin-left:auto;align-self:flex-start;color:#7e899e;font-size:9px}.stellar-device-nav{position:absolute;bottom:12px;left:13px;right:13px;background:#131a29;border:1px solid #2a354c;border-radius:15px;padding:10px;display:flex;justify-content:space-around;color:#9ab2ed}
-.stellar-showcase{background:#080b12;padding:100px 0;border-top:1px solid #ffffff12;border-bottom:1px solid #ffffff12}.stellar-showcase h2{font:800 clamp(32px,4.3vw,55px)/1.18 Manrope;letter-spacing:-.045em;margin:15px 0}.stellar-showcase h2 span{color:#9bb5ff}.stellar-showcase-intro{max-width:680px;color:#9da9c0}.stellar-showcase-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center;margin-top:50px}.stellar-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:25px 0}.stellar-tab{border:1px solid #303a50;background:#151b28;border-radius:8px;color:#aab5c9;padding:10px 14px;font-size:12px;cursor:pointer;transition:background .2s,transform .2s}.stellar-tab:hover{transform:translateY(-2px)}.stellar-tab[aria-selected=true]{background:#233c70;border-color:#6187e6;color:#fff}.stellar-showcase-copy h3{font:800 27px Manrope;line-height:1.3}.stellar-showcase-copy p{color:#9ca9c0;max-width:490px}.stellar-showcase-stage{min-height:670px;border:1px solid #29334b;border-radius:24px;background:radial-gradient(circle at 50% 42%,#1b2a4a,#0b111e 45%,#080b12 85%);display:grid;place-items:center;padding:30px}.stellar-showcase-stage .stellar-device{transform:none;animation:none}.stellar-demo-msg{max-width:85%;padding:11px;border-radius:14px;background:#1b2130;margin:11px 0;font-size:11px}.stellar-demo-msg.out{background:linear-gradient(115deg,#284e9c,#4a347e);margin-left:auto}.stellar-demo-controls{position:absolute;bottom:26px;left:13px;right:13px;background:#161925;border-radius:25px;display:flex;justify-content:space-evenly;padding:13px 8px}.stellar-demo-controls span{width:43px;height:43px;border-radius:50%;background:#30394b;display:grid;place-items:center}.stellar-demo-controls span:last-child{background:#f87171}.stellar-demo-call{text-align:center;padding-top:100px}.stellar-demo-call .stellar-avatar{width:94px;height:94px;font-size:37px;margin:auto}.stellar-demo-call h3{margin:15px 0 0}.stellar-demo-call p{color:#a3aec5}.stellar-demo-setting{border-bottom:1px solid #252c3c;padding:14px 0;color:#c1cce0;font-size:12px}.stellar-demo-score{border:1px solid #354d7b;background:#172139;border-radius:15px;padding:22px;text-align:center;margin:12px 0}.stellar-demo-score strong{font:800 38px Manrope;color:#abc1ff}.stellar-showcase-stage .stellar-device.stellar-chat-background{background-image:linear-gradient(rgba(5,6,10,.14),rgba(5,6,10,.14)),url('https://raw.githubusercontent.com/totalmarketing2025-alt/Stellar-ECC-FINAL/main/assets/images/chat_background.png');background-size:cover;background-position:center;background-repeat:no-repeat}.stellar-showcase-stage .stellar-device.stellar-chat-background .stellar-device-inner{position:relative;z-index:1}.stellar-showcase-stage .stellar-device.stellar-chat-background .stellar-demo-msg{box-shadow:0 2px 9px #0005}.stellar-demo-video{height:320px;background:radial-gradient(ellipse at center,#283e60,#0a0e18 70%);display:grid;place-items:center;color:#92a6c9;font-size:12px}.stellar-demo-pip{position:absolute;right:18px;top:80px;width:70px;height:95px;background:#303a50;border-radius:12px;display:grid;place-items:center;color:#fff;font-size:11px}
-.stellar-showcase-note{color:#75839e;font-size:11px;letter-spacing:1px;margin-top:30px}
-@keyframes stellarFloat{0%,100%{transform:rotate(3deg) translateY(0)}50%{transform:rotate(2deg) translateY(-13px)}}
-@media(max-width:950px){.hero-inner,.stellar-showcase-grid{grid-template-columns:1fr}.hero-inner{padding:70px 0}.stellar-device{animation:none;transform:none}.stellar-showcase{padding:70px 0}.stellar-showcase-stage{min-height:650px}}@media(max-width:480px){.hero h1{font-size:42px}.stellar-device{width:275px;height:565px}.stellar-showcase-stage{padding:20px 5px;min-height:610px}.stellar-tab{padding:9px 11px}}
-@media(prefers-reduced-motion:reduce){.stellar-device{animation:none}.stellar-tab{transition:none}}
- .community-strip[hidden]{display:none!important}
-</style><link rel="stylesheet" href="/discovery.css?v=win76b"><link rel="stylesheet" href="/android-showcase.css?v=1"><link rel="canonical" href="https://www.stellarecc.com/"><link rel="alternate" hreflang="en" href="https://www.stellarecc.com/"><link rel="alternate" hreflang="mk" href="https://www.stellarecc.com/mk/"><link rel="alternate" hreflang="sq" href="https://www.stellarecc.com/sq/"><link rel="alternate" hreflang="ru" href="https://www.stellarecc.com/ru/"><link rel="alternate" hreflang="fr" href="https://www.stellarecc.com/fr/"><link rel="alternate" hreflang="it" href="https://www.stellarecc.com/it/"><link rel="alternate" hreflang="x-default" href="https://www.stellarecc.com/"><link rel="stylesheet" href="/brand-origin.css?v=2"><meta name="description" content="Stellar ECC by I-WORKS lets you send group messages, share files and make voice and video calls on Android and Windows."><meta property="og:title" content="Stellar ECC | Group chats and calls on Android and Windows"><meta property="og:description" content="Stellar ECC by I-WORKS lets you send group messages, share files and make voice and video calls on Android and Windows."><meta property="og:type" content="website"><meta property="og:url" content="https://www.stellarecc.com/"><meta property="og:site_name" content="Stellar Communications"><meta property="og:image" content="https://www.stellarecc.com/stellar-logo.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Stellar ECC | Group chats and calls on Android and Windows"><meta name="twitter:description" content="Stellar ECC by I-WORKS lets you send group messages, share files and make voice and video calls on Android and Windows."><meta name="twitter:image" content="https://www.stellarecc.com/stellar-logo.png"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.i-works.com.co/#organization","name":"I-WORKS","url":"https://www.i-works.com.co/","logo":"https://www.i-works.com.co/assets/iworks-logo.svg","address":{"@type":"PostalAddress","addressCountry":"MK"}},{"@type":"WebSite","@id":"https://www.stellarecc.com/#website","name":"Stellar Communications","url":"https://www.stellarecc.com/","publisher":{"@id":"https://www.i-works.com.co/#organization"}},{"@type":"WebPage","@id":"https://www.stellarecc.com/#page","name":"Stellar ECC | Group chats and calls on Android and Windows","url":"https://www.stellarecc.com/","description":"Stellar ECC by I-WORKS lets you send group messages, share files and make voice and video calls on Android and Windows.","inLanguage":"en","isPartOf":{"@id":"https://www.stellarecc.com/#website"},"publisher":{"@id":"https://www.i-works.com.co/#organization"},"mainEntity":{"@id":"https://www.stellarecc.com/#app"}},{"@type":"SoftwareApplication","@id":"https://www.stellarecc.com/#app","name":"Stellar ECC","applicationCategory":"CommunicationApplication","operatingSystem":"Android, Windows","url":"https://www.stellarecc.com/","publisher":{"@id":"https://www.i-works.com.co/#organization"},"description":"Stellar ECC by I-WORKS lets you send group messages, share files and make voice and video calls on Android and Windows.","installUrl":"https://www.stellarecc.com/download"}]}</script></head>
-<body>
-<header class="site-header">
-  <div class="container nav-wrap">
-    <a class="brand" href="#top" aria-label="Stellar Communications home"><img class="brand-mark" src="/stellar-logo.png?v=2" alt="" width="36" height="36" decoding="async"><span>STELLAR <b>COMMUNICATIONS</b><small>BY I-WORKS</small></span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" onclick="const n=document.getElementById('navLinks');const o=n.classList.toggle('open');this.setAttribute('aria-expanded',String(o));">☰</button>
-    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-      <a href="#experience" data-i18n="navExperience">Experience</a><a href="#overview" data-i18n="navOverview">Overview</a>
-      <a href="#security" data-i18n="navSecurity">Our approach</a>
-      <a href="#features" data-i18n="navFeatures">Features</a>
-      <a href="/network">STELLAR NETWORK</a>
-      <a href="#best-practices" data-i18n="navGuidance">Guidance</a>
-      <a href="#download" data-i18n="navDownload">Download</a>
-      <a href="/privacy" data-i18n="navPrivacy">Privacy policy</a>
-      <a href="/delete-account" data-i18n="navDeleteAccount">Delete account</a>
-      <a href="#contact" data-i18n="navContact">Contact</a>
-    </nav>
-    <div class="nav-actions">
-      <label class="sr-only" for="languageSelect">Language</label>
-      <select id="languageSelect" class="language-select" aria-label="Choose language" onchange='event.stopImmediatePropagation();location.assign({"en":"/","mk":"/mk/","sq":"/sq/","ru":"/ru/","fr":"/fr/","it":"/it/"}[this.value]+location.hash)'>
-        <option value="en" selected>EN</option><option value="mk">МК</option><option value="sq">SQ</option>
-        <option value="ru">RU</option><option value="fr">FR</option><option value="it">IT</option>
-      </select>
-      <a class="nav-cta" href="#download" data-i18n="getApp">Get the app<span>↗</span></a>
-    </div>
-  </div>
-</header>
-
-<main id="top">
-  <section class="hero">
-    <div class="hero-grid"></div><div class="hero-orb orb-a"></div><div class="hero-orb orb-b"></div>
-    <div class="container hero-inner"><div class="stellar-hero-text">
-      <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="eyebrow">PRIVATE COMMUNICATION, REIMAGINED</span></div>
-      <h1 data-i18n-html="heroTitle">Your conversations.<br><span>Your space.</span></h1>
-      <p class="hero-copy" data-i18n="heroCopy">Stellar ECC by I-WORKS lets you send group messages, share files and make voice and video calls on Android and Windows.</p>
-      <div class="stellar-origin" lang="en"><div class="stellar-origin-flags"><img src="/brand-flags/macedonia.svg" alt="Macedonian flag" width="64" height="32"><span aria-hidden="true" class="stellar-origin-divider"></span><img src="/brand-flags/israel-flag.svg" alt="Israeli flag" width="44" height="32"></div><p>Developed in Macedonia.<br><strong>Approved in Israel.</strong></p></div>
-      <div class="hero-buttons">
-        <a class="button button-primary" href="#download"><span data-i18n="exploreApp">Explore Stellar</span><span aria-hidden="true">↗</span></a>
-        <a class="button button-quiet" href="#security" data-i18n="discoverSecurity">Explore our approach</a>
-      </div>
-      <div class="hero-meta"><span class="meta-star">✦</span><span data-i18n="heroMeta">A more personal way to stay connected.</span></div>
-      <div class="hero-index"><span>01</span><i></i><span>STELLAR</span></div>
-    </div><div class="stellar-hero-phone"><img class="stellar-device stellar-capture" src="/android-screens/chats.webp" width="800" height="1734" alt=""></div></div>
-  </section>
-
-  <section class="stellar-showcase" id="experience"><div class="container"><p class="eyebrow" data-i18n="experienceEyebrow">01 / THE STELLAR EXPERIENCE</p><h2 data-i18n-html="showcaseTitle">A closer look at<br><span>Stellar.</span></h2><p class="stellar-showcase-intro" data-i18n="showcaseIntro">Explore screens from the Stellar Android app.</p><div class="stellar-showcase-grid"><div class="stellar-showcase-copy"><p class="eyebrow" data-i18n="showcaseKicker">THE STELLAR EXPERIENCE</p><div class="stellar-tabs" role="tablist" data-i18n-aria="showcaseAria" aria-label="STELLAR interface previews"><button type="button" class="stellar-tab" role="tab" id="stellar-tab-chats" aria-controls="stellarScreenStage" aria-selected="true" data-screen="chats" data-i18n="tabChats">Chats</button><button type="button" class="stellar-tab" role="tab" id="stellar-tab-inchat" aria-controls="stellarScreenStage" aria-selected="false" data-screen="inchat" data-i18n="tabInChat">In chat</button><button type="button" class="stellar-tab" role="tab" id="stellar-tab-voice" aria-controls="stellarScreenStage" aria-selected="false" data-screen="voice" data-i18n="tabVoice">Voice</button><button type="button" class="stellar-tab" role="tab" id="stellar-tab-video" aria-controls="stellarScreenStage" aria-selected="false" data-screen="video" data-i18n="tabVideo">Video</button><button type="button" class="stellar-tab" role="tab" id="stellar-tab-security" aria-controls="stellarScreenStage" aria-selected="false" data-screen="security" data-i18n="tabSecurity">Security</button><button type="button" class="stellar-tab" role="tab" id="stellar-tab-settings" aria-controls="stellarScreenStage" aria-selected="false" data-screen="settings" data-i18n="tabSettings">Settings</button><button type="button" class="stellar-tab" role="tab" id="stellar-tab-wanted" aria-controls="stellarScreenStage" aria-selected="false" data-screen="wanted">Wanted Mode</button><button type="button" class="stellar-tab" role="tab" id="stellar-tab-guard" aria-controls="stellarScreenStage" aria-selected="false" data-screen="guard">Stellar Guard</button></div><h3 id="stellarScreenTitle"></h3><p id="stellarScreenDescription"></p><p class="stellar-showcase-note" data-i18n="showcaseNote">Android app screens in English, with test data.</p></div><div class="stellar-showcase-stage" id="stellarScreenStage" role="tabpanel" aria-labelledby="stellar-tab-chats"><img class="stellar-device stellar-capture" src="/android-screens/chats.webp" width="800" height="1734" alt="" loading="lazy"></div></div></div></section>
-
-  <section class="community-strip" aria-label="Community statistics" hidden>
-    <div class="container community-inner">
-      <div><p class="eyebrow small" data-i18n="communityLabel">THE STELLAR COMMUNITY</p><h2 data-i18n="communityTitle">Built for meaningful connections.</h2></div>
-      <div class="stat-block"><strong id="registeredUsers">—</strong><span data-i18n="registeredLabel">REGISTERED ACCOUNTS</span><small id="statsStatus" data-i18n="statsLoading">Connecting to public statistics…</small></div>
-    </div>
-  </section>
-
-  <section class="section overview-section container" id="overview">
-    <div class="section-heading">
-      <p class="eyebrow" data-i18n="overviewEyebrow">01 / THE PLATFORM</p>
-      <h2 data-i18n-html="overviewTitle">A thoughtful space for<br><span>everyday connection.</span></h2>
-    </div>
-    <div class="overview-copy"><p data-i18n="overviewCopy">Created by I-WORKS in North Macedonia, Stellar brings messaging and calls together in a thoughtful space for everyday communication.</p><p class="muted" data-i18n="overviewNote">Take a closer look at the experience and ideas behind Stellar.</p></div>
-  </section>
-
-  <section class="security-section" id="security">
-    <div class="container">
-      <div class="section-heading centered">
-        <p class="eyebrow" data-i18n="securityEyebrow">02 / THE STELLAR APPROACH</p>
-        <h2 data-i18n="approachTitle">Connection, with a personal touch.</h2>
-        <p class="section-intro" data-i18n="securityIntro">Stellar is made for everyday conversations and the moments that bring people closer.</p>
-      </div>
-      <div class="security-layout">
-        <div class="security-art" aria-hidden="true"><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="art-core">✦</div><div class="art-label">STELLAR<br><b>SECURITY OVERVIEW</b></div></div>
-        <div class="security-list">
-          <article class="security-item"><span class="item-number">01</span><div><h3 data-i18n="encryptionTitle">Everyday conversations</h3><p data-i18n="encryptionCopy">A space for everyday conversations with the people who matter.</p><div class="tag-row"><span data-i18n="securityTag1">Everyday connection</span><span data-i18n="securityTag2">Thoughtful design</span><span data-i18n="securityTag3">Your choices</span></div></div></article>
-          <article class="security-item"><span class="item-number">02</span><div><h3 data-i18n="deviceTitle">A personal experience</h3><p data-i18n="deviceCopy">Explore Stellar at your own pace and make it your own.</p></div></article>
-          <article class="security-item"><span class="item-number">03</span><div><h3 data-i18n="wantedTitle">Wanted Mode</h3><p data-i18n="wantedCopy">Discover Wanted Mode as part of the wider Stellar experience.</p></div></article>
-          <article class="security-item"><span class="item-number">04</span><div><h3 data-i18n="guardTitle">Stellar GUARD</h3><p data-i18n="guardCopy">Discover Stellar GUARD as part of the Stellar experience.</p><span class="status-pill" data-i18n="previewStatus">A STELLAR FEATURE</span></div></article>
-        </div>
-      </div>
-      <div class="important-note"><span class="note-icon">i</span><p data-i18n="wantedNote">Good communication begins with trust. Explore Stellar at your own pace and make the experience your own.</p></div>
-    </div>
-  </section>
-
-  <section class="section features-section container" id="features">
-    <div class="section-heading">
-      <p class="eyebrow" data-i18n="featuresEyebrow">03 / COMMUNICATION</p>
-      <h2 data-i18n-html="featuresTitle">Everything you need<br><span>to feel connected.</span></h2>
-      <p class="section-intro" data-i18n="featuresIntro">Thoughtful ways to bring your conversations together.</p>
-    </div>
-    <div class="feature-grid">
-      <article class="feature-card"><span class="feature-symbol">◈</span><p class="card-index">01</p><h3 data-i18n="messagingTitle">Private messaging</h3><p data-i18n="messagingCopy">One-to-one and group conversations.</p></article>
-      <article class="feature-card"><span class="feature-symbol">⌁</span><p class="card-index">02</p><h3 data-i18n="voiceTitle">A familiar voice experience.</h3><p data-i18n="voiceCopy">Connect with people through voice communication.</p></article>
-      <article class="feature-card"><span class="feature-symbol">▣</span><p class="card-index">03</p><h3 data-i18n="videoTitle">Face to face, on your terms.</h3><p data-i18n="videoCopy">Bring conversations closer with video communication.</p></article>
-      <article class="feature-card"><span class="feature-symbol">✧</span><p class="card-index">04</p><h3 data-i18n="protectionTitle">Make Stellar your own</h3><p data-i18n="protectionCopy">Discover the options available in Stellar.</p></article>
-    </div>
-  </section>
-
-  <section class="guidance-section" id="best-practices">
-    <div class="container guidance-inner">
-      <div><p class="eyebrow" data-i18n="guidanceEyebrow">04 / SECURITY GUIDANCE</p><h2 data-i18n-html="guidanceTitle">A little care goes<br><span>a long way.</span></h2><p class="section-intro" data-i18n="guidanceIntro">Help protect your account and device with these recommended practices.</p></div>
-      <ul class="guidance-list">
-        <li data-i18n="tipOne">Keep your account information private.</li>
-        <li data-i18n="tipTwo">Choose settings that suit the way you communicate.</li>
-        <li data-i18n="tipThree">Keep your devices current and in your care.</li>
-        <li data-i18n="tipFour">Share moments with the people you trust.</li>
-        <li data-i18n="tipFive">Stay thoughtful about what you share.</li>
-      </ul>
-    </div>
-    <div class="container disclaimer"><strong data-i18n="limitsTitle">A thoughtful approach</strong><p data-i18n="limitsCopy">The best connections begin with choices that feel right for you.</p></div>
-  </section>
-
-  <section class="download-section" id="download">
-    <div class="container download-inner"><p class="eyebrow" data-i18n="downloadEyebrow">05 / GET STARTED</p><h2 data-i18n-html="downloadTitle">Bring Stellar<br><span>into your day.</span></h2><p data-i18n="downloadCopy">Discover Stellar, developed by I-WORKS.</p><div class="download-buttons">
-        <a class="button button-primary download-button" href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/download/v0.1.15%2B55/app-release.apk">
-          <span data-i18n="downloadAndroid">Download for Android</span><span aria-hidden="true">↓</span>
-        </a>
-        <a class="button button-primary download-button" aria-describedby="windows-test-note" href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/download/windows-test-0.1.15-55-pr76/StellarECCSetup-0.1.15-x64.exe" target="_blank" rel="noopener noreferrer">
-          <span data-i18n="downloadWindows">Download Windows test build</span><span aria-hidden="true">↓</span>
-        </a>
-        <span class="button button-quiet download-button" aria-disabled="true">
-          <span data-i18n="downloadIos">iOS — coming soon</span>
-        </span>
-      </div>
-      <small>Android 0.1.15+55</small>
-      <div class="win-test" id="windows-test-note"><strong class="win-heading">Windows x64 · 0.1.15+55 · <span data-i18n="downloadWindowsNote">Test build</span></strong>
-        <p data-i18n="windowsSmartScreen">This installer is unsigned. Microsoft Defender SmartScreen may show a warning.</p>
-        <a href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/download/windows-test-0.1.15-55-pr76/StellarECCSetup-0.1.15-x64.exe.sha256" aria-label="Windows x64 SHA-256">SHA-256</a>
-      </div></div>
-  </section>
-
-  <section class="contact-section" id="contact">
-    <div class="container contact-inner">
-      <p class="eyebrow" data-i18n="contactEyebrow">06 / CONTACT</p>
-      <h2 data-i18n="contactTitle">Get in touch.</h2>
-      <p class="section-intro" data-i18n="contactCopy">Questions, feedback or just want to learn more? We'd be glad to hear from you.</p>
-      <div class="contact-grid">
-        <a class="contact-card" href="mailto:contact@stellarecc.com">
-          <span class="contact-card-icon">✉</span>
-          <h3 data-i18n="contactGeneral">General inquiries</h3>
-          <span>contact@stellarecc.com</span>
-        </a>
-        <a class="contact-card" href="mailto:support@stellarecc.com">
-          <span class="contact-card-icon">⌘</span>
-          <h3 data-i18n="contactSupport">Technical support</h3>
-          <span>support@stellarecc.com</span>
-        </a>
-        <a class="contact-card" href="mailto:info@stellarecc.com">
-          <span class="contact-card-icon">ⓘ</span>
-          <h3 data-i18n="contactInfo">General information</h3>
-          <span>info@stellarecc.com</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#060a15">
+<meta name="referrer" content="no-referrer"><link rel="canonical" href="https://www.stellarecc.com/">
+<link rel="alternate" hreflang="en" href="https://www.stellarecc.com/">
+<link rel="alternate" hreflang="mk" href="https://www.stellarecc.com/mk/">
+<link rel="alternate" hreflang="sq" href="https://www.stellarecc.com/sq/">
+<link rel="alternate" hreflang="ru" href="https://www.stellarecc.com/ru/">
+<link rel="alternate" hreflang="fr" href="https://www.stellarecc.com/fr/">
+<link rel="alternate" hreflang="it" href="https://www.stellarecc.com/it/">
+<link rel="alternate" hreflang="x-default" href="https://www.stellarecc.com/">
+<meta name="description" content="Stellar ECC by I-WORKS lets you send group messages, share files and make voice and video calls on Android and Windows.">
+<meta property="og:title" content="Stellar ECC | Group chats and calls on Android and Windows">
+<meta property="og:description" content="Stellar ECC by I-WORKS lets you send group messages, share files and make voice and video calls on Android and Windows.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.stellarecc.com/">
+<meta property="og:site_name" content="Stellar Communications">
+<meta property="og:image" content="https://www.stellarecc.com/stellar-logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Stellar ECC | Group chats and calls on Android and Windows">
+<meta name="twitter:description" content="Stellar ECC by I-WORKS lets you send group messages, share files and make voice and video calls on Android and Windows.">
+<meta name="twitter:image" content="https://www.stellarecc.com/stellar-logo.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.i-works.com.co/#organization","name":"I-WORKS","url":"https://www.i-works.com.co/","logo":"https://www.i-works.com.co/assets/iworks-logo.svg","address":{"@type":"PostalAddress","addressCountry":"MK"}},{"@type":"WebSite","@id":"https://www.stellarecc.com/#website","name":"Stellar Communications","url":"https://www.stellarecc.com/","publisher":{"@id":"https://www.i-works.com.co/#organization"}},{"@type":"WebPage","@id":"https://www.stellarecc.com/#page","name":"Stellar ECC | Group chats and calls on Android and Windows","url":"https://www.stellarecc.com/","description":"Stellar ECC by I-WORKS lets you send group messages, share files and make voice and video calls on Android and Windows.","inLanguage":"en","isPartOf":{"@id":"https://www.stellarecc.com/#website"},"publisher":{"@id":"https://www.i-works.com.co/#organization"},"mainEntity":{"@id":"https://www.stellarecc.com/#app"}},{"@type":"SoftwareApplication","@id":"https://www.stellarecc.com/#app","name":"Stellar ECC","softwareVersion":"0.1.16+56","applicationCategory":"CommunicationApplication","operatingSystem":"Android, Windows","url":"https://www.stellarecc.com/","publisher":{"@id":"https://www.i-works.com.co/#organization"},"description":"Stellar ECC by I-WORKS lets you send group messages, share files and make voice and video calls on Android and Windows.","installUrl":"https://www.stellarecc.com/download"}]}</script>
+<title>Stellar ECC | Group chats and calls on Android and Windows</title>
+<link rel="icon" href="/stellar-logo.png"><link rel="preload" href="/ecosystem/Manrope.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="/ecosystem/earth.webp" as="image"><link rel="stylesheet" href="/ecosystem/stellar.css"><link rel="stylesheet" href="/ecosystem/sequence.css">
+<script defer src="/ecosystem/copy.js"></script><script defer src="/ecosystem/sequence.js"></script><script defer src="/ecosystem/stellar.js"></script><script defer src="/ecosystem/globe.js"></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4 20 12 6 20Z" fill="currentColor"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.4"/></symbol>
+<symbol id="reset" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 3 8M3 4v7h7"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+<symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="downloadIcon" viewBox="0 0 24 24"><path d="M3 15v4q0 2 2 2h14q2 0 2-2v-4M12 3v12m-5-5 5 5 5-5"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 2c3 2 6 3 9 3v6c0 5-4 9-9 11-5-2-9-6-9-11V5c3 0 6-1 9-3Z"/><path d="m8 12 3 3 5-6"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-2 2M14 11a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l2-2"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5ZM13 2v6h6M9 13h6m-6 4h4"/></symbol>
+<symbol id="warn" viewBox="0 0 24 24"><path d="M10.4 3a1.9 1.9 0 0 1 3.2 0L23 19a1.7 1.7 0 0 1-1.5 2.5h-19A1.7 1.7 0 0 1 1 19ZM12 9v4.5M12 17h.01"/></symbol>
+<symbol id="blocked" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m5.5 5.5 13 13"/></symbol>
+<symbol id="expired" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c-6 4-6 16 0 20 6-4 6-16 0-20Z"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="mark line" href="#top"><img alt="" src="/stellar-logo.png"><span>STELLAR <b>COMMUNICATIONS</b><small>BY I-WORKS</small></span></a>
+<nav id="navigation"><a class="mobileDL" href="#download" data-t="get">Download</a><a data-t="eco" href="#ecosystem">Ecosystem</a><a data-t="app" href="#experience">App</a><a data-t="community" href="#community">Community</a><a data-t="privacy" href="#privacy">Privacy</a></nav>
+<div class="actions line">
+<label class="language"><svg class="icon"><use href="#globe"/></svg><select id="lang" aria-label="Language"><option value="mk">МК</option><option value="en" selected>EN</option><option value="sq">SQ</option><option value="ru">RU</option><option value="it">IT</option><option value="fr">FR</option></select><svg class="icon arr"><use href="#chevron"/></svg></label>
+<a href="#download" class="get line"><span data-t="get">Download</span></a>
+<button id="toggle" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><svg class="icon"><use href="#menu"/></svg></button>
+</div>
+</div></header>
+<main>
+<section class="hero">
+<canvas class="stars" id="stars" aria-hidden="true"></canvas>
+<div class="wrap lead">
+<div class="intro">
+<a class="family" href="#ecosystem"><img src="/ecosystem/iworks-logo.svg" alt=""><span data-t="family">Part of the I-WORKS security ecosystem</span></a>
+<h1><span data-t="hero">Your conversations.</span><em data-t="accent">Shared protection.</em></h1>
+<p class="copy" data-t="intro">Stellar uses signed lists from Vulcan and I-WORKS Cyber Intelligence Lab to flag known risks before you open a link or attachment. Checks run on your device.</p>
+<div class="controls"><a class="primary line" href="#ecosystem"><svg class="icon"><use href="#chevron"/></svg><span data-t="show">See how it works</span></a>
+<a href="#experience" class="secondary line" data-t="explore">Explore Stellar</a></div>
+<div class="version line"><svg class="icon"><use href="#shield"/></svg><span data-t="pilot">Android pilot</span><span>·</span><span>0.1.16+56</span></div>
+</div>
+<div id="orb" role="group">
+<div id="world"><canvas aria-hidden="true" id="surface"></canvas><canvas aria-hidden="true" id="routes"></canvas></div>
+<div id="marker" aria-hidden="true"><b data-t="city">Skopje</b><span>41.99° N &nbsp;21.43° E</span></div>
+<div class="node n0"><img src="/ecosystem/iworks-logo.svg" alt="">Cyber Lab</div>
+<div class="node n1"><img src="/ecosystem/vulcan.png" alt="">Vulcan</div>
+<div class="node n2"><img src="/stellar-logo.png" alt="">Stellar</div>
+<div class="orbTools line"><span data-t="illustration">System illustration</span><button id="pauseGlobe" class="circle"><svg class="icon"><use href="#pause"/></svg></button><button id="rotateBtn" class="circle"><svg class="icon"><use href="#reset"/></svg></button></div>
+</div>
+</div></section>
+<section id="ecosystem"><div class="wrap" id="overview"><div id="stellar-sequence"></div></div>
+<div class="wrap flow">
+<article><div class="line"><img src="/ecosystem/iworks-logo.svg" alt=""><div><small>I-WORKS</small><h2>Cyber Intelligence Lab</h2></div></div><p data-t="roles.0">Reviews reports of suspicious domains and selects which ones merit a warning.</p><a id="labLink" href="https://www.i-works.com.co/cyber-lab/overview/?lang=en" data-t="links.0">Explore Cyber Lab</a></article>
+<article><div class="line"><img src="/ecosystem/vulcan.png" alt=""><div><small data-t="signed">Signed lists</small><h2>Vulcan</h2></div></div><p data-t="roles.1">Signs and distributes two lists. One is for warnings and the other blocks known domains and files.</p><a id="vulcanLink" href="https://www.i-works.com.co/projects/vulcan-mobile" data-t="links.1">Vulcan Mobile Security</a></article>
+<article><div class="line"><img src="/stellar-logo.png" alt=""><div><small data-t="device">On-device check</small><h2>Stellar ECC</h2></div></div><p data-t="roles.2">Checks the signatures and compares links and files on your device. A blocked match takes priority.</p><a href="/security" data-site="security" data-t="links.2">Stellar security</a></article>
+</div></section>
+<span class="uiAlias" id="security"></span><section id="demo" class="wrap split">
+<div><div class="kicker" data-t="protection">Protection in your chat</div><h2 data-t="headline">How a warning reaches your phone</h2><p class="copy" data-t="option">Optional in Security Center. No Vulcan installation required.</p><button class="watch line secondary" aria-haspopup="dialog"><svg class="icon"><use href="#play"/></svg><span data-t="show">See how it works</span><span class="duration">00:18</span></button></div>
+<div class="visual" hidden>
+<div class="demo"><div class="line demo-head"><div class="line"><img alt="" src="/stellar-logo.png"><strong>Stellar</strong></div><small data-t="demo">Example</small></div>
+<div class="tabs" role="group"><button data-t="types.0">Link</button><button data-t="types.1">Attachment</button><button data-t="types.2">Expired list</button></div>
+<div aria-live="polite" aria-atomic="true"><div class="conversation"><span class="avatar">A</span><div class="bubble"><div class="who line"><span data-t="sender">Ana</span><time>14:02</time></div><p id="msg"></p><div class="payload line"><svg class="icon"><use id="kind" href="#link"/></svg><span id="domain"></span></div></div></div>
+<div class="verdict"><h3 class="line"><svg class="icon"><use id="type" href="#warn"/></svg><span id="verdict"></span></h3><p id="note"></p></div></div></div>
+<p class="under" data-t="small">Illustration only. No link or file opens here.</p>
+</div></section>
+<span class="uiAlias" id="features"></span><section id="experience"><div class="wrap split">
+<div class="screens"><img class="screen" id="screen" src="/android-screens/chats.webp" alt="Chats · Android" loading="lazy" width="800" height="1734"><p class="under" data-t="screensNote">Android app screens in English, with test data.</p></div>
+<div><div class="kicker">Stellar ECC · Android &amp; Windows</div><h2 data-t="main">Messages, files and calls in Stellar.</h2><p class="copy" data-t="appInfo">Stellar ECC by I-WORKS lets you send group messages, share files and make voice and video calls on Android and Windows.</p>
+<div id="choices" role="group"></div><button id="pinToggle" type="button" hidden></button><p class="description" id="desc" aria-live="polite"></p></div>
+</div></section>
+<span class="uiAlias" id="best-practices"></span><section class="wrap split" id="privacy"><div><div class="kicker" data-t="privacy">Privacy</div><h2 data-t="faq">Questions about the checks</h2><a class="txt" href="/privacy" data-t="policy">Privacy policy</a></div><div id="faqs"><details><summary>What goes to Cyber Lab or Vulcan?</summary><p>Stellar downloads public lists. The list service can see your IP address and request time. It receives no message, link, file or file fingerprint for these checks. Moderation and reports follow separate rules.</p></details><details><summary>How do I switch it on?</summary><p>In the Android pilot, open Security Center and turn on Local link and attachment checks. The setting is off by default. You can refresh the lists there.</p></details><details><summary>What happens offline?</summary><p>Current lists work offline. While Stellar is open, it checks for updates about every 15 minutes. Without a current Vulcan list, links require confirmation and attachments can open unchecked. An unlisted item can still be dangerous.</p></details><details><summary>Is this Vulcan EM 3.3?</summary><p>No. Vulcan EM 3.3 is the separate architecture for Stellar Private Network. This pilot uses the signed security lists published by Vulcan.</p></details></div></section>
+<section id="community"><div class="wrap contact" id="contact"><div><div class="kicker" data-t="community">Community</div><h2 data-t="people">Help improve Stellar</h2><p class="copy" data-t="join">Tell the I-WORKS team if a warning is unclear or seems wrong. Share what happened without sending a private message, file or full link.</p><div class="line"><a href="mailto:support@stellarecc.com">support@stellarecc.com</a><a href="mailto:contact@stellarecc.com">contact@stellarecc.com</a><a href="mailto:info@stellarecc.com">info@stellarecc.com</a></div>
+ <div id="registered" hidden><strong id="registeredUsers"></strong>REGISTERED ACCOUNTS</div></div><a class="secondary" href="/contact" data-site="contact" data-t="feedback">Share feedback</a></div></section>
+<section id="download"><div class="wrap"><div class="kicker">Stellar ECC · 0.1.16+56</div><h2 data-t="available">Current downloads</h2>
+ <div class="builds"><article><h3>Android · APK · 134 MB</h3><p>Download the Android APK directly from the Stellar ECC release on GitHub.</p>
+ <div class="downloadActions"><a href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/download/v0.1.16%2B56/app-release.apk" class="primary line"><svg class="icon"><use href="#downloadIcon"/></svg>Download for Android</a>
+ <a class="verify" href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/download/v0.1.16%2B56/app-release.apk.sha256" aria-label="Android APK SHA-256">SHA-256</a></div></article>
+ <article><h3>Windows x64 · EXE · 41 MB</h3><p id="windows-test-note"><strong>Test build.</strong> This installer is unsigned. Microsoft Defender SmartScreen may show a warning.</p>
+ <div class="downloadActions"><a class="primary line" aria-describedby="windows-test-note" href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/download/windows-test-0.1.16-56/StellarECCSetup-0.1.16-x64.exe"><svg class="icon"><use href="#downloadIcon"/></svg>Download Windows test build</a>
+ <a class="verify" href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/download/windows-test-0.1.16-56/StellarECCSetup-0.1.16-x64.exe.sha256" aria-label="Windows x64 SHA-256">SHA-256</a></div></article></div>
+ <div class="buildNotes"><a href="/download">Android &amp; Windows · SHA-256 ↗</a><span>iOS — coming soon</span></div></div></section>
 </main>
-
-<aside class="atlas-map"><strong>Stellar Communications</strong><nav class="atlas-links"><a href="/">Stellar Communications</a><a href="/network">Stellar Private Network</a><a href="/about">About Stellar</a><a href="/security">Security and privacy</a><a href="/vulcan">Vulcan EM 3.3</a><a href="/enterprise">For organizations</a><a href="/pricing">Monthly plans</a><a href="/faq">Frequently asked questions</a><a href="/news">Product news</a><a href="/download">Download Stellar</a><a href="/contact">Contact us</a><a href="https://www.i-works.com.co/">I-WORKS</a></nav><nav class="atlas-links" aria-label="Languages"><a hreflang="en" lang="en" href="/" aria-current="page">EN</a><a hreflang="mk" lang="mk" href="/mk/">MK</a><a hreflang="sq" lang="sq" href="/sq/">SQ</a><a hreflang="ru" lang="ru" href="/ru/">RU</a><a hreflang="fr" lang="fr" href="/fr/">FR</a><a hreflang="it" lang="it" href="/it/">IT</a></nav></aside><footer class="site-footer"><div class="container footer-main"><a class="brand" href="#top"><img class="brand-mark" src="/stellar-logo.png?v=2" alt="" width="36" height="36" decoding="async"><span>STELLAR <b>COMMUNICATIONS</b><small>BY I-WORKS</small></span></a><p data-i18n="footerTagline">Connection, made personal.</p><a href="#security" data-i18n="footerSecurity">Our approach ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> I-WORKS. <span data-i18n="rights">All rights reserved.</span></span><span data-i18n="footerOrigin">Developed in North Macedonia</span><nav aria-label="Legal"><a href="/privacy">Privacy Policy</a><a href="/delete-account">Delete account</a></nav><a href="https://saasearch.io/product/stellarecc?utm_source=badge&utm_medium=referral&utm_campaign=featured_badge&ref=saasearch" target="_blank" rel="noopener"><img src="https://saasearch.io/api/badge/stellarecc?theme=light" alt="Featured on SaaSearch" style="height:48px;width:auto;"/></a><a href="https://startuprollcall.com/product/stellarecc.com?utm_source=stellarecc.com" target="_blank" rel="noopener"><img src="https://startuprollcall.com/badges/light.webp" alt="stellarecc.com - Listed on Startup Rollcall" width="224" height="36" /></a></div></footer>
-<script src="/script-android-callfix-01848.js?v=win76-seo1"></script>
-<script src="/android-showcase.js?v=1"></script></body>
-</html>
+<footer><div class="wrap"><div class="links"><a class="mark line" href="#top"><img src="/stellar-logo.png" alt=""><span>STELLAR <b>COMMUNICATIONS</b><small>BY I-WORKS</small></span></a>
+<nav class="line"><a href="/network" data-site="network">Stellar Private Network</a><a href="/contact" data-site="contact" data-t="contact">Contact</a><a href="/privacy" data-t="policy">Privacy policy</a><a href="/delete-account" data-t="delete">Delete account</a><a href="https://www.i-works.com.co/">I-WORKS</a></nav></div>
+<div class="site-map"><nav class="atlas-links"><a href="/">Stellar Communications</a><a href="/network">Stellar Private Network</a><a href="/about">About Stellar</a><a href="/security">Security and privacy</a><a href="/vulcan">Vulcan EM 3.3</a><a href="/enterprise">For organizations</a><a href="/pricing">Monthly plans</a><a href="/faq">Frequently asked questions</a><a href="/news">Product news</a><a href="/download">Download Stellar</a><a href="/contact">Contact us</a><a href="https://www.i-works.com.co/">I-WORKS</a></nav><nav class="atlas-links" aria-label="Languages"><a hreflang="en" lang="en" href="/" aria-current="page">EN</a><a hreflang="mk" lang="mk" href="/mk/">MK</a><a hreflang="sq" lang="sq" href="/sq/">SQ</a><a hreflang="ru" lang="ru" href="/ru/">RU</a><a hreflang="fr" lang="fr" href="/fr/">FR</a><a hreflang="it" lang="it" href="/it/">IT</a></nav></div><div class="credits"><span class="line"><img alt="" src="/brand-flags/macedonia.svg"> © 2026 I-WORKS · Developed in North Macedonia</span><div class="creditLinks"><a href="https://saasearch.io/product/stellarecc?utm_source=badge&amp;utm_medium=referral&amp;utm_campaign=featured_badge&amp;ref=saasearch" target="_blank" rel="noopener noreferrer">SaaSearch ↗</a> <a href="https://startuprollcall.com/product/stellarecc.com?utm_source=stellarecc.com" target="_blank" rel="noopener noreferrer">Startup Rollcall ↗</a><a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/" lang="en">Earth at Night · NASA Earth Observatory</a></div></div>
+</div></footer>
+</body></html>
