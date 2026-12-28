@@ -83,14 +83,17 @@ for lang in ['en', 'mk', 'sq', 'ru', 'fr', 'it']:
             text = replace(text, r'<div class="version line">.*?</div>',
                            re.sub(r'\d+\.\d+\.\d+\+\d+', version, re.search(
                                r'<div class="version line">.*?</div>', text, re.S)[0]))
-            text = replace(text, r'<section id="download"><div class="wrap"><div class="kicker">.*?</div>',
-                           f'<section id="download"><div class="wrap"><div class="kicker">Stellar ECC · Android {version}</div>')
-            text = replace(text, r'<div class="builds"><article>.*?</article>',
-                           f'''<div class="builds"><article><h3>Android 8.0+ · APK · {mb} MB</h3><p>{t["intro"]}</p>
- <div class="downloadActions"><a href="{url}" class="primary line"><svg class="icon"><use href="#downloadIcon"/></svg>{t["download"]}</a>
- <a class="verify" href="{prefix}download#android">{t["homeHelp"]} ↗</a></div></article>''')
-        if text.count(url + '"') != 1 or 'windows-test-note' not in text:
-            raise ValueError(f'Unexpected download links in {path}')
+        # Only the localized download center may offer installers.
+        apks = re.findall(r'<a\b[^>]*\bhref="([^"]+\.apk)"', text, re.I)
+        windows = re.findall(r'<a\b[^>]*\bhref="([^"]+\.exe)"', text, re.I)
+        if name == 'download':
+            if apks != [url] or len(windows) != 1 or 'id="windows-test-note"' not in text:
+                raise ValueError(f'Unexpected download links in {path}')
+        else:
+            nav = re.findall(r'<a\b[^>]*href="([^"]*download[^"]*)"', text, re.I)
+            if (apks or windows or 'id="download"' in text or 'class="builds"' in text
+                    or not nav or set(nav) != {prefix + 'download'}):
+                raise ValueError(f'Home page must link only to {prefix}download in {path}')
         path.write_text(text)
 
 redirects = ROOT / '_redirects'

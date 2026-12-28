@@ -1,1 +1,22 @@
 /android/stellar.apk https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/download/v0.1.16%2B56/app-release.apk 302
+
+# Retired public pages and legacy URLs all lead to the download center.
+/backup-redesign /download 301
+/backup-redesign/ /download 301
+/backup-redesign/index /download 301
+/backup-redesign/index.html /download 301
+/index.html.before-contact.bak /download 301
+/index.html.before-download-buttons.bak /download 301
+/index.html.before-menu-fix.bak /download 301
+/downloads /download 301
+/downloads/* /download 301
+/mk/downloads /mk/download 301
+/mk/downloads/ /mk/download 301
+/sq/downloads /sq/download 301
+/sq/downloads/ /sq/download 301
+/ru/downloads /ru/download 301
+/ru/downloads/ /ru/download 301
+/it/downloads /it/download 301
+/it/downloads/ /it/download 301
+/fr/downloads /fr/download 301
+/fr/downloads/ /fr/download 301

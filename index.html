@@ -25,8 +25,8 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.i-works.com.co/#organization","name":"I-WORKS","url":"https://www.i-works.com.co/","logo":"https://www.i-works.com.co/assets/iworks-logo.svg","address":{"@type":"PostalAddress","addressCountry":"MK"}},{"@type":"WebSite","@id":"https://www.stellarecc.com/#website","name":"Stellar Communications","url":"https://www.stellarecc.com/","publisher":{"@id":"https://www.i-works.com.co/#organization"}},{"@type":"WebPage","@id":"https://www.stellarecc.com/#page","name":"Stellar ECC | Group chats and calls on Android and Windows","url":"https://www.stellarecc.com/","description":"Stellar ECC by I-WORKS lets you send group messages, share files and make voice and video calls on Android and Windows.","inLanguage":"en","isPartOf":{"@id":"https://www.stellarecc.com/#website"},"publisher":{"@id":"https://www.i-works.com.co/#organization"},"mainEntity":{"@id":"https://www.stellarecc.com/#app"}},{"@type":"SoftwareApplication","@id":"https://www.stellarecc.com/#app","name":"Stellar ECC","softwareVersion":"0.1.16+56","applicationCategory":"CommunicationApplication","operatingSystem":"Android, Windows","url":"https://www.stellarecc.com/","publisher":{"@id":"https://www.i-works.com.co/#organization"},"description":"Stellar ECC by I-WORKS lets you send group messages, share files and make voice and video calls on Android and Windows.","installUrl":"https://www.stellarecc.com/download"}]}</script>
 <title>Stellar ECC | Group chats and calls on Android and Windows</title>
 <link rel="icon" href="/stellar-logo.png"><link rel="preload" href="/ecosystem/Manrope.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="preload" href="/ecosystem/earth.webp" as="image"><link rel="stylesheet" href="/ecosystem/stellar.css"><link rel="stylesheet" href="/ecosystem/sequence.css">
-<script defer src="/ecosystem/copy.js"></script><script defer src="/ecosystem/sequence.js?v=auto56"></script><script defer src="/ecosystem/stellar.js"></script><script defer src="/ecosystem/globe.js?v=auto56"></script>
+<link rel="preload" href="/ecosystem/earth.webp" as="image"><link rel="stylesheet" href="/ecosystem/stellar.css?v=single56"><link rel="stylesheet" href="/ecosystem/sequence.css">
+<script defer src="/ecosystem/copy.js"></script><script defer src="/ecosystem/sequence.js?v=auto56"></script><script defer src="/ecosystem/stellar.js?v=single56"></script><script defer src="/ecosystem/globe.js?v=auto56"></script>
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -35,7 +35,6 @@
 <symbol id="reset" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 3 8M3 4v7h7"/></symbol>
 <symbol id="menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
 <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
-<symbol id="downloadIcon" viewBox="0 0 24 24"><path d="M3 15v4q0 2 2 2h14q2 0 2-2v-4M12 3v12m-5-5 5 5 5-5"/></symbol>
 <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2c3 2 6 3 9 3v6c0 5-4 9-9 11-5-2-9-6-9-11V5c3 0 6-1 9-3Z"/><path d="m8 12 3 3 5-6"/></symbol>
 <symbol id="link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-2 2M14 11a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l2-2"/></symbol>
 <symbol id="file" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5ZM13 2v6h6M9 13h6m-6 4h4"/></symbol>
@@ -46,10 +45,10 @@
 </svg>
 <header><div class="wrap bar">
 <a class="mark line" href="#top"><img alt="" src="/stellar-logo.png"><span>STELLAR <b>COMMUNICATIONS</b><small>BY I-WORKS</small></span></a>
-<nav id="navigation"><a class="mobileDL" href="#download" data-t="get">Download</a><a data-t="eco" href="#ecosystem">Ecosystem</a><a data-t="app" href="#experience">App</a><a data-t="community" href="#community">Community</a><a data-t="privacy" href="#privacy">Privacy</a></nav>
+<nav id="navigation"><a class="mobileDL" href="/download" data-t="get">Download</a><a data-t="eco" href="#ecosystem">Ecosystem</a><a data-t="app" href="#experience">App</a><a data-t="community" href="#community">Community</a><a data-t="privacy" href="#privacy">Privacy</a></nav>
 <div class="actions line">
 <label class="language"><svg class="icon"><use href="#globe"/></svg><select id="lang" aria-label="Language"><option value="mk">МК</option><option value="en" selected>EN</option><option value="sq">SQ</option><option value="ru">RU</option><option value="it">IT</option><option value="fr">FR</option></select><svg class="icon arr"><use href="#chevron"/></svg></label>
-<a href="#download" class="get line"><span data-t="get">Download</span></a>
+<a href="/download" class="get line"><span data-t="get">Download</span></a>
 <button id="toggle" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><svg class="icon"><use href="#menu"/></svg></button>
 </div>
 </div></header>
@@ -97,14 +96,6 @@
 <span class="uiAlias" id="best-practices"></span><section class="wrap split" id="privacy"><div><div class="kicker" data-t="privacy">Privacy</div><h2 data-t="faq">Questions about the checks</h2><a class="txt" href="/privacy" data-t="policy">Privacy policy</a></div><div id="faqs"><details><summary>What goes to Cyber Lab or Vulcan?</summary><p>Stellar downloads public lists. The list service can see your IP address and request time. It receives no message, link, file or file fingerprint for these checks. Moderation and reports follow separate rules.</p></details><details><summary>How do I switch it on?</summary><p>In the Android pilot, open Security Center and turn on Local link and attachment checks. The setting is off by default. You can refresh the lists there.</p></details><details><summary>What happens offline?</summary><p>Current lists work offline. While Stellar is open, it checks for updates about every 15 minutes. Without a current Vulcan list, links require confirmation and attachments can open unchecked. An unlisted item can still be dangerous.</p></details><details><summary>Is this Vulcan EM 3.3?</summary><p>No. Vulcan EM 3.3 is the separate architecture for Stellar Private Network. This pilot uses the signed security lists published by Vulcan.</p></details></div></section>
 <section id="community"><div class="wrap contact" id="contact"><div><div class="kicker" data-t="community">Community</div><h2 data-t="people">Help improve Stellar</h2><p class="copy" data-t="join">Tell the I-WORKS team if a warning is unclear or seems wrong. Share what happened without sending a private message, file or full link.</p><div class="line"><a href="mailto:support@stellarecc.com">support@stellarecc.com</a><a href="mailto:contact@stellarecc.com">contact@stellarecc.com</a><a href="mailto:info@stellarecc.com">info@stellarecc.com</a></div>
  <div id="registered" hidden><strong id="registeredUsers"></strong>REGISTERED ACCOUNTS</div></div><a class="secondary" href="/contact" data-site="contact" data-t="feedback">Share feedback</a></div></section>
-<section id="download"><div class="wrap"><div class="kicker">Stellar ECC · Android 0.1.16+56</div><h2 data-t="available">Current downloads</h2>
- <div class="builds"><article><h3>Android 8.0+ · APK · 134.2 MB</h3><p>This APK comes directly from Stellar’s GitHub Releases page, outside Google Play.</p>
- <div class="downloadActions"><a href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/download/v0.1.16%2B56/app-release.apk" class="primary line"><svg class="icon"><use href="#downloadIcon"/></svg>Download APK</a>
- <a class="verify" href="/download#android">Installation &amp; checks ↗</a></div></article>
- <article><h3>Windows x64 · EXE · 41 MB</h3><p id="windows-test-note"><strong>Test build.</strong> This installer is unsigned. Microsoft Defender SmartScreen may show a warning.</p>
- <div class="downloadActions"><a class="primary line" aria-describedby="windows-test-note" href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/download/windows-test-0.1.16-56/StellarECCSetup-0.1.16-x64.exe"><svg class="icon"><use href="#downloadIcon"/></svg>Download Windows test build</a>
- <a class="verify" href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/download/windows-test-0.1.16-56/StellarECCSetup-0.1.16-x64.exe.sha256" aria-label="Windows x64 SHA-256">SHA-256</a></div></article></div>
- <div class="buildNotes"><a href="/download">Android &amp; Windows · SHA-256 ↗</a><span>iOS — coming soon</span></div></div></section>
 </main>
 <footer><div class="wrap"><div class="links"><a class="mark line" href="#top"><img src="/stellar-logo.png" alt=""><span>STELLAR <b>COMMUNICATIONS</b><small>BY I-WORKS</small></span></a>
 <nav class="line"><a href="/network" data-site="network">Stellar Private Network</a><a href="/contact" data-site="contact" data-t="contact">Contact</a><a href="/privacy" data-t="policy">Privacy policy</a><a href="/delete-account" data-t="delete">Delete account</a><a href="https://www.i-works.com.co/">I-WORKS</a></nav></div>

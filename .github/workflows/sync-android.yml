@@ -2,7 +2,7 @@ name: Sync verified Android downloads
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/sync-android.yml', '.github/sync_android.py', '.github/render_downloads.py', '.github/install-copy.json', 'android-release.json', '_redirects']
+    paths: ['.github/workflows/sync-android.yml', '.github/sync_android.py', '.github/render_downloads.py', '.github/install-copy.json', 'android-release.json', '_redirects', '**/index.html', '**/download.html', 'ecosystem/stellar.js']
   schedule:
     - cron: '23 4 * * *'
   workflow_dispatch:
@@ -33,6 +33,7 @@ jobs:
           python3 .github/render_downloads.py
           git diff --exit-code
           node --check android-download.js
+          node --check ecosystem/stellar.js
       - id: check
         name: Validate public release and independently verify the signed APK
         env:

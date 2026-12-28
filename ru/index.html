@@ -25,8 +25,8 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.i-works.com.co/#organization","name":"I-WORKS","url":"https://www.i-works.com.co/","logo":"https://www.i-works.com.co/assets/iworks-logo.svg","address":{"@type":"PostalAddress","addressCountry":"MK"}},{"@type":"WebSite","@id":"https://www.stellarecc.com/#website","name":"Stellar Communications","url":"https://www.stellarecc.com/","publisher":{"@id":"https://www.i-works.com.co/#organization"}},{"@type":"WebPage","@id":"https://www.stellarecc.com/ru/#page","name":"Stellar ECC | Групповые чаты и звонки для Android и Windows","url":"https://www.stellarecc.com/ru/","description":"В Stellar ECC от I-WORKS можно отправлять сообщения в группы, делиться файлами и совершать голосовые и видеозвонки на Android и Windows.","inLanguage":"ru","isPartOf":{"@id":"https://www.stellarecc.com/#website"},"publisher":{"@id":"https://www.i-works.com.co/#organization"},"mainEntity":{"@id":"https://www.stellarecc.com/#app"}},{"@type":"SoftwareApplication","@id":"https://www.stellarecc.com/#app","name":"Stellar ECC","softwareVersion":"0.1.16+56","applicationCategory":"CommunicationApplication","operatingSystem":"Android, Windows","url":"https://www.stellarecc.com/ru/","publisher":{"@id":"https://www.i-works.com.co/#organization"},"description":"В Stellar ECC от I-WORKS можно отправлять сообщения в группы, делиться файлами и совершать голосовые и видеозвонки на Android и Windows.","installUrl":"https://www.stellarecc.com/ru/download"}]}</script>
 <title>Stellar ECC | Групповые чаты и звонки для Android и Windows</title>
 <link rel="icon" href="/stellar-logo.png"><link rel="preload" href="/ecosystem/Manrope.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="preload" href="/ecosystem/earth.webp" as="image"><link rel="stylesheet" href="/ecosystem/stellar.css"><link rel="stylesheet" href="/ecosystem/sequence.css">
-<script defer src="/ecosystem/copy.js"></script><script defer src="/ecosystem/sequence.js?v=auto56"></script><script defer src="/ecosystem/stellar.js"></script><script defer src="/ecosystem/globe.js?v=auto56"></script>
+<link rel="preload" href="/ecosystem/earth.webp" as="image"><link rel="stylesheet" href="/ecosystem/stellar.css?v=single56"><link rel="stylesheet" href="/ecosystem/sequence.css">
+<script defer src="/ecosystem/copy.js"></script><script defer src="/ecosystem/sequence.js?v=auto56"></script><script defer src="/ecosystem/stellar.js?v=single56"></script><script defer src="/ecosystem/globe.js?v=auto56"></script>
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -35,7 +35,6 @@
 <symbol id="reset" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 3 8M3 4v7h7"/></symbol>
 <symbol id="menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
 <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
-<symbol id="downloadIcon" viewBox="0 0 24 24"><path d="M3 15v4q0 2 2 2h14q2 0 2-2v-4M12 3v12m-5-5 5 5 5-5"/></symbol>
 <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2c3 2 6 3 9 3v6c0 5-4 9-9 11-5-2-9-6-9-11V5c3 0 6-1 9-3Z"/><path d="m8 12 3 3 5-6"/></symbol>
 <symbol id="link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-2 2M14 11a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l2-2"/></symbol>
 <symbol id="file" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5ZM13 2v6h6M9 13h6m-6 4h4"/></symbol>
@@ -46,10 +45,10 @@
 </svg>
 <header><div class="wrap bar">
 <a class="mark line" href="#top"><img alt="" src="/stellar-logo.png"><span>STELLAR <b>COMMUNICATIONS</b><small>BY I-WORKS</small></span></a>
-<nav id="navigation"><a class="mobileDL" href="#download" data-t="get">Скачать</a><a data-t="eco" href="#ecosystem">Экосистема</a><a data-t="app" href="#experience">Приложение</a><a data-t="community" href="#community">Сообщество</a><a data-t="privacy" href="#privacy">Конфиденциальность</a></nav>
+<nav id="navigation"><a class="mobileDL" href="/ru/download" data-t="get">Скачать</a><a data-t="eco" href="#ecosystem">Экосистема</a><a data-t="app" href="#experience">Приложение</a><a data-t="community" href="#community">Сообщество</a><a data-t="privacy" href="#privacy">Конфиденциальность</a></nav>
 <div class="actions line">
 <label class="language"><svg class="icon"><use href="#globe"/></svg><select id="lang" aria-label="Язык"><option value="mk">МК</option><option value="en">EN</option><option value="sq">SQ</option><option value="ru" selected>RU</option><option value="it">IT</option><option value="fr">FR</option></select><svg class="icon arr"><use href="#chevron"/></svg></label>
-<a href="#download" class="get line"><span data-t="get">Скачать</span></a>
+<a href="/ru/download" class="get line"><span data-t="get">Скачать</span></a>
 <button id="toggle" aria-expanded="false" aria-controls="navigation" aria-label="Меню"><svg class="icon"><use href="#menu"/></svg></button>
 </div>
 </div></header>
@@ -97,14 +96,6 @@
 <span class="uiAlias" id="best-practices"></span><section class="wrap split" id="privacy"><div><div class="kicker" data-t="privacy">Конфиденциальность</div><h2 data-t="faq">Вопросы о проверках</h2><a class="txt" href="/privacy" data-t="policy">Политика конфиденциальности</a></div><div id="faqs"><details><summary>Какие данные получают Cyber Lab и Vulcan?</summary><p>Stellar загружает общедоступные списки. Сервис, который их распространяет, может видеть ваш IP-адрес и время запроса. Для этих проверок ему не передаются сообщения, ссылки, файлы или их цифровые отпечатки. Для модерации и жалоб действуют отдельные правила.</p></details><details><summary>Как включить проверку?</summary><p>В пилотной версии для Android откройте «Центр безопасности» и включите параметр «Локальная проверка ссылок и вложений». По умолчанию он выключен. Там же можно обновить списки.</p></details><details><summary>Что происходит без интернета?</summary><p>Действующие списки работают и без интернета. Пока приложение Stellar открыто, оно проверяет наличие обновлений примерно каждые 15 минут. Без действующего списка Vulcan для открытия ссылок требуется подтверждение, а вложения могут открываться без проверки. Отсутствие в списке не гарантирует безопасность ссылки или файла.</p></details><details><summary>Это Vulcan EM 3.3?</summary><p>Нет. Vulcan EM 3.3 — отдельная архитектура для Stellar Private Network. В этой пилотной версии используются списки безопасности, которые подписывает и публикует Vulcan.</p></details></div></section>
 <section id="community"><div class="wrap contact" id="contact"><div><div class="kicker" data-t="community">Сообщество</div><h2 data-t="people">Помогите улучшить Stellar</h2><p class="copy" data-t="join">Сообщите команде I-WORKS, если предупреждение непонятно или кажется ошибочным. Опишите, что произошло, без личных сообщений, файлов и полных ссылок.</p><div class="line"><a href="mailto:support@stellarecc.com">support@stellarecc.com</a><a href="mailto:contact@stellarecc.com">contact@stellarecc.com</a><a href="mailto:info@stellarecc.com">info@stellarecc.com</a></div>
  <div id="registered" hidden><strong id="registeredUsers"></strong>ЗАРЕГИСТРИРОВАННЫЕ АККАУНТЫ</div></div><a class="secondary" href="/ru/contact" data-site="contact" data-t="feedback">Оставить отзыв</a></div></section>
-<section id="download"><div class="wrap"><div class="kicker">Stellar ECC · Android 0.1.16+56</div><h2 data-t="available">Текущие версии</h2>
- <div class="builds"><article><h3>Android 8.0+ · APK · 134.2 MB</h3><p>APK скачивается прямо со страницы Stellar в GitHub Releases, вне Google Play.</p>
- <div class="downloadActions"><a href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/download/v0.1.16%2B56/app-release.apk" class="primary line"><svg class="icon"><use href="#downloadIcon"/></svg>Скачать APK</a>
- <a class="verify" href="/ru/download#android">Установка и проверка ↗</a></div></article>
- <article><h3>Windows x64 · EXE · 41 MB</h3><p id="windows-test-note"><strong>Тестовая версия.</strong> Установщик без цифровой подписи. Microsoft Defender SmartScreen может показать предупреждение.</p>
- <div class="downloadActions"><a class="primary line" aria-describedby="windows-test-note" href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/download/windows-test-0.1.16-56/StellarECCSetup-0.1.16-x64.exe"><svg class="icon"><use href="#downloadIcon"/></svg>Скачать тестовую версию для Windows</a>
- <a class="verify" href="https://github.com/totalmarketing2025-alt/Stellar-ECC-FINAL/releases/download/windows-test-0.1.16-56/StellarECCSetup-0.1.16-x64.exe.sha256" aria-label="Windows x64 SHA-256">SHA-256</a></div></article></div>
- <div class="buildNotes"><a href="/ru/download">Android &amp; Windows · SHA-256 ↗</a><span>iOS — скоро</span></div></div></section>
 </main>
 <footer><div class="wrap"><div class="links"><a class="mark line" href="#top"><img src="/stellar-logo.png" alt=""><span>STELLAR <b>COMMUNICATIONS</b><small>BY I-WORKS</small></span></a>
 <nav class="line"><a href="/ru/network" data-site="network">Stellar Private Network</a><a href="/ru/contact" data-site="contact" data-t="contact">Контакты</a><a href="/privacy" data-t="policy">Политика конфиденциальности</a><a href="/delete-account" data-t="delete">Удалить аккаунт</a><a href="https://www.i-works.com.co/">I-WORKS</a></nav></div>

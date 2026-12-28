@@ -2,14 +2,23 @@
  'use strict';
  const $=id=>document.getElementById(id),all=s=>Array.from(document.querySelectorAll(s));
  const dict=window.STELLAR_LANGS;
- const params=new URL(location.href).searchParams;
  const valid=key=>Object.hasOwn(dict,key);
  let lang=document.documentElement.lang;
  const home=l=>l==='en'?'/':'/'+l+'/';
- if(valid(params.get('lang'))&&params.get('lang')!==lang) {
-   const redirect=new URL(location.href);redirect.pathname=home(params.get('lang'));redirect.searchParams.delete('lang');
-   location.replace(redirect.href);
+ // Old bookmarks used a fragment, which the server never receives.
+ function routeHome() {
+   const target=new URL(location.href);
+   const requested=target.searchParams.get('lang');
+   const language=valid(requested)?requested:lang;
+   const download=/^#downloads?$/i.test(target.hash);
+   if(!download && language===lang)return;
+   target.pathname=home(language)+(download?'download':'');
+   target.searchParams.delete('lang');
+   if(download)target.hash='';
+   location.replace(target.href);
  }
+ routeHome();
+ window.addEventListener('hashchange',routeHome);
  let test=0,app=0;
  const phases=all('.tabs button');
  const files=['chats','inchat','voice','video','security','settings','wanted','guard'];
