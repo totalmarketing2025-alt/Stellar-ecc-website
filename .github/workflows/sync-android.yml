@@ -1,0 +1,71 @@
+name: Sync verified Android downloads
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/sync-android.yml', '.github/sync_android.py', '.github/render_downloads.py', '.github/install-copy.json', 'android-release.json', '_redirects']
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-downloads
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      metadata: ${{ steps.check.outputs.metadata }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Ensure all locales use the same metadata
+        run: |
+          python3 .github/render_downloads.py
+          git diff --exit-code
+          node --check android-download.js
+      - id: check
+        name: Validate public release and independently verify the signed APK
+        run: python3 .github/sync_android.py
+
+  publish:
+    needs: verify
+    if: github.event_name != 'push' && github.ref == 'refs/heads/main' && needs.verify.outputs.metadata != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Render the verified release and stage only download files
+        env:
+          METADATA: ${{ needs.verify.outputs.metadata }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test -z "$(git status --porcelain)"
+          python3 -c 'import os,json; print(json.dumps(json.loads(os.environ["METADATA"]), sort_keys=True, indent=2))' > android-release.json
+          python3 .github/render_downloads.py
+          files=(android-release.json _redirects {index,download}.html {mk,sq,ru,fr,it}/{index,download}.html)
+          git add -- "${files[@]}"
+          git diff --exit-code
+          test -z "$(git ls-files --others --exclude-standard)"
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Sync verified Android release $(jq -r .version android-release.json)" -- "${files[@]}"
+      - name: Fast-forward only if main still points to the checked commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/main

@@ -1,0 +1,9 @@
+{
+  "version": "0.1.16+56",
+  "package": "ecc.stellar.app",
+  "minSdk": 26,
+  "targetSdk": 36,
+  "bytes": 134186402,
+  "sha256": "233038fe5cd82fe5f93837d5ae40d021fefa877a36a58f621da346fcde519e94",
+  "certificateSha256": "0149d51958c64c81acd1cf35e4ef62f17fbf9bfabb98cf90d3dd45d369c1a665"
+}
