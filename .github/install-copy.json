@@ -22,7 +22,9 @@
     "incompleteBody": "Check your connection and free space. If the transfer stopped or the link expired, start a new download from this page. Never open a partial APK.",
     "details": "File details",
     "release": "Release notes",
-    "homeHelp": "Installation & checks"
+    "homeHelp": "Installation & checks",
+    "samsung": "Does Samsung Auto Blocker affect Stellar?",
+    "samsungBody": "On Galaxy devices, Auto Blocker can prevent both new installs and updates from outside authorized stores. Keep protection on. If the warning names Auto Blocker, report it to support with your phone model and One UI version."
   },
   "mk": {
     "title": "Stellar за Android",
@@ -47,7 +49,9 @@
     "incompleteBody": "Провери ги интернет-врската и слободниот простор. Ако преземањето се прекинало или врската за преземање истекла, започни одново од оваа страница. Не отворај нецелосна APK-датотека.",
     "details": "Детали за датотеката",
     "release": "Што има ново",
-    "homeHelp": "Инсталација и проверка"
+    "homeHelp": "Инсталација и проверка",
+    "samsung": "Дали Samsung Auto Blocker може да ја блокира Stellar?",
+    "samsungBody": "На Galaxy уредите, Auto Blocker може да спречи инсталации и надградби од извори надвор од одобрените продавници. Остави ја заштитата вклучена. Ако во пораката пишува Auto Blocker, испрати ги моделот на телефонот и верзијата на One UI до поддршката."
   },
   "sq": {
     "title": "Stellar për Android",
@@ -72,7 +76,9 @@
     "incompleteBody": "Kontrollo lidhjen me internetin dhe hapësirën e lirë. Nëse shkarkimi u ndërpre ose lidhja skadoi, shkarko përsëri nga kjo faqe. Mos hap një APK të paplotë.",
     "details": "Detajet e skedarit",
     "release": "Risitë e versionit",
-    "homeHelp": "Instalimi dhe kontrolli"
+    "homeHelp": "Instalimi dhe kontrolli",
+    "samsung": "A mund ta bllokojë Samsung Auto Blocker instalimin?",
+    "samsungBody": "Në pajisjet Galaxy, Auto Blocker mund të ndalojë instalimet dhe përditësimet nga burime jashtë dyqaneve të autorizuara. Mbaje mbrojtjen aktive. Nëse paralajmërimi përmend Auto Blocker, dërgoji mbështetjes modelin e telefonit dhe versionin e One UI."
   },
   "ru": {
     "title": "Stellar для Android",
@@ -97,7 +103,9 @@
     "incompleteBody": "Проверьте подключение к интернету и свободное место. Если скачивание прервалось или срок действия ссылки истёк, скачайте файл заново с этой страницы. Не открывайте неполный APK.",
     "details": "Сведения о файле",
     "release": "Что нового",
-    "homeHelp": "Установка и проверка"
+    "homeHelp": "Установка и проверка",
+    "samsung": "Может ли Samsung Auto Blocker помешать установке?",
+    "samsungBody": "На устройствах Galaxy функция Auto Blocker может блокировать установку и обновление приложений из источников вне разрешённых магазинов. Оставьте защиту включённой. Если в предупреждении указан Auto Blocker, сообщите поддержке модель телефона и версию One UI."
   },
   "fr": {
     "title": "Stellar pour Android",
@@ -122,7 +130,9 @@
     "incompleteBody": "Vérifiez votre connexion et l’espace libre. Si le téléchargement s’est interrompu ou si le lien a expiré, relancez le téléchargement depuis cette page. N’ouvrez pas un APK incomplet.",
     "details": "Détails du fichier",
     "release": "Notes de version",
-    "homeHelp": "Installation et vérification"
+    "homeHelp": "Installation et vérification",
+    "samsung": "Samsung Auto Blocker peut-il bloquer Stellar ?",
+    "samsungBody": "Sur les appareils Galaxy, Auto Blocker peut empêcher les installations et les mises à jour en dehors des boutiques autorisées. Laissez la protection activée. Si le message mentionne Auto Blocker, indiquez à l’assistance le modèle du téléphone et la version de One UI."
   },
   "it": {
     "title": "Stellar per Android",
@@ -147,6 +157,8 @@
     "incompleteBody": "Controlla la connessione e lo spazio disponibile. Se il download si è interrotto o il link è scaduto, riavvia il download da questa pagina. Non aprire un APK incompleto.",
     "details": "Dettagli del file",
     "release": "Note di rilascio",
-    "homeHelp": "Installazione e verifica"
+    "homeHelp": "Installazione e verifica",
+    "samsung": "Samsung Auto Blocker può bloccare Stellar?",
+    "samsungBody": "Sui dispositivi Galaxy, Auto Blocker può impedire installazioni e aggiornamenti da fonti esterne agli store autorizzati. Lascia attiva la protezione. Se l’avviso cita Auto Blocker, comunica all’assistenza il modello del telefono e la versione di One UI."
   }
 }

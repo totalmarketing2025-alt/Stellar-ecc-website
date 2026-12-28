@@ -57,6 +57,7 @@ def card(t):
   <div class="apk-guide" id="install">
     <h3>{t['guide']}</h3>
     {questions}
+<details><summary>{t['samsung']}</summary><p>{t['samsungBody']} <a href="https://www.samsung.com/us/support/answer/ANS10003636/">Samsung</a></p></details>
     <details id="apk-details"><summary>{t['details']}</summary>
       <div class="apk-record">ecc.stellar.app · {size} B<br>arm64-v8a · armeabi-v7a · x86_64</div>
       <a href="{url}.sha256">{t['file']}</a>
