@@ -7,10 +7,12 @@ import re
 import subprocess
 from tempfile import TemporaryDirectory
 from urllib.parse import quote
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 REPO = "totalmarketing2025-alt/Stellar-ECC-FINAL"
 API = f"https://api.github.com/repos/{REPO}"
+# Keep the read-only Actions credential out of child processes and asset requests.
+TOKEN = os.environ.pop("GH_TOKEN", "") if os.getenv("GITHUB_ACTIONS") == "true" else ""
 VERSION = re.compile(r"[0-9]+\.[0-9]+\.[0-9]+\+([1-9][0-9]*)")
 PINNED = {
     "package": "ecc.stellar.app",
@@ -28,7 +30,10 @@ def require(condition, message):
 
 
 def api(path):
-    with urlopen(f"{API}/{path}", timeout=30) as response:
+    req = Request(f"{API}/{path}", headers={"Accept": "application/vnd.github+json"})
+    if TOKEN:
+        req.add_unredirected_header("Authorization", "Bearer " + TOKEN)
+    with urlopen(req, timeout=30) as response:
         return json.load(response)
 
 
