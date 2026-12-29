@@ -30,7 +30,15 @@ def replace(text, pattern, content):
     return result
 
 
+def uses_v2(value):
+    return tuple(map(int, value.split('+')[0].split('.'))) >= (0, 2, 0)
+
+
 def card(t):
+    notice = (f'<p id="call-upgrade"><strong>{t["callUpgrade"]}</strong></p>'
+              if uses_v2(version) else '')
+    description = ' aria-describedby="call-upgrade"' if notice else ''
+
     questions = '\n'.join(
         f'<details><summary>{t[key]}</summary><p>{t[key+"Body"]}</p></details>'
         for key in ['install', 'incomplete', 'blocked', 'update'])
@@ -42,9 +50,9 @@ def card(t):
         <div class="apk-meta"><b>{version}</b><span>{mb} MB</span><span>Android 8.0+</span></div>
       </div>
     </div>
-    <p>{t['intro']}</p>
+    <p>{t['intro']}</p>{notice}
     <div class="apk-buttons">
-      <a class="apk-download" href="{url}">{icon}{t['download']}</a>
+      <a class="apk-download"{description} href="{url}">{icon}{t['download']}</a>
       <a class="apk-notes" href="{repo}/tag/{tag}">{t['release']}</a>
     </div>
     <div class="apk-check" hidden>
@@ -73,12 +81,25 @@ for lang in ['en', 'mk', 'sq', 'ru', 'fr', 'it']:
     folder = ROOT if lang == 'en' else ROOT / lang
     prefix = '/' if lang == 'en' else f'/{lang}/'
     t = {k: escape(v) for k, v in copy[lang].items()}
+    # The desktop download is versioned independently. Do not relabel it
+    # or change its URL, checksum or signing status during Android sync.
+    desktop, = re.findall(r'<h2>Windows x64 · (\d+\.\d+\.\d+\+\d+)</h2>',
+                          (folder / 'download.html').read_text())
+    platforms = 'Android, Windows' if version == desktop else 'Android'
     for name in ['index', 'download']:
         path = folder / (name + '.html')
         text = path.read_text()
         text = replace(text, r'"softwareVersion":"[^"]+"', f'"softwareVersion":"{version}"')
+        text = replace(text, r'"operatingSystem":"Android(?:, Windows)?"',
+                       f'"operatingSystem":"{platforms}"')
         if name == 'download':
             text = replace(text, r'<section id="android".*?</section>', card(t))
+            text = re.sub(r' <strong id="legacy-calls">[^<]*</strong>', '', text)
+            if uses_v2(version) and not uses_v2(desktop):
+                pattern = r'<p id="windows-test-note">.*?</p>'
+                note = re.search(pattern, text, re.S)[0]
+                text = replace(text, pattern, note[:-4] +
+                               f' <strong id="legacy-calls">{t["legacyCalls"]}</strong></p>')
         else:
             text = replace(text, r'<div class="version line">.*?</div>',
                            re.sub(r'\d+\.\d+\.\d+\+\d+', version, re.search(

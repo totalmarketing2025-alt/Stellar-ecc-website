@@ -23,7 +23,9 @@
     "details": "File details",
     "release": "Release notes",
     "samsung": "Does Samsung Auto Blocker affect Stellar?",
-    "samsungBody": "On Galaxy devices, Auto Blocker can prevent both new installs and updates from outside authorized stores. Keep protection on. If the warning names Auto Blocker, report it to support with your phone model and One UI version."
+    "samsungBody": "On Galaxy devices, Auto Blocker can prevent both new installs and updates from outside authorized stores. Keep protection on. If the warning names Auto Blocker, report it to support with your phone model and One UI version.",
+    "callUpgrade": "For voice and video calls, everyone must install and open Stellar 0.2.0 or later. Messaging still works with 0.1.16.",
+    "legacyCalls": "This Windows build can exchange messages with Stellar 0.2.0, but calls between these versions are unavailable."
   },
   "mk": {
     "title": "Stellar за Android",
@@ -49,7 +51,9 @@
     "details": "Детали за датотеката",
     "release": "Што има ново",
     "samsung": "Дали Samsung Auto Blocker може да ја блокира Stellar?",
-    "samsungBody": "На Galaxy уредите, Auto Blocker може да спречи инсталации и надградби од извори надвор од одобрените продавници. Остави ја заштитата вклучена. Ако во пораката пишува Auto Blocker, испрати ги моделот на телефонот и верзијата на One UI до поддршката."
+    "samsungBody": "На Galaxy уредите, Auto Blocker може да спречи инсталации и надградби од извори надвор од одобрените продавници. Остави ја заштитата вклучена. Ако во пораката пишува Auto Blocker, испрати ги моделот на телефонот и верзијата на One UI до поддршката.",
+    "callUpgrade": "За гласовни и видеоповици, сите учесници треба да ја инсталираат и отворат верзијата 0.2.0 или понова. Пораките и понатаму работат со верзијата 0.1.16.",
+    "legacyCalls": "Оваа верзија за Windows може да разменува пораки со Stellar 0.2.0, но повиците меѓу двете верзии не се достапни."
   },
   "sq": {
     "title": "Stellar për Android",
@@ -75,7 +79,9 @@
     "details": "Detajet e skedarit",
     "release": "Risitë e versionit",
     "samsung": "A mund ta bllokojë Samsung Auto Blocker instalimin?",
-    "samsungBody": "Në pajisjet Galaxy, Auto Blocker mund të ndalojë instalimet dhe përditësimet nga burime jashtë dyqaneve të autorizuara. Mbaje mbrojtjen aktive. Nëse paralajmërimi përmend Auto Blocker, dërgoji mbështetjes modelin e telefonit dhe versionin e One UI."
+    "samsungBody": "Në pajisjet Galaxy, Auto Blocker mund të ndalojë instalimet dhe përditësimet nga burime jashtë dyqaneve të autorizuara. Mbaje mbrojtjen aktive. Nëse paralajmërimi përmend Auto Blocker, dërgoji mbështetjes modelin e telefonit dhe versionin e One UI.",
+    "callUpgrade": "Për thirrje zanore dhe video, të gjithë pjesëmarrësit duhet të instalojnë dhe të hapin Stellar 0.2.0 ose një version më të ri. Mesazhet funksionojnë edhe me versionin 0.1.16.",
+    "legacyCalls": "Ky version për Windows mund të shkëmbejë mesazhe me Stellar 0.2.0, por thirrjet mes këtyre dy versioneve nuk janë të disponueshme."
   },
   "ru": {
     "title": "Stellar для Android",
@@ -101,7 +107,9 @@
     "details": "Сведения о файле",
     "release": "Что нового",
     "samsung": "Может ли Samsung Auto Blocker помешать установке?",
-    "samsungBody": "На устройствах Galaxy функция Auto Blocker может блокировать установку и обновление приложений из источников вне разрешённых магазинов. Оставьте защиту включённой. Если в предупреждении указан Auto Blocker, сообщите поддержке модель телефона и версию One UI."
+    "samsungBody": "На устройствах Galaxy функция Auto Blocker может блокировать установку и обновление приложений из источников вне разрешённых магазинов. Оставьте защиту включённой. Если в предупреждении указан Auto Blocker, сообщите поддержке модель телефона и версию One UI.",
+    "callUpgrade": "Для голосовых и видеозвонков всем участникам нужно установить и открыть Stellar 0.2.0 или более новую версию. Обмен сообщениями с версией 0.1.16 по-прежнему доступен.",
+    "legacyCalls": "Эта версия для Windows поддерживает обмен сообщениями со Stellar 0.2.0, но звонки между двумя версиями недоступны."
   },
   "fr": {
     "title": "Stellar pour Android",
@@ -127,7 +135,9 @@
     "details": "Détails du fichier",
     "release": "Notes de version",
     "samsung": "Samsung Auto Blocker peut-il bloquer Stellar ?",
-    "samsungBody": "Sur les appareils Galaxy, Auto Blocker peut empêcher les installations et les mises à jour en dehors des boutiques autorisées. Laissez la protection activée. Si le message mentionne Auto Blocker, indiquez à l’assistance le modèle du téléphone et la version de One UI."
+    "samsungBody": "Sur les appareils Galaxy, Auto Blocker peut empêcher les installations et les mises à jour en dehors des boutiques autorisées. Laissez la protection activée. Si le message mentionne Auto Blocker, indiquez à l’assistance le modèle du téléphone et la version de One UI.",
+    "callUpgrade": "Pour les appels audio et vidéo, chaque participant doit installer et ouvrir Stellar 0.2.0 ou une version ultérieure. La messagerie reste compatible avec la version 0.1.16.",
+    "legacyCalls": "Cette version pour Windows permet d’échanger des messages avec Stellar 0.2.0, mais les appels entre les deux versions sont indisponibles."
   },
   "it": {
     "title": "Stellar per Android",
@@ -153,6 +163,8 @@
     "details": "Dettagli del file",
     "release": "Note di rilascio",
     "samsung": "Samsung Auto Blocker può bloccare Stellar?",
-    "samsungBody": "Sui dispositivi Galaxy, Auto Blocker può impedire installazioni e aggiornamenti da fonti esterne agli store autorizzati. Lascia attiva la protezione. Se l’avviso cita Auto Blocker, comunica all’assistenza il modello del telefono e la versione di One UI."
+    "samsungBody": "Sui dispositivi Galaxy, Auto Blocker può impedire installazioni e aggiornamenti da fonti esterne agli store autorizzati. Lascia attiva la protezione. Se l’avviso cita Auto Blocker, comunica all’assistenza il modello del telefono e la versione di One UI.",
+    "callUpgrade": "Per le chiamate vocali e le videochiamate, tutti i partecipanti devono installare e aprire Stellar 0.2.0 o una versione successiva. I messaggi funzionano anche con la versione 0.1.16.",
+    "legacyCalls": "Questa versione per Windows può scambiare messaggi con Stellar 0.2.0, ma le chiamate tra le due versioni non sono disponibili."
   }
 }
