@@ -88,18 +88,6 @@
  translate(lang);
  document.querySelector('.visual').hidden=false;
  if(window.mountFlow)window.mountFlow($('stellar-sequence'),window.words);
- async function registered(){
-    if(document.hidden)return;
-    try{
-      const response=await fetch('/api/public/stats',{headers:{Accept:'application/json'},cache:'no-store'});
-      if(!response.ok)throw Error();
-      const {registeredUsers}=await response.json();
-      if(!Number.isSafeInteger(registeredUsers)||registeredUsers<0)throw Error();
-      $('registeredUsers').textContent=registeredUsers.toLocaleString(lang);
-      $('registered').hidden=false;
-    }catch{$('registered').hidden=true}
- }
- registered();setInterval(registered,60000);
  const sky=$('stars'),ctx=sky.getContext('2d');
  function drawSky(){
    const w=sky.clientWidth,h=sky.clientHeight,k=Math.min(devicePixelRatio||1,2);
