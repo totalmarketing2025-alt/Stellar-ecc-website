@@ -1,9 +1,9 @@
 {
-  "bytes": 156444409,
+  "bytes": 156804857,
   "certificateSha256": "0149d51958c64c81acd1cf35e4ef62f17fbf9bfabb98cf90d3dd45d369c1a665",
   "minSdk": 26,
   "package": "ecc.stellar.app",
-  "sha256": "5b51440bc378adc7e81a322a72a7f4ea6d4fcb2e3f656a6e092828b6d3ce4251",
+  "sha256": "6c4c43745d8c9a61574a8206e08bae90eb8f1a2e1719643c1c8ef5bb4b8079be",
   "targetSdk": 36,
-  "version": "0.2.0+57"
+  "version": "0.2.3+60"
 }
